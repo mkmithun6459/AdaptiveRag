@@ -167,8 +167,9 @@ Return ONLY valid JSON:
 
 import re
 
+
 def classify_question(query):
-    """Classify questions using explicit linguistic patterns."""
+    """Classify questions using explicit linguistic intent patterns."""
 
     text = query.lower().strip()
 
@@ -188,23 +189,32 @@ def classify_question(query):
     ):
         return "advantages_disadvantages"
 
-    # 3. Process
+    # 3. Process: explicit sequences, steps and lifecycle descriptions
     if re.search(
         r"\b(step by step|steps involved|steps to|"
-        r"stages involved|procedure|process of|"
+        r"steps? .{1,60} follows?|"
+        r"stages involved|stages? .{1,60} follows?|"
+        r"sequence of events|sequence of steps|"
+        r"order of events|lifecycle of|life cycle of|"
+        r"procedure|process of|"
+        r"what happens during|"
         r"how .* resolve|how .* happen)\b",
         text
     ):
         return "process"
 
-    # 4. Internal mechanisms
-    if re.search(
-        r"\b(internally|internal working|working mechanism|"
-        r"how does .* work(?: internally)?|"
-        r"how .* works(?: internally)?|"
-        r"how .* manages? .* internally)\b",
-        text
-    ):
+    # 4. Internal mechanisms and technical operations
+    mechanism_patterns = [
+        r"\b(internally|internal working|working mechanism)\b",
+        r"\bhow does .+ work(?: internally)?\b",
+        r"\bhow .+ works(?: internally)?\b",
+        r"\bhow .+ manages? .+ internally\b",
+        r"\bhow .+ (translates?|identifies?|distributes?|locates?|verifies?|encrypts?|decrypts?|allocates?|routes?|schedules?|supports?|reduces?)\b",
+        r"\bhow .+ protects? .+ using\b",
+        r"\bhow .+ provides? .+(authenticity|integrity|confidentiality|verification)\b",
+    ]
+
+    if any(re.search(pattern, text) for pattern in mechanism_patterns):
         return "mechanism"
 
     # 5. Explicit factual questions
@@ -219,12 +229,20 @@ def classify_question(query):
     # 6. Explicit definitions
     if re.match(r"^(define|what is|what are)\b", text):
         return "definition"
-
+    
+    # Explicit why-questions about benefits or improvements
+    if re.match(
+        r"^why does .+ (improve|benefit|help)\b",
+        text
+    ):
+        return "explanation"
+    
     # 7. Explanations
     if re.match(r"^(explain|describe|discuss)\b", text):
         return "explanation"
 
     return None
+
 
 
 def generate_comparison_requirements(query):
