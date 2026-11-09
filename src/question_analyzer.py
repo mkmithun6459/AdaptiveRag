@@ -1,7 +1,5 @@
 
 import json
-from matplotlib import text
-from oauthlib.uri_validate import query
 import ollama
 
 MODEL_NAME = "llama3:latest"
@@ -409,11 +407,126 @@ def generate_comparison_requirements(query):
 
     return normalized[:5]
 
+
+def normalize_requirements(requirements):
+    """Normalize supported requirement formats and remove duplicates."""
+
+    if not isinstance(requirements, list):
+        raise ValueError("Requirements must be a list.")
+
+    normalized = []
+    seen = set()
+    discarded = 0
+
+    for item in requirements:
+        requirement = None
+
+        if isinstance(item, str):
+            requirement = item.strip()
+
+        elif isinstance(item, dict):
+            # Direct requirement formats
+            for key in ("requirement", "description", "text"):
+                value = item.get(key)
+                if isinstance(value, str) and value.strip():
+                    requirement = value.strip()
+                    break
+
+            # Concept with supporting information
+            if requirement is None:
+                concept = item.get("concept")
+                information = item.get("information")
+
+                if isinstance(information, str) and information.strip():
+                    requirement = information.strip()
+                elif isinstance(concept, str) and concept.strip():
+                    requirement = f"Explain {concept.strip()}."
+
+            # Explicit comparison format
+            if requirement is None:
+                concepts = item.get("concepts")
+                dimensions = item.get("dimensions")
+
+                if (
+                    isinstance(concepts, list)
+                    and concepts
+                    and all(isinstance(c, str) and c.strip() for c in concepts)
+                ):
+                    requirement = "Compare " + " and ".join(
+                        c.strip() for c in concepts
+                    )
+
+                    if isinstance(dimensions, list) and dimensions:
+                        valid_dimensions = [
+                            d.strip()
+                            for d in dimensions
+                            if isinstance(d, str) and d.strip()
+                        ]
+
+                        if valid_dimensions:
+                            requirement += (
+                                " in terms of " + ", ".join(valid_dimensions)
+                            )
+
+                    requirement += "."
+
+        if not requirement:
+            discarded += 1
+            continue
+
+        key = requirement.casefold()
+
+        if key in seen:
+            discarded += 1
+            continue
+
+        seen.add(key)
+        normalized.append(requirement)
+
+    return normalized, discarded
+
+
+
+def get_explicit_requirement_limit(query):
+    """Return the explicitly requested item count, capped at 8."""
+
+    number_words = {
+        "one": 1,
+        "two": 2,
+        "three": 3,
+        "four": 4,
+        "five": 5,
+        "six": 6,
+        "seven": 7,
+        "eight": 8,
+        "nine": 9,
+        "ten": 10
+    }
+
+    pattern = (
+        r"\b(?:all\s+)?"
+        r"(one|two|three|four|five|six|seven|eight|nine|ten|\d+)"
+        r"\s+(?:osi\s+)?"
+        r"(?:layers|steps|stages|phases|components|items)\b"
+    )
+
+    match = re.search(pattern, query.lower())
+
+    if not match:
+        return 5
+
+    requested = match.group(1)
+
+    if requested.isdigit():
+        count = int(requested)
+    else:
+        count = number_words[requested]
+
+    return min(max(count, 1), 8)
+
+
 def analyze_question(query):
-    """
-    Analyze a question and identify the essential
-    information required for a complete answer.
-    """
+    """Analyze a question and identify its essential information requirements."""
 
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query must be a non-empty string.")
@@ -421,14 +534,8 @@ def analyze_question(query):
     response = ollama.chat(
         model=MODEL_NAME,
         messages=[
-            {
-                "role": "system",
-                "content": SYSTEM_PROMPT
-            },
-            {
-                "role": "user",
-                "content": query
-            }
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": query}
         ],
         format="json",
         options={"temperature": 0}
@@ -436,20 +543,16 @@ def analyze_question(query):
 
     try:
         result = json.loads(response["message"]["content"])
-        # Initialize both variables for every question.
+
         question_type = result.get("question_type")
         requirements = result.get("requirements")
 
-        # Override the LLM classification when a clear rule matches.
+        # Apply the rule-based classification override.
         rule_based_type = classify_question(query)
 
         if rule_based_type:
             question_type = rule_based_type
-        
-        # Use specialized generation for comparison questions.
-        if question_type == "comparison":
-            requirements = generate_comparison_requirements(query)
-        
+
         allowed_types = {
             "definition",
             "explanation",
@@ -463,144 +566,49 @@ def analyze_question(query):
 
         if question_type not in allowed_types:
             raise ValueError("Invalid question type returned by model.")
-        
-        # Validate the requirements container.
-        if not isinstance(requirements, list):
-            raise ValueError("Requirements must be a list.")
 
-        # Remove empty and invalid requirements.
-        
-        
-                # Validate and normalize requirements.
-                # Validate and normalize requirements.
-        valid_requirements = []
+        # Comparison questions retain their specialized generation.
+        if question_type == "comparison":
+            requirements = generate_comparison_requirements(query)
+        valid_requirements, discarded_count = normalize_requirements(
+            requirements
+        )
 
-        for item in requirements:
-
-            # Format 1: Plain string
-            if isinstance(item, str) and item.strip():
-                valid_requirements.append(item.strip())
-
-            elif isinstance(item, dict):
-
-                # Format 2: Direct requirement or description
-                
-        # Format 2: Direct requirement, description, or text
-                requirement_text = item.get("requirement")
-                description = item.get("description")
-                text = item.get("text")
-
-                if isinstance(requirement_text, str) and requirement_text.strip():
-                    valid_requirements.append(requirement_text.strip())
-                    continue
-
-                if isinstance(description, str) and description.strip():
-                    valid_requirements.append(description.strip())
-                    continue
-
-                if isinstance(text, str) and text.strip():
-                    valid_requirements.append(text.strip())
-                    continue
-
-
-                if isinstance(requirement_text, str) and requirement_text.strip():
-                    valid_requirements.append(requirement_text.strip())
-                    continue
-
-                if isinstance(description, str) and description.strip():
-                    valid_requirements.append(description.strip())
-                    continue
-
-                # Format 3: Concept with supporting information
-                concept = item.get("concept")
-                information = item.get("information")
-
-                if isinstance(concept, str) and concept.strip():
-
-                    if isinstance(information, str) and information.strip():
-                        valid_requirements.append(
-                            information.strip()
-                        )
-                    else:
-                        valid_requirements.append(
-                            f"Explain {concept.strip()}."
-                        )
-
-                    continue
-
-                # Format 4: Explicit comparison object
-                concepts = item.get("concepts")
-                dimensions = item.get("dimensions")
-
-                if isinstance(concepts, list) and concepts:
-
-                    comparison_text = (
-                        "Compare " + " and ".join(
-                            str(c) for c in concepts
-                            if isinstance(c, str) and c.strip()
-                        )
-                    )
-
-                    if isinstance(dimensions, list) and dimensions:
-                        comparison_text += (
-                            " in terms of "
-                            + ", ".join(
-                                str(d) for d in dimensions
-                                if isinstance(d, str) and d.strip()
-                            )
-                        )
-
-                    valid_requirements.append(comparison_text + ".")
-        # Remove duplicate requirements while preserving order.
-        unique_requirements = []
-        seen_requirements = set()
-
-        for requirement in valid_requirements:
-            normalized = requirement.lower().strip()
-
-            if normalized not in seen_requirements:
-                seen_requirements.add(normalized)
-                unique_requirements.append(requirement)
-
-        valid_requirements = unique_requirements
-
-        # Add a comparison requirement if the model omitted one.
-        # Add a comparison requirement if the model omitted one.
-        # Reject vague comparison fallbacks.
-        if rule_based_type == "comparison":
-
-            valid_requirements = [
-                requirement
-                for requirement in valid_requirements
-                if requirement.strip().lower()
+        if question_type == "comparison":
+            filtered_requirements = [
+                item for item in valid_requirements
+                if item.strip().lower()
                 != "compare the concepts using their relevant characteristics."
             ]
 
+            discarded_count += (
+                len(valid_requirements) - len(filtered_requirements)
+            )
+
+            valid_requirements = filtered_requirements
+
             if not any(
-                requirement.lower().startswith("compare ")
-                for requirement in valid_requirements
+                item.lower().startswith("compare ")
+                for item in valid_requirements
             ):
                 raise ValueError(
                     "Comparison analysis did not produce a specific comparison requirement."
                 )
 
-        original_requirement_count = len(requirements)
-
-        discarded_requirement_count = max(
-            0,
-            original_requirement_count - len(valid_requirements)
-        )
-
         if not valid_requirements:
             raise ValueError("No valid requirements returned.")
 
-        MAX_REQUIREMENTS = 8
-        requirements = valid_requirements[:MAX_REQUIREMENTS]
-        
+        # Enforce the requirement limit.
+        maximum = get_explicit_requirement_limit(query)
+
+        if len(valid_requirements) > maximum:
+            discarded_count += len(valid_requirements) - maximum
+            valid_requirements = valid_requirements[:maximum]
+
         return {
             "question_type": question_type,
-            "requirements": requirements,
-            "discarded_requirement_count": discarded_requirement_count
+            "requirements": valid_requirements,
+            "discarded_requirement_count": discarded_count
         }
 
     except (json.JSONDecodeError, KeyError, TypeError) as error:
