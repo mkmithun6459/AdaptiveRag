@@ -1,0 +1,55 @@
+
+[
+  {
+    "id": 1,
+    "query": "Describe the steps a compiler follows to translate source code into an executable.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain lexical analysis and token generation.",
+      "Explain syntax analysis and parsing.",
+      "Explain semantic analysis and validation.",
+      "Explain code generation and production of executable output."
+    ]
+  },
+  {
+    "id": 2,
+    "query": "Explain how a B-tree index supports efficient database lookups.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how keys are organized within B-tree nodes.",
+      "Explain how searching follows child pointers and key comparisons to locate a key.",
+      "Explain how the balanced tree structure reduces lookup complexity and disk accesses."
+    ]
+  },
+  {
+    "id": 3,
+    "query": "Explain how CPU cache levels reduce average memory access latency.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how frequently accessed data is stored in CPU caches.",
+      "Explain how cache hits and cache misses affect memory access.",
+      "Explain how L1, L2 and L3 cache levels work together to reduce average access latency."
+    ]
+  },
+  {
+    "id": 4,
+    "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how a message digest is generated and signed using the private key.",
+      "Explain how the public key is used to verify the digital signature.",
+      "Explain how signature verification detects changes to the signed message."
+    ]
+  },
+  {
+    "id": 5,
+    "query": "Describe the sequence of events that occurs when a browser loads a webpage.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain how the browser resolves the domain name using DNS.",
+      "Explain how the browser establishes a network connection with the server.",
+      "Explain how the browser sends an HTTP request and receives the response.",
+      "Explain how the browser processes HTML, CSS and JavaScript and renders the webpage."
+    ]
+  }
+]

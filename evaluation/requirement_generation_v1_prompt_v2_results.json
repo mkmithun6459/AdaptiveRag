@@ -1,0 +1,114 @@
+{
+    "dataset": "requirement_generation_v1",
+    "total_questions": 5,
+    "successful": 5,
+    "failed": 0,
+    "classification_accuracy": 100.0,
+    "average_latency_seconds": 5.828,
+    "results": [
+        {
+            "id": 1,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain lexical analysis and token generation.",
+                "Explain syntax analysis and parsing.",
+                "Explain semantic analysis and validation.",
+                "Explain code generation and production of executable output."
+            ],
+            "generated_requirements": [
+                "Describe the preprocessing step in the compilation process.",
+                "Explain the lexical analysis step in the compilation process.",
+                "Describe the syntax analysis step in the compilation process.",
+                "Explain the semantic analysis step in the compilation process.",
+                "Describe the code generation step in the compilation process.",
+                "Explain the optimization step in the compilation process.",
+                "Describe the code emission step in the compilation process."
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 6.616,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 2,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how keys are organized within B-tree nodes.",
+                "Explain how searching follows child pointers and key comparisons to locate a key.",
+                "Explain how the balanced tree structure reduces lookup complexity and disk accesses."
+            ],
+            "generated_requirements": [
+                "Define a B-tree index and its role in database lookups",
+                "Explain how a B-tree index supports efficient database lookups",
+                "Compare B-tree indexes with other indexing methods (e.g., hash indexes) in terms of lookup efficiency"
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 6.227,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 3,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how frequently accessed data is stored in CPU caches.",
+                "Explain how cache hits and cache misses affect memory access.",
+                "Explain how L1, L2 and L3 cache levels work together to reduce average access latency."
+            ],
+            "generated_requirements": [
+                "Describe the role of Level 1 (L1) cache in reducing memory access latency",
+                "Explain how Level 2 (L2) cache reduces memory access latency compared to L1 cache",
+                "Describe how Level 3 (L3) cache reduces memory access latency compared to L2 cache",
+                "Compare the average memory access latency for each cache level"
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 5.267,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 4,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how a message digest is generated and signed using the private key.",
+                "Explain how the public key is used to verify the digital signature.",
+                "Explain how signature verification detects changes to the signed message."
+            ],
+            "generated_requirements": [
+                "Define what public-key digital signatures are and their purpose.",
+                "Explain how public-key digital signatures provide authenticity by verifying the sender's identity.",
+                "Explain how public-key digital signatures provide integrity by ensuring the message is not tampered with or altered."
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 6.445,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 5,
+            "query": "Describe the sequence of events that occurs when a browser loads a webpage.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain how the browser resolves the domain name using DNS.",
+                "Explain how the browser establishes a network connection with the server.",
+                "Explain how the browser sends an HTTP request and receives the response.",
+                "Explain how the browser processes HTML, CSS and JavaScript and renders the webpage."
+            ],
+            "generated_requirements": [
+                "Describe the initial DNS resolution process",
+                "Explain how the browser sends an HTTP request to the server",
+                "Describe the server's response and how it is processed by the browser",
+                "Explain how the browser renders the HTML and loads the webpage",
+                "Describe the role of CSS and JavaScript in the rendering process"
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 4.587,
+            "status": "SUCCESS"
+        }
+    ]
+}

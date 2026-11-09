@@ -1,0 +1,112 @@
+{
+    "dataset": "requirement_generation_v1",
+    "prompt_version": "v2",
+    "scoring_method": "manual_semantic_judgment",
+    "cases": [
+        {
+            "id": 1,
+            "coverage": {
+                "covered": 4,
+                "total": 4,
+                "notes": "Lexical, syntax, semantic analysis and code generation are covered. Preprocessing, optimization and code emission are additional relevant stages."
+            },
+            "precision": {
+                "relevant": 7,
+                "total": 7,
+                "notes": "All generated requirements are relevant to compilation, although some are not essential to the question."
+            },
+            "atomicity": {
+                "atomic": 7,
+                "total": 7
+            },
+            "constraint_compliance": {
+                "passed": false,
+                "notes": "Seven requirements generated; ordinary limit is five."
+            }
+        },
+        {
+            "id": 2,
+            "coverage": {
+                "covered": 1,
+                "total": 3,
+                "notes": "General lookup efficiency is mentioned, but node key organization and traversal using child pointers and key comparisons are not explicitly covered."
+            },
+            "precision": {
+                "relevant": 2,
+                "total": 3,
+                "notes": "The definition and lookup efficiency are relevant. Comparison with hash indexes is unrequested scope expansion."
+            },
+            "atomicity": {
+                "atomic": 3,
+                "total": 3
+            },
+            "constraint_compliance": {
+                "passed": false,
+                "notes": "The requirements introduce an unrequested comparison."
+            }
+        },
+        {
+            "id": 3,
+            "coverage": {
+                "covered": 2,
+                "total": 3,
+                "notes": "Cache levels and their latency relationships are covered. Cache hits, misses and frequently accessed data are not explicit."
+            },
+            "precision": {
+                "relevant": 4,
+                "total": 4,
+                "notes": "All requirements relate to cache levels and memory latency."
+            },
+            "atomicity": {
+                "atomic": 4,
+                "total": 4
+            },
+            "constraint_compliance": {
+                "passed": true,
+                "notes": "Four relevant requirements, within the ordinary limit."
+            }
+        },
+        {
+            "id": 4,
+            "coverage": {
+                "covered": 1,
+                "total": 3,
+                "notes": "Integrity and authenticity are addressed as properties, but digest generation, private-key signing and public-key verification are missing."
+            },
+            "precision": {
+                "relevant": 3,
+                "total": 3,
+                "notes": "All requirements are relevant to digital signature properties, but they do not explain the cryptographic workflow."
+            },
+            "atomicity": {
+                "atomic": 3,
+                "total": 3
+            },
+            "constraint_compliance": {
+                "passed": true,
+                "notes": "Three relevant requirements, within the ordinary limit."
+            }
+        },
+        {
+            "id": 5,
+            "coverage": {
+                "covered": 5,
+                "total": 5,
+                "notes": "DNS resolution, HTTP request, server response, rendering and CSS/JavaScript are represented."
+            },
+            "precision": {
+                "relevant": 5,
+                "total": 5,
+                "notes": "All requirements are relevant to browser webpage loading."
+            },
+            "atomicity": {
+                "atomic": 5,
+                "total": 5
+            },
+            "constraint_compliance": {
+                "passed": true,
+                "notes": "Five requirements, within the ordinary limit."
+            }
+        }
+    ]
+}

@@ -105,7 +105,57 @@ REQUIREMENT RULES:
 
 12. For introductory questions, prioritize fundamental
     concepts over advanced variations.
-    
+
+ANSWER-CRITICAL COVERAGE:
+
+13. Before generating requirements, identify:
+    - The central subject of the question.
+    - What the user specifically wants to understand.
+    - The essential information needed to answer it accurately.
+
+14. Requirements must cover the answer-critical information,
+    not merely related subtopics.
+
+15. For process questions:
+    - Identify the essential stages of the process.
+    - Preserve their logical or chronological order.
+    - Include important intermediate stages.
+    - Do not replace a detailed process with broad phase names
+      when the intermediate stages are essential.
+    - Include the final outcome when it is necessary to
+      understand the process.
+
+16. For mechanism questions:
+    - Identify the actual internal operations.
+    - Capture how the operations work together.
+    - Include important inputs, transformations,
+      verification steps, and outcomes when relevant.
+    - Explain important cause-and-effect relationships.
+    - Do not substitute general benefits for the mechanism
+      that produces those benefits.
+
+17. For explanation questions:
+    - Identify the main concept and the specific reason,
+      relationship, or behavior being asked about.
+    - Include the essential supporting concepts needed
+      to explain that relationship.
+
+18. PRECISION AND SCOPE:
+    - Every requirement must directly contribute to answering
+      the user's question.
+    - Do not add comparisons unless comparison is requested.
+    - Do not add optional features, variations, or unrelated
+      subtopics merely because they are associated with
+      the subject.
+    - Avoid repeating the same information in different words.
+
+19. Before returning the requirements, check:
+    - Are all essential parts of the question covered?
+    - Are important intermediate steps or operations missing?
+    - Does every requirement directly support the answer?
+    - Can each requirement be independently checked against
+      retrieved evidence?
+
 EXAMPLES:
 
 Question:
