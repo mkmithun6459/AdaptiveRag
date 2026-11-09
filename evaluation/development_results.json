@@ -1,0 +1,395 @@
+{
+    "summary": {
+        "dataset": "development",
+        "total_questions": 20,
+        "successful": 20,
+        "failed": 0,
+        "classification_accuracy_all": 1.0,
+        "classification_accuracy_successful": 1.0,
+        "average_latency_seconds": 3.848
+    },
+    "results": [
+        {
+            "id": 1,
+            "query": "What is the difference between stack and heap memory in C++?",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Explain how memory is allocated in stack memory.",
+                "Explain how memory is allocated in heap memory.",
+                "Compare stack and heap memory in terms of allocation and deallocation.",
+                "Compare stack and heap memory in terms of object lifetime and memory management."
+            ],
+            "generated_requirements": [
+                "Compare Stack and Heap in terms of Memory Allocation.",
+                "Compare Stack and Heap in terms of Lifetime.",
+                "Compare Stack and Heap in terms of Access.",
+                "Compare Stack and Heap in terms of Purpose."
+            ],
+            "type_correct": true,
+            "latency_seconds": 7.925,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 2,
+            "query": "Explain the TCP three-way handshake step by step.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain the initial SYN message sent by the client.",
+                "Explain the SYN-ACK response sent by the server.",
+                "Explain the final ACK sent by the client.",
+                "Explain how these three messages establish a TCP connection."
+            ],
+            "generated_requirements": [
+                "Explain the initial SYN message from the client.",
+                "Explain the SYN-ACK response from the server.",
+                "Explain the final ACK from the client.",
+                "Explain how the exchange establishes a connection."
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.803,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 3,
+            "query": "Explain how Python's Global Interpreter Lock works.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain what the Global Interpreter Lock is.",
+                "Explain how the GIL controls access to Python bytecode execution.",
+                "Explain how the GIL affects multithreading in Python."
+            ],
+            "generated_requirements": [
+                "Explain the purpose of the Global Interpreter Lock (GIL) in Python",
+                "Describe how the GIL is acquired and released",
+                "Explain how the GIL affects multithreading and multiprocessing in Python"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.848,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 4,
+            "query": "Explain the four ACID properties of database transactions.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain Atomicity.",
+                "Explain Consistency.",
+                "Explain Isolation.",
+                "Explain Durability."
+            ],
+            "generated_requirements": [
+                "Define the Atomicity property of database transactions",
+                "Define the Consistency property of database transactions",
+                "Define the Isolation property of database transactions",
+                "Define the Durability property of database transactions"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.642,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 5,
+            "query": "Explain all seven OSI layers and their functions.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain the function of the Physical layer.",
+                "Explain the function of the Data Link layer.",
+                "Explain the function of the Network layer.",
+                "Explain the function of the Transport layer.",
+                "Explain the function of the Session layer.",
+                "Explain the function of the Presentation layer.",
+                "Explain the function of the Application layer."
+            ],
+            "generated_requirements": [
+                "Define the Physical layer (Layer 1) and its function in the OSI model.",
+                "Define the Data Link layer (Layer 2) and its function in the OSI model.",
+                "Define the Network layer (Layer 3) and its function in the OSI model.",
+                "Define the Transport layer (Layer 4) and its function in the OSI model.",
+                "Define the Session layer (Layer 5) and its function in the OSI model.",
+                "Define the Presentation layer (Layer 6) and its function in the OSI model.",
+                "Define the Application layer (Layer 7) and its function in the OSI model."
+            ],
+            "type_correct": true,
+            "latency_seconds": 10.43,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 6,
+            "query": "What is a database index?",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Identify what a database index is.",
+                "Explain its basic purpose in a database."
+            ],
+            "generated_requirements": [
+                "Define a database index",
+                "Explain the purpose of a database index"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.566,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 7,
+            "query": "Define polymorphism in object-oriented programming.",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define polymorphism in object-oriented programming.",
+                "Explain the idea of using a common interface for different implementations."
+            ],
+            "generated_requirements": [
+                "Define polymorphism in object-oriented programming",
+                "Explain how polymorphism allows for multiple forms of an object",
+                "Describe the role of method overriding and method overloading in polymorphism"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.523,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 8,
+            "query": "What are embeddings in a retrieval-augmented generation system?",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define embeddings as numerical representations of information.",
+                "Explain how embeddings represent semantic meaning."
+            ],
+            "generated_requirements": [
+                "Define embeddings in the context of a retrieval-augmented generation system"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.53,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 9,
+            "query": "Explain how database indexing improves query performance.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how an index helps locate database records.",
+                "Explain how indexing can reduce the need to scan an entire table."
+            ],
+            "generated_requirements": [
+                "Explain how database indexing reduces the number of disk I/O operations",
+                "Explain how database indexing improves the efficiency of query execution",
+                "Explain how database indexing enables the database to quickly locate specific data",
+                "Explain how database indexing can reduce the time it takes to execute a query"
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.504,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 10,
+            "query": "Compare TCP and UDP protocols in terms of reliability and connection handling.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare TCP and UDP in terms of connection establishment.",
+                "Compare TCP and UDP in terms of delivery reliability.",
+                "Compare TCP and UDP in terms of error handling and retransmission."
+            ],
+            "generated_requirements": [
+                "Compare TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) in terms of Reliability.",
+                "Compare TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) in terms of Connection Handling."
+            ],
+            "type_correct": true,
+            "latency_seconds": 9.005,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 11,
+            "query": "What are the differences between SQL and NoSQL databases?",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare SQL and NoSQL in terms of data models.",
+                "Compare SQL and NoSQL in terms of schema flexibility.",
+                "Compare SQL and NoSQL in terms of query methods.",
+                "Compare SQL and NoSQL in terms of scalability."
+            ],
+            "generated_requirements": [
+                "Compare SQL databases and NoSQL databases in terms of Data Model.",
+                "Compare SQL databases and NoSQL databases in terms of Schema Flexibility.",
+                "Compare SQL databases and NoSQL databases in terms of Scalability.",
+                "Compare SQL databases and NoSQL databases in terms of Querying and Indexing.",
+                "Compare SQL databases and NoSQL databases in terms of Data Consistency."
+            ],
+            "type_correct": true,
+            "latency_seconds": 9.427,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 12,
+            "query": "How does DNS resolve a domain name?",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain the role of the DNS resolver.",
+                "Explain how DNS servers are queried to resolve a domain name.",
+                "Explain how the resulting IP address is returned to the client."
+            ],
+            "generated_requirements": [
+                "Explain the role of the DNS resolver.",
+                "Explain how DNS servers are queried.",
+                "Explain how the IP address is obtained and returned."
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.284,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 13,
+            "query": "Describe the steps involved in creating a process in Linux.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain how a process creation request is initiated.",
+                "Explain the role of fork() in creating a child process.",
+                "Explain how exec() can replace a process image with a new program."
+            ],
+            "generated_requirements": [
+                "Explain how a process is created in Linux",
+                "Describe the role of the fork system call in process creation",
+                "Explain the role of the exec system call in process creation",
+                "Describe the steps involved in the execve system call",
+                "Explain how the new process inherits its parent's resources"
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.665,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 14,
+            "query": "Explain how garbage collection works internally in Java.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how the JVM identifies objects that are no longer reachable.",
+                "Explain how unreachable objects become eligible for garbage collection.",
+                "Explain how the garbage collector reclaims memory."
+            ],
+            "generated_requirements": [
+                "Explain how the Java Virtual Machine (JVM) identifies garbage objects",
+                "Describe the mark-and-sweep algorithm used by the JVM for garbage collection",
+                "Explain how the JVM compacts the heap to free up memory"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.995,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 15,
+            "query": "Explain how Python manages memory internally.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain the role of Python's memory manager.",
+                "Explain how reference counting is used to manage objects.",
+                "Explain how cyclic garbage collection handles reference cycles."
+            ],
+            "generated_requirements": [
+                "Explain how Python's memory management uses a private heap",
+                "Describe how Python's reference counting mechanism works",
+                "Explain how Python's garbage collection process handles circular references"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.502,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 16,
+            "query": "What are the advantages and disadvantages of virtualization?",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Identify the advantages of virtualization.",
+                "Identify the disadvantages and limitations of virtualization."
+            ],
+            "generated_requirements": [
+                "What are the advantages of virtualization?",
+                "What are the disadvantages of virtualization?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.853,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 17,
+            "query": "Discuss the pros and cons of using cloud computing.",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Explain the benefits of cloud computing.",
+                "Explain the limitations and drawbacks of cloud computing."
+            ],
+            "generated_requirements": [
+                "What are the advantages of using cloud computing?",
+                "What are the disadvantages of using cloud computing?",
+                "Compare the scalability of cloud computing with traditional computing.",
+                "Compare the cost-effectiveness of cloud computing with traditional computing.",
+                "Explain how cloud computing improves collaboration and communication.",
+                "Explain how cloud computing enhances data security and backup."
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.907,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 18,
+            "query": "Which OSI layer is responsible for routing packets between networks?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify the Network layer as responsible for routing packets between networks."
+            ],
+            "generated_requirements": [
+                "What is the function of the Network Layer (Layer 3)?",
+                "What is the role of the Internet Protocol (IP) in the Network Layer?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.298,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 19,
+            "query": "What is the default port number used by DNS?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify port 53 as the default DNS port."
+            ],
+            "generated_requirements": [
+                "What is the default port number used by DNS?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.399,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 20,
+            "query": "Which data structure is commonly used to implement a queue?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify a suitable data structure for implementing a queue."
+            ],
+            "generated_requirements": [
+                "Describe the data structure used to implement a queue",
+                "Explain the characteristics of this data structure"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.855,
+            "status": "SUCCESS"
+        }
+    ]
+}

@@ -5,9 +5,9 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-RESULTS_PATH = BASE_DIR / "requirement_quality_results.json"
+RESULTS_PATH = BASE_DIR / "development_results.json"
 JUDGMENTS_PATH = BASE_DIR / "requirement_quality_judgments.json"
-SCORES_PATH = BASE_DIR / "requirement_quality_scores.json"
+SCORES_PATH = BASE_DIR / "development_quality_scores.json"
 
 SCORE_VALUES = {
     "covered": 1.0,
@@ -47,7 +47,9 @@ def calculate_f1(precision, coverage):
 def evaluate_quality():
 
     with open(RESULTS_PATH, "r", encoding="utf-8") as file:
-        results = json.load(file)
+        results_data = json.load(file)
+
+    results = results_data["results"]
 
     with open(JUDGMENTS_PATH, "r", encoding="utf-8") as file:
         judgments = json.load(file)

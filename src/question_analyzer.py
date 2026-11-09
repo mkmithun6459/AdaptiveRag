@@ -1,5 +1,6 @@
 
 import json
+from matplotlib import text
 from oauthlib.uri_validate import query
 import ollama
 
@@ -166,15 +167,12 @@ Return ONLY valid JSON:
 
 import re
 
-
-
-
 def classify_question(query):
-    """Classify question type using explicit linguistic patterns."""
+    """Classify questions using explicit linguistic patterns."""
 
     text = query.lower().strip()
 
-    # Comparison
+    # 1. Comparison
     if re.search(
         r"\b(difference between|differences between|"
         r"compare|comparison|contrast|similarities between)\b",
@@ -182,7 +180,7 @@ def classify_question(query):
     ):
         return "comparison"
 
-    # Advantages and disadvantages
+    # 2. Advantages and disadvantages
     if re.search(
         r"\b(advantages and disadvantages|pros and cons|"
         r"benefits and drawbacks)\b",
@@ -190,7 +188,7 @@ def classify_question(query):
     ):
         return "advantages_disadvantages"
 
-    # Explicitly requested processes
+    # 3. Process
     if re.search(
         r"\b(step by step|steps involved|steps to|"
         r"stages involved|procedure|process of|"
@@ -199,20 +197,30 @@ def classify_question(query):
     ):
         return "process"
 
-    # Internal mechanisms
+    # 4. Internal mechanisms
     if re.search(
-        r"\b(how does .* work internally|"
-        r"internal working|working mechanism|"
-        r"how .* works internally|how .* works)\b",
+        r"\b(internally|internal working|working mechanism|"
+        r"how does .* work(?: internally)?|"
+        r"how .* works(?: internally)?|"
+        r"how .* manages? .* internally)\b",
         text
     ):
         return "mechanism"
 
-    # Explicit definitions
+    # 5. Explicit factual questions
+    if re.search(
+        r"\b(default port|port number|which layer|"
+        r"which protocol|which data structure|"
+        r"what status code|what year|how many)\b",
+        text
+    ):
+        return "factual"
+
+    # 6. Explicit definitions
     if re.match(r"^(define|what is|what are)\b", text):
         return "definition"
 
-    # Explanations
+    # 7. Explanations
     if re.match(r"^(explain|describe|discuss)\b", text):
         return "explanation"
 

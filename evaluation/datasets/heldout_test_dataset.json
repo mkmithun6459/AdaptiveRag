@@ -1,0 +1,290 @@
+
+[
+  {
+    "id": 101,
+    "query": "What is cache coherence in a multiprocessor system?",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define cache coherence.",
+      "Explain why consistency between cached copies of shared data is necessary."
+    ]
+  },
+  {
+    "id": 102,
+    "query": "Define deadlock in an operating system.",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define deadlock in an operating system.",
+      "Explain the condition in which processes wait indefinitely for resources."
+    ]
+  },
+  {
+    "id": 103,
+    "query": "What is a REST API?",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define a REST API.",
+      "Identify its role in communication between software systems."
+    ]
+  },
+  {
+    "id": 104,
+    "query": "What is a vector database?",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define a vector database.",
+      "Explain that it stores and retrieves vector representations."
+    ]
+  },
+  {
+    "id": 105,
+    "query": "Explain why normalization is used in relational databases.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain how normalization organizes relational database tables.",
+      "Explain how normalization reduces data redundancy.",
+      "Explain how normalization helps prevent insertion, update, and deletion anomalies."
+    ]
+  },
+  {
+    "id": 106,
+    "query": "Explain how HTTPS protects information transmitted over a network.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain how HTTPS uses TLS to secure communication.",
+      "Explain how encryption protects transmitted data.",
+      "Explain how authentication helps verify the server."
+    ]
+  },
+  {
+    "id": 107,
+    "query": "Explain why context windows matter in large language models.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain what a context window represents.",
+      "Explain how context-window size limits the information processed in one interaction.",
+      "Explain how context-window limitations affect long conversations or documents."
+    ]
+  },
+  {
+    "id": 108,
+    "query": "Explain the purpose of virtual memory in an operating system.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain the purpose of virtual memory.",
+      "Explain how virtual memory provides processes with virtual address spaces.",
+      "Explain how virtual memory allows physical memory to be used efficiently."
+    ]
+  },
+  {
+    "id": 109,
+    "query": "Explain how load balancing improves the availability of a web application.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain how load balancing distributes incoming requests across servers.",
+      "Explain how distribution prevents a single server from becoming overloaded.",
+      "Explain how health checks or failover can maintain service availability."
+    ]
+  },
+  {
+    "id": 110,
+    "query": "Compare processes and threads in terms of memory sharing and resource overhead.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare processes and threads in terms of address-space isolation.",
+      "Compare processes and threads in terms of resource sharing.",
+      "Compare processes and threads in terms of creation and context-switching overhead."
+    ]
+  },
+  {
+    "id": 111,
+    "query": "Compare REST and GraphQL in terms of data retrieval and API requests.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare REST and GraphQL in terms of how clients request data.",
+      "Compare REST and GraphQL in terms of retrieving related or multiple resources.",
+      "Compare REST and GraphQL in terms of API endpoint structure."
+    ]
+  },
+  {
+    "id": 112,
+    "query": "Compare symmetric and asymmetric encryption.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare symmetric and asymmetric encryption in terms of key usage.",
+      "Compare symmetric and asymmetric encryption in terms of performance.",
+      "Compare symmetric and asymmetric encryption in terms of key distribution."
+    ]
+  },
+  {
+    "id": 113,
+    "query": "Compare relational databases and document databases in terms of data organization and querying.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare relational and document databases in terms of data organization.",
+      "Compare relational and document databases in terms of schema flexibility.",
+      "Compare relational and document databases in terms of querying and relationships."
+    ]
+  },
+  {
+    "id": 114,
+    "query": "Compare precision and recall in information retrieval.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Define precision in terms of retrieved relevant results.",
+      "Define recall in terms of all relevant results.",
+      "Compare precision and recall in terms of what retrieval errors they emphasize."
+    ]
+  },
+  {
+    "id": 115,
+    "query": "Describe the sequence of events that occurs when a browser loads a webpage.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain how the browser resolves the website's domain name.",
+      "Explain how the browser establishes a network connection with the server.",
+      "Explain how the browser sends an HTTP request and receives a response.",
+      "Explain how the browser processes and renders the returned resources."
+    ]
+  },
+  {
+    "id": 116,
+    "query": "Describe the steps a compiler follows to translate source code into an executable.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain lexical analysis.",
+      "Explain syntax analysis and parsing.",
+      "Explain semantic analysis.",
+      "Explain code generation and the production of executable output."
+    ]
+  },
+  {
+    "id": 117,
+    "query": "Explain the steps involved in obtaining an IP address through DHCP.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain the DHCP Discover message.",
+      "Explain the DHCP Offer message.",
+      "Explain the DHCP Request message.",
+      "Explain the DHCP Acknowledgment message."
+    ]
+  },
+  {
+    "id": 118,
+    "query": "Describe the steps involved in committing a database transaction.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain how transaction operations are performed.",
+      "Explain how the database validates or prepares the transaction for commitment.",
+      "Explain how the commit operation makes the transaction's changes permanent."
+    ]
+  },
+  {
+    "id": 119,
+    "query": "Explain how the self-attention mechanism in a Transformer works.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how input representations are transformed into queries, keys, and values.",
+      "Explain how attention scores are calculated using queries and keys.",
+      "Explain how attention weights are used to combine value vectors."
+    ]
+  },
+  {
+    "id": 120,
+    "query": "Explain how a B-tree index supports efficient database lookups.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how keys are organized across B-tree nodes.",
+      "Explain how a search follows the tree to locate a key.",
+      "Explain how the balanced tree structure reduces lookup complexity."
+    ]
+  },
+  {
+    "id": 121,
+    "query": "Explain how CPU cache levels reduce average memory access latency.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how frequently accessed data is stored in CPU caches.",
+      "Explain how cache hits and cache misses affect memory access.",
+      "Explain how multiple cache levels help reduce average memory access latency."
+    ]
+  },
+  {
+    "id": 122,
+    "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how a digital signature is generated using a private key.",
+      "Explain how a public key is used to verify a digital signature.",
+      "Explain how signature verification helps detect changes to signed data."
+    ]
+  },
+  {
+    "id": 123,
+    "query": "What are the advantages and disadvantages of microservices architecture?",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Identify the advantages of microservices architecture.",
+      "Identify the disadvantages and operational challenges of microservices architecture."
+    ]
+  },
+  {
+    "id": 124,
+    "query": "Discuss the benefits and drawbacks of serverless computing.",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Identify the benefits of serverless computing.",
+      "Identify the drawbacks and limitations of serverless computing."
+    ]
+  },
+  {
+    "id": 125,
+    "query": "What are the pros and cons of using a statically typed programming language?",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Identify the advantages of static typing.",
+      "Identify the disadvantages or limitations of static typing."
+    ]
+  },
+  {
+    "id": 126,
+    "query": "Explain the advantages and disadvantages of edge computing.",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Identify the advantages of edge computing.",
+      "Identify the disadvantages and limitations of edge computing."
+    ]
+  },
+  {
+    "id": 127,
+    "query": "Which HTTP status code indicates that a requested resource was not found?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify HTTP status code 404 as indicating that a requested resource was not found."
+    ]
+  },
+  {
+    "id": 128,
+    "query": "Which OSI layer is responsible for end-to-end transport using TCP?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify the Transport layer as the OSI layer associated with TCP."
+    ]
+  },
+  {
+    "id": 129,
+    "query": "What is the default port number for SSH?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify TCP port 22 as the default SSH port."
+    ]
+  },
+  {
+    "id": 130,
+    "query": "Which data structure follows the Last In, First Out principle?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify a stack as the data structure that follows the Last In, First Out principle."
+    ]
+  }
+]

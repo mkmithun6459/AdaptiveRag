@@ -1,9 +1,9 @@
 {
     "summary": {
         "questions_scored": 5,
-        "average_coverage": 0.8667,
-        "average_precision": 0.9417,
-        "average_requirement_f1": 0.8939,
+        "average_coverage": 0.8917,
+        "average_precision": 0.9167,
+        "average_requirement_f1": 0.903,
         "question_type_accuracy": 1.0,
         "average_latency_seconds": 4.608
     },
@@ -11,9 +11,9 @@
         {
             "id": 1,
             "query": "What is the difference between stack and heap memory in C++?",
-            "coverage": 0.5,
-            "precision": 0.875,
-            "requirement_f1": 0.6364,
+            "coverage": 0.625,
+            "precision": 0.75,
+            "requirement_f1": 0.6818,
             "type_correct": true,
             "latency_seconds": 4.248
         },

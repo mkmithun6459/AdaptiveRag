@@ -1,28 +1,103 @@
 
 [
-    {
-        "id": 1,
-        "coverage": ["partial", "partial", "partial", "partial"],
-        "precision": ["relevant", "relevant", "relevant", "partial"]
-    },
-    {
-        "id": 2,
-        "coverage": ["covered", "covered", "covered", "covered"],
-        "precision": ["relevant", "relevant", "relevant", "relevant"]
-    },
-    {
-        "id": 3,
-        "coverage": ["covered", "partial", "covered"],
-        "precision": ["relevant", "relevant", "partial"]
-    },
-    {
-        "id": 4,
-        "coverage": ["covered", "covered", "covered", "covered"],
-        "precision": ["relevant", "relevant", "relevant", "relevant"]
-    },
-    {
-        "id": 5,
-        "coverage": ["covered", "covered", "covered", "covered", "covered", "covered", "covered"],
-        "precision": ["relevant", "relevant", "relevant", "relevant", "relevant", "relevant", "relevant"]
-    }
+  {
+    "id": 1,
+    "coverage": ["partial", "partial", "partial", "covered"],
+    "precision": ["relevant", "relevant", "partial", "partial"]
+  },
+  {
+    "id": 2,
+    "coverage": ["covered", "covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 3,
+    "coverage": ["covered", "partial", "covered"],
+    "precision": ["relevant", "relevant", "partial"]
+  },
+  {
+    "id": 4,
+    "coverage": ["covered", "covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 5,
+    "coverage": ["covered", "covered", "covered", "covered", "covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "relevant", "relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 6,
+    "coverage": ["covered", "covered"],
+    "precision": ["relevant", "relevant"]
+  },
+  {
+    "id": 7,
+    "coverage": ["covered", "partial"],
+    "precision": ["relevant", "relevant", "partial"]
+  },
+  {
+    "id": 8,
+    "coverage": ["partial", "partial"],
+    "precision": ["relevant"]
+  },
+  {
+    "id": 9,
+    "coverage": ["covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "partial"]
+  },
+  {
+    "id": 10,
+    "coverage": ["covered", "covered", "partial"],
+    "precision": ["relevant", "relevant"]
+  },
+  {
+    "id": 11,
+    "coverage": ["covered", "covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 12,
+    "coverage": ["covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 13,
+    "coverage": ["partial", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant", "partial", "partial"]
+  },
+  {
+    "id": 14,
+    "coverage": ["partial", "missing", "partial"],
+    "precision": ["relevant", "partial", "partial"]
+  },
+  {
+    "id": 15,
+    "coverage": ["covered", "covered", "covered"],
+    "precision": ["relevant", "relevant", "relevant"]
+  },
+  {
+    "id": 16,
+    "coverage": ["covered", "covered"],
+    "precision": ["relevant", "relevant"]
+  },
+  {
+    "id": 17,
+    "coverage": ["covered", "covered"],
+    "precision": ["relevant", "relevant", "partial", "partial", "relevant", "relevant"]
+  },
+  {
+    "id": 18,
+    "coverage": ["partial"],
+    "precision": ["relevant", "relevant"]
+  },
+  {
+    "id": 19,
+    "coverage": ["missing"],
+    "precision": ["partial"]
+  },
+  {
+    "id": 20,
+    "coverage": ["partial"],
+    "precision": ["relevant", "partial"]
+  }
 ]

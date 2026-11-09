@@ -1,0 +1,199 @@
+
+[
+  {
+    "id": 1,
+    "query": "What is the difference between stack and heap memory in C++?",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Explain how memory is allocated in stack memory.",
+      "Explain how memory is allocated in heap memory.",
+      "Compare stack and heap memory in terms of allocation and deallocation.",
+      "Compare stack and heap memory in terms of object lifetime and memory management."
+    ]
+  },
+  {
+    "id": 2,
+    "query": "Explain the TCP three-way handshake step by step.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain the initial SYN message sent by the client.",
+      "Explain the SYN-ACK response sent by the server.",
+      "Explain the final ACK sent by the client.",
+      "Explain how these three messages establish a TCP connection."
+    ]
+  },
+  {
+    "id": 3,
+    "query": "Explain how Python's Global Interpreter Lock works.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain what the Global Interpreter Lock is.",
+      "Explain how the GIL controls access to Python bytecode execution.",
+      "Explain how the GIL affects multithreading in Python."
+    ]
+  },
+  {
+    "id": 4,
+    "query": "Explain the four ACID properties of database transactions.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain Atomicity.",
+      "Explain Consistency.",
+      "Explain Isolation.",
+      "Explain Durability."
+    ]
+  },
+  {
+    "id": 5,
+    "query": "Explain all seven OSI layers and their functions.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain the function of the Physical layer.",
+      "Explain the function of the Data Link layer.",
+      "Explain the function of the Network layer.",
+      "Explain the function of the Transport layer.",
+      "Explain the function of the Session layer.",
+      "Explain the function of the Presentation layer.",
+      "Explain the function of the Application layer."
+    ]
+  },
+  {
+    "id": 6,
+    "query": "What is a database index?",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Identify what a database index is.",
+      "Explain its basic purpose in a database."
+    ]
+  },
+  {
+    "id": 7,
+    "query": "Define polymorphism in object-oriented programming.",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define polymorphism in object-oriented programming.",
+      "Explain the idea of using a common interface for different implementations."
+    ]
+  },
+  {
+    "id": 8,
+    "query": "What are embeddings in a retrieval-augmented generation system?",
+    "expected_type": "definition",
+    "expected_requirements": [
+      "Define embeddings as numerical representations of information.",
+      "Explain how embeddings represent semantic meaning."
+    ]
+  },
+  {
+    "id": 9,
+    "query": "Explain how database indexing improves query performance.",
+    "expected_type": "explanation",
+    "expected_requirements": [
+      "Explain how an index helps locate database records.",
+      "Explain how indexing can reduce the need to scan an entire table."
+    ]
+  },
+  {
+    "id": 10,
+    "query": "Compare TCP and UDP protocols in terms of reliability and connection handling.",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare TCP and UDP in terms of connection establishment.",
+      "Compare TCP and UDP in terms of delivery reliability.",
+      "Compare TCP and UDP in terms of error handling and retransmission."
+    ]
+  },
+  {
+    "id": 11,
+    "query": "What are the differences between SQL and NoSQL databases?",
+    "expected_type": "comparison",
+    "expected_requirements": [
+      "Compare SQL and NoSQL in terms of data models.",
+      "Compare SQL and NoSQL in terms of schema flexibility.",
+      "Compare SQL and NoSQL in terms of query methods.",
+      "Compare SQL and NoSQL in terms of scalability."
+    ]
+  },
+  {
+    "id": 12,
+    "query": "How does DNS resolve a domain name?",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain the role of the DNS resolver.",
+      "Explain how DNS servers are queried to resolve a domain name.",
+      "Explain how the resulting IP address is returned to the client."
+    ]
+  },
+  {
+    "id": 13,
+    "query": "Describe the steps involved in creating a process in Linux.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain how a process creation request is initiated.",
+      "Explain the role of fork() in creating a child process.",
+      "Explain how exec() can replace a process image with a new program."
+    ]
+  },
+  {
+    "id": 14,
+    "query": "Explain how garbage collection works internally in Java.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how the JVM identifies objects that are no longer reachable.",
+      "Explain how unreachable objects become eligible for garbage collection.",
+      "Explain how the garbage collector reclaims memory."
+    ]
+  },
+  {
+    "id": 15,
+    "query": "Explain how Python manages memory internally.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain the role of Python's memory manager.",
+      "Explain how reference counting is used to manage objects.",
+      "Explain how cyclic garbage collection handles reference cycles."
+    ]
+  },
+  {
+    "id": 16,
+    "query": "What are the advantages and disadvantages of virtualization?",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Identify the advantages of virtualization.",
+      "Identify the disadvantages and limitations of virtualization."
+    ]
+  },
+  {
+    "id": 17,
+    "query": "Discuss the pros and cons of using cloud computing.",
+    "expected_type": "advantages_disadvantages",
+    "expected_requirements": [
+      "Explain the benefits of cloud computing.",
+      "Explain the limitations and drawbacks of cloud computing."
+    ]
+  },
+  {
+    "id": 18,
+    "query": "Which OSI layer is responsible for routing packets between networks?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify the Network layer as responsible for routing packets between networks."
+    ]
+  },
+  {
+    "id": 19,
+    "query": "What is the default port number used by DNS?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify port 53 as the default DNS port."
+    ]
+  },
+  {
+    "id": 20,
+    "query": "Which data structure is commonly used to implement a queue?",
+    "expected_type": "factual",
+    "expected_requirements": [
+      "Identify a suitable data structure for implementing a queue."
+    ]
+  }
+]

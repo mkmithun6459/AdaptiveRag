@@ -1,0 +1,192 @@
+{
+    "summary": {
+        "questions_scored": 20,
+        "average_coverage": 0.7854,
+        "average_precision": 0.8921,
+        "average_requirement_f1": 0.8125,
+        "question_type_accuracy": 1.0,
+        "average_latency_seconds": 3.848
+    },
+    "question_scores": [
+        {
+            "id": 1,
+            "query": "What is the difference between stack and heap memory in C++?",
+            "coverage": 0.625,
+            "precision": 0.75,
+            "requirement_f1": 0.6818,
+            "type_correct": true,
+            "latency_seconds": 7.925
+        },
+        {
+            "id": 2,
+            "query": "Explain the TCP three-way handshake step by step.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.803
+        },
+        {
+            "id": 3,
+            "query": "Explain how Python's Global Interpreter Lock works.",
+            "coverage": 0.8333,
+            "precision": 0.8333,
+            "requirement_f1": 0.8333,
+            "type_correct": true,
+            "latency_seconds": 2.848
+        },
+        {
+            "id": 4,
+            "query": "Explain the four ACID properties of database transactions.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.642
+        },
+        {
+            "id": 5,
+            "query": "Explain all seven OSI layers and their functions.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 10.43
+        },
+        {
+            "id": 6,
+            "query": "What is a database index?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 1.566
+        },
+        {
+            "id": 7,
+            "query": "Define polymorphism in object-oriented programming.",
+            "coverage": 0.75,
+            "precision": 0.8333,
+            "requirement_f1": 0.7895,
+            "type_correct": true,
+            "latency_seconds": 2.523
+        },
+        {
+            "id": 8,
+            "query": "What are embeddings in a retrieval-augmented generation system?",
+            "coverage": 0.5,
+            "precision": 1.0,
+            "requirement_f1": 0.6667,
+            "type_correct": true,
+            "latency_seconds": 1.53
+        },
+        {
+            "id": 9,
+            "query": "Explain how database indexing improves query performance.",
+            "coverage": 1.0,
+            "precision": 0.875,
+            "requirement_f1": 0.9333,
+            "type_correct": true,
+            "latency_seconds": 3.504
+        },
+        {
+            "id": 10,
+            "query": "Compare TCP and UDP protocols in terms of reliability and connection handling.",
+            "coverage": 0.8333,
+            "precision": 1.0,
+            "requirement_f1": 0.9091,
+            "type_correct": true,
+            "latency_seconds": 9.005
+        },
+        {
+            "id": 11,
+            "query": "What are the differences between SQL and NoSQL databases?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 9.427
+        },
+        {
+            "id": 12,
+            "query": "How does DNS resolve a domain name?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.284
+        },
+        {
+            "id": 13,
+            "query": "Describe the steps involved in creating a process in Linux.",
+            "coverage": 0.8333,
+            "precision": 0.8,
+            "requirement_f1": 0.8163,
+            "type_correct": true,
+            "latency_seconds": 3.665
+        },
+        {
+            "id": 14,
+            "query": "Explain how garbage collection works internally in Java.",
+            "coverage": 0.3333,
+            "precision": 0.6667,
+            "requirement_f1": 0.4444,
+            "type_correct": true,
+            "latency_seconds": 2.995
+        },
+        {
+            "id": 15,
+            "query": "Explain how Python manages memory internally.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.502
+        },
+        {
+            "id": 16,
+            "query": "What are the advantages and disadvantages of virtualization?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 1.853
+        },
+        {
+            "id": 17,
+            "query": "Discuss the pros and cons of using cloud computing.",
+            "coverage": 1.0,
+            "precision": 0.8333,
+            "requirement_f1": 0.9091,
+            "type_correct": true,
+            "latency_seconds": 3.907
+        },
+        {
+            "id": 18,
+            "query": "Which OSI layer is responsible for routing packets between networks?",
+            "coverage": 0.5,
+            "precision": 1.0,
+            "requirement_f1": 0.6667,
+            "type_correct": true,
+            "latency_seconds": 2.298
+        },
+        {
+            "id": 19,
+            "query": "What is the default port number used by DNS?",
+            "coverage": 0.0,
+            "precision": 0.5,
+            "requirement_f1": 0.0,
+            "type_correct": true,
+            "latency_seconds": 1.399
+        },
+        {
+            "id": 20,
+            "query": "Which data structure is commonly used to implement a queue?",
+            "coverage": 0.5,
+            "precision": 0.75,
+            "requirement_f1": 0.6,
+            "type_correct": true,
+            "latency_seconds": 1.855
+        }
+    ]
+}
