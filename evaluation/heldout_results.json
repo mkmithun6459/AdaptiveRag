@@ -1,0 +1,581 @@
+{
+    "summary": {
+        "dataset": "heldout",
+        "total_questions": 30,
+        "successful": 30,
+        "failed": 0,
+        "classification_accuracy_all": 0.8333,
+        "classification_accuracy_successful": 0.8333,
+        "average_latency_seconds": 3.487
+    },
+    "results": [
+        {
+            "id": 101,
+            "query": "What is cache coherence in a multiprocessor system?",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define cache coherence.",
+                "Explain why consistency between cached copies of shared data is necessary."
+            ],
+            "generated_requirements": [
+                "Define cache coherence in a multiprocessor system",
+                "Explain the importance of cache coherence in a multiprocessor system"
+            ],
+            "type_correct": true,
+            "latency_seconds": 5.742,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 102,
+            "query": "Define deadlock in an operating system.",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define deadlock in an operating system.",
+                "Explain the condition in which processes wait indefinitely for resources."
+            ],
+            "generated_requirements": [
+                "Define deadlock in the context of operating systems",
+                "Explain the essential characteristics of deadlock"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.687,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 103,
+            "query": "What is a REST API?",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define a REST API.",
+                "Identify its role in communication between software systems."
+            ],
+            "generated_requirements": [
+                "Define what a REST API is",
+                "Explain its fundamental characteristics"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.52,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 104,
+            "query": "What is a vector database?",
+            "expected_type": "definition",
+            "predicted_type": "definition",
+            "expected_requirements": [
+                "Define a vector database.",
+                "Explain that it stores and retrieves vector representations."
+            ],
+            "generated_requirements": [
+                "Define what a vector database is",
+                "Explain the characteristics of a vector database"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.677,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 105,
+            "query": "Explain why normalization is used in relational databases.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how normalization organizes relational database tables.",
+                "Explain how normalization reduces data redundancy.",
+                "Explain how normalization helps prevent insertion, update, and deletion anomalies."
+            ],
+            "generated_requirements": [
+                "Define what normalization is in the context of relational databases.",
+                "Explain why data redundancy is a problem in relational databases.",
+                "Explain how normalization solves the problem of data redundancy.",
+                "Explain the benefits of using normalization in relational databases."
+            ],
+            "type_correct": true,
+            "latency_seconds": 5.464,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 106,
+            "query": "Explain how HTTPS protects information transmitted over a network.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how HTTPS uses TLS to secure communication.",
+                "Explain how encryption protects transmitted data.",
+                "Explain how authentication helps verify the server."
+            ],
+            "generated_requirements": [
+                "Describe how SSL/TLS encryption works",
+                "Explain how the TLS handshake establishes a secure connection",
+                "Identify the role of certificates in verifying the identity of the server",
+                "Describe how the encryption and decryption process protects data in transit",
+                "Explain how the TLS protocol ensures the integrity and authenticity of the data"
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.769,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 107,
+            "query": "Explain why context windows matter in large language models.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain what a context window represents.",
+                "Explain how context-window size limits the information processed in one interaction.",
+                "Explain how context-window limitations affect long conversations or documents."
+            ],
+            "generated_requirements": [
+                "Define what a context window is in the context of large language models.",
+                "Explain why context windows matter in large language models.",
+                "Compare the importance of context windows in large language models to their importance in other types of models or applications."
+            ],
+            "type_correct": true,
+            "latency_seconds": 4.763,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 108,
+            "query": "Explain the purpose of virtual memory in an operating system.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain the purpose of virtual memory.",
+                "Explain how virtual memory provides processes with virtual address spaces.",
+                "Explain how virtual memory allows physical memory to be used efficiently."
+            ],
+            "generated_requirements": [
+                "Define the purpose of virtual memory in an operating system",
+                "Explain how virtual memory helps manage physical memory",
+                "Describe the benefits of using virtual memory"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.329,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 109,
+            "query": "Explain how load balancing improves the availability of a web application.",
+            "expected_type": "explanation",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how load balancing distributes incoming requests across servers.",
+                "Explain how distribution prevents a single server from becoming overloaded.",
+                "Explain how health checks or failover can maintain service availability."
+            ],
+            "generated_requirements": [
+                "Define load balancing and its role in improving availability",
+                "Explain how load balancing distributes incoming traffic across multiple servers",
+                "Describe how this distribution improves the overall availability of the web application",
+                "Identify the benefits of load balancing in terms of fault tolerance and scalability"
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.267,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 110,
+            "query": "Compare processes and threads in terms of memory sharing and resource overhead.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare processes and threads in terms of address-space isolation.",
+                "Compare processes and threads in terms of resource sharing.",
+                "Compare processes and threads in terms of creation and context-switching overhead."
+            ],
+            "generated_requirements": [
+                "Compare Processes and Threads in terms of Memory Sharing.",
+                "Compare Processes and Threads in terms of Resource Overhead."
+            ],
+            "type_correct": true,
+            "latency_seconds": 4.614,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 111,
+            "query": "Compare REST and GraphQL in terms of data retrieval and API requests.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare REST and GraphQL in terms of how clients request data.",
+                "Compare REST and GraphQL in terms of retrieving related or multiple resources.",
+                "Compare REST and GraphQL in terms of API endpoint structure."
+            ],
+            "generated_requirements": [
+                "Compare REST (Representational State of Art) and GraphQL in terms of Query-based vs. Resource-based.",
+                "Compare REST (Representational State of Art) and GraphQL in terms of Data Retrieval Efficiency.",
+                "Compare REST (Representational State of Art) and GraphQL in terms of API Request Complexity.",
+                "Compare REST (Representational State of Art) and GraphQL in terms of Schema Definition and Validation.",
+                "Compare REST (Representational State of Art) and GraphQL in terms of Error Handling and Debugging."
+            ],
+            "type_correct": true,
+            "latency_seconds": 6.652,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 112,
+            "query": "Compare symmetric and asymmetric encryption.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare symmetric and asymmetric encryption in terms of key usage.",
+                "Compare symmetric and asymmetric encryption in terms of performance.",
+                "Compare symmetric and asymmetric encryption in terms of key distribution."
+            ],
+            "generated_requirements": [
+                "Compare Symmetric Encryption and Asymmetric Encryption in terms of Key Exchange.",
+                "Compare Symmetric Encryption and Asymmetric Encryption in terms of Encryption Speed.",
+                "Compare Symmetric Encryption and Asymmetric Encryption in terms of Key Management.",
+                "Compare Symmetric Encryption and Asymmetric Encryption in terms of Security.",
+                "Compare Symmetric Encryption and Asymmetric Encryption in terms of Key Revocation."
+            ],
+            "type_correct": true,
+            "latency_seconds": 4.802,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 113,
+            "query": "Compare relational databases and document databases in terms of data organization and querying.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Compare relational and document databases in terms of data organization.",
+                "Compare relational and document databases in terms of schema flexibility.",
+                "Compare relational and document databases in terms of querying and relationships."
+            ],
+            "generated_requirements": [
+                "Compare Relational Databases and Document Databases in terms of Data Organization.",
+                "Compare Relational Databases and Document Databases in terms of Querying."
+            ],
+            "type_correct": true,
+            "latency_seconds": 4.985,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 114,
+            "query": "Compare precision and recall in information retrieval.",
+            "expected_type": "comparison",
+            "predicted_type": "comparison",
+            "expected_requirements": [
+                "Define precision in terms of retrieved relevant results.",
+                "Define recall in terms of all relevant results.",
+                "Compare precision and recall in terms of what retrieval errors they emphasize."
+            ],
+            "generated_requirements": [
+                "Compare Precision and Recall in terms of Measuring relevance.",
+                "Compare Precision and Recall in terms of Trade-off between relevant and irrelevant results.",
+                "Compare Precision and Recall in terms of Impact on search engine performance.",
+                "Compare Precision and Recall in terms of Relationship to user satisfaction.",
+                "Compare Precision and Recall in terms of Importance in information retrieval evaluation."
+            ],
+            "type_correct": true,
+            "latency_seconds": 6.529,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 115,
+            "query": "Describe the sequence of events that occurs when a browser loads a webpage.",
+            "expected_type": "process",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how the browser resolves the website's domain name.",
+                "Explain how the browser establishes a network connection with the server.",
+                "Explain how the browser sends an HTTP request and receives a response.",
+                "Explain how the browser processes and renders the returned resources."
+            ],
+            "generated_requirements": [
+                "Explain how the browser initiates the request to load the webpage.",
+                "Explain how the browser sends the request to the DNS server.",
+                "Explain how the DNS server resolves the domain name.",
+                "Explain how the browser establishes a connection with the web server.",
+                "Explain how the web server processes the request and sends the HTML response.",
+                "Explain how the browser receives and interprets the HTML response."
+            ],
+            "type_correct": false,
+            "latency_seconds": 4.645,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "expected_type": "process",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain lexical analysis.",
+                "Explain syntax analysis and parsing.",
+                "Explain semantic analysis.",
+                "Explain code generation and the production of executable output."
+            ],
+            "generated_requirements": [
+                "Describe the pre-processing step in the compilation process.",
+                "Explain the compilation step in the compilation process.",
+                "Describe the assembly step in the compilation process.",
+                "Explain the linking step in the compilation process.",
+                "Describe the loading step in the compilation process."
+            ],
+            "type_correct": false,
+            "latency_seconds": 3.268,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 117,
+            "query": "Explain the steps involved in obtaining an IP address through DHCP.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain the DHCP Discover message.",
+                "Explain the DHCP Offer message.",
+                "Explain the DHCP Request message.",
+                "Explain the DHCP Acknowledgment message."
+            ],
+            "generated_requirements": [
+                "Explain the process of a client sending a DHCPDISCOVER message to a DHCP server.",
+                "Explain how the DHCP server responds with a DHCPOFFER message.",
+                "Explain how the client selects a DHCP offer and sends a DHCPREQUEST message.",
+                "Explain how the DHCP server assigns the IP address and sends a DHCPACK message.",
+                "Explain how the client configures its network interface with the obtained IP address."
+            ],
+            "type_correct": true,
+            "latency_seconds": 4.711,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 118,
+            "query": "Describe the steps involved in committing a database transaction.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain how transaction operations are performed.",
+                "Explain how the database validates or prepares the transaction for commitment.",
+                "Explain how the commit operation makes the transaction's changes permanent."
+            ],
+            "generated_requirements": [
+                "Explain how a transaction begins",
+                "Explain how database operations are executed",
+                "Explain how a transaction is committed"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.057,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 119,
+            "query": "Explain how the self-attention mechanism in a Transformer works.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how input representations are transformed into queries, keys, and values.",
+                "Explain how attention scores are calculated using queries and keys.",
+                "Explain how attention weights are used to combine value vectors."
+            ],
+            "generated_requirements": [
+                "Explain the role of the query vector in self-attention",
+                "Explain the role of the key vector in self-attention",
+                "Explain the role of the value vector in self-attention",
+                "Describe how the attention weights are calculated",
+                "Explain how the output is computed using the attention weights"
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.787,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "expected_type": "mechanism",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how keys are organized across B-tree nodes.",
+                "Explain how a search follows the tree to locate a key.",
+                "Explain how the balanced tree structure reduces lookup complexity."
+            ],
+            "generated_requirements": [
+                "Describe the structure of a B-tree index",
+                "Explain how the B-tree index supports efficient database lookups",
+                "Compare the B-tree index to other indexing methods",
+                "Explain the advantages of using a B-tree index for database lookups"
+            ],
+            "type_correct": false,
+            "latency_seconds": 3.162,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "expected_type": "mechanism",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how frequently accessed data is stored in CPU caches.",
+                "Explain how cache hits and cache misses affect memory access.",
+                "Explain how multiple cache levels help reduce average memory access latency."
+            ],
+            "generated_requirements": [
+                "Describe the role of Level 1 (L1) cache in reducing memory access latency",
+                "Explain how Level 2 (L2) cache reduces memory access latency compared to L1 cache",
+                "Describe how Level 3 (L3) cache reduces memory access latency compared to L2 cache",
+                "Compare the average memory access latency with and without CPU cache levels"
+            ],
+            "type_correct": false,
+            "latency_seconds": 4.198,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "expected_type": "mechanism",
+            "predicted_type": "explanation",
+            "expected_requirements": [
+                "Explain how a digital signature is generated using a private key.",
+                "Explain how a public key is used to verify a digital signature.",
+                "Explain how signature verification helps detect changes to signed data."
+            ],
+            "generated_requirements": [
+                "Define what public-key digital signatures are and their purpose.",
+                "Explain how public-key digital signatures provide authenticity.",
+                "Explain how public-key digital signatures provide integrity.",
+                "Compare the role of public-key digital signatures in ensuring authenticity and integrity with other digital signature schemes."
+            ],
+            "type_correct": false,
+            "latency_seconds": 3.263,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 123,
+            "query": "What are the advantages and disadvantages of microservices architecture?",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Identify the advantages of microservices architecture.",
+                "Identify the disadvantages and operational challenges of microservices architecture."
+            ],
+            "generated_requirements": [
+                "What are the advantages of microservices architecture?",
+                "What are the disadvantages of microservices architecture?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.59,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 124,
+            "query": "Discuss the benefits and drawbacks of serverless computing.",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Identify the benefits of serverless computing.",
+                "Identify the drawbacks and limitations of serverless computing."
+            ],
+            "generated_requirements": [
+                "Identify the benefits of serverless computing.",
+                "Explain the drawbacks of serverless computing.",
+                "Compare the benefits and drawbacks of serverless computing."
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.299,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 125,
+            "query": "What are the pros and cons of using a statically typed programming language?",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Identify the advantages of static typing.",
+                "Identify the disadvantages or limitations of static typing."
+            ],
+            "generated_requirements": [
+                "What are the advantages of using a statically typed programming language?",
+                "What are the disadvantages of using a statically typed programming language?",
+                "Compare statically typed programming languages and dynamically typed programming languages in terms of type safety."
+            ],
+            "type_correct": true,
+            "latency_seconds": 2.947,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 126,
+            "query": "Explain the advantages and disadvantages of edge computing.",
+            "expected_type": "advantages_disadvantages",
+            "predicted_type": "advantages_disadvantages",
+            "expected_requirements": [
+                "Identify the advantages of edge computing.",
+                "Identify the disadvantages and limitations of edge computing."
+            ],
+            "generated_requirements": [
+                "Identify the primary advantages of edge computing.",
+                "Explain the reduced latency advantage.",
+                "Explain the reduced data transmission advantage.",
+                "Explain the reduced processing load advantage.",
+                "Identify the primary disadvantages of edge computing.",
+                "Explain the complexity disadvantage.",
+                "Explain the security disadvantage."
+            ],
+            "type_correct": true,
+            "latency_seconds": 3.782,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 127,
+            "query": "Which HTTP status code indicates that a requested resource was not found?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify HTTP status code 404 as indicating that a requested resource was not found."
+            ],
+            "generated_requirements": [
+                "What is the HTTP status code for a requested resource not found?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.539,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 128,
+            "query": "Which OSI layer is responsible for end-to-end transport using TCP?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify the Transport layer as the OSI layer associated with TCP."
+            ],
+            "generated_requirements": [
+                "Identify the OSI layer responsible for end-to-end transport using TCP"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.582,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 129,
+            "query": "What is the default port number for SSH?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify TCP port 22 as the default SSH port."
+            ],
+            "generated_requirements": [
+                "What is the default port number for SSH?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.353,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 130,
+            "query": "Which data structure follows the Last In, First Out principle?",
+            "expected_type": "factual",
+            "predicted_type": "factual",
+            "expected_requirements": [
+                "Identify a stack as the data structure that follows the Last In, First Out principle."
+            ],
+            "generated_requirements": [
+                "What is the data structure that follows the Last In, First Out principle?"
+            ],
+            "type_correct": true,
+            "latency_seconds": 1.624,
+            "status": "SUCCESS"
+        }
+    ]
+}
