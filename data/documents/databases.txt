@@ -1,0 +1,22 @@
+A database is an organized collection of data that
+can be stored, retrieved and modified efficiently.
+
+Relational databases organize information into tables
+containing rows and columns. SQL is used to query
+and manipulate relational data.
+
+Primary keys uniquely identify records. Foreign keys
+establish relationships between tables. Database
+normalization reduces unnecessary data duplication
+and improves data integrity.
+
+Transactions follow ACID properties: atomicity,
+consistency, isolation and durability.
+
+Indexes improve query performance by allowing the
+database to locate records without scanning every row.
+However, indexes require storage and can increase
+the cost of insert and update operations.
+
+Database management systems include MySQL,
+PostgreSQL, Oracle and Microsoft SQL Server.

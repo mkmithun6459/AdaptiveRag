@@ -1,0 +1,22 @@
+An operating system is system software that manages
+computer hardware and provides services to applications.
+
+Major operating system responsibilities include process
+management, memory management, file systems, device
+management and security.
+
+A process is an executing program. Each process has
+its own address space and resources. Threads are smaller
+execution units that share process resources.
+
+CPU scheduling determines which process or thread
+receives processor time. Common scheduling algorithms
+include First Come First Served, Shortest Job First
+and Round Robin.
+
+Virtual memory allows programs to use an address space
+larger than available physical memory. Paging divides
+memory into fixed-size blocks called pages.
+
+Deadlocks can occur when processes wait indefinitely
+for resources held by one another.

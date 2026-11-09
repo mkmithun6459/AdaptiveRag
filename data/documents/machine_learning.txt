@@ -1,0 +1,23 @@
+Machine learning is a branch of artificial intelligence
+that enables systems to learn patterns from data.
+
+Supervised learning uses labelled training examples.
+Classification predicts categories, while regression
+predicts continuous numerical values.
+
+Unsupervised learning identifies patterns in unlabelled
+data. Clustering groups similar observations together.
+
+A dataset is commonly divided into training,
+validation and testing subsets.
+
+Overfitting occurs when a model performs well on
+training data but poorly on unseen examples.
+Regularization, cross-validation and suitable model
+complexity can help reduce overfitting.
+
+Common evaluation metrics include accuracy, precision,
+recall, F1 score, mean absolute error and mean squared error.
+
+Feature engineering transforms raw information into
+useful inputs for machine learning models.

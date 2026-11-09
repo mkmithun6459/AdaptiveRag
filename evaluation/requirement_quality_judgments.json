@@ -1,0 +1,28 @@
+
+[
+    {
+        "id": 1,
+        "coverage": ["partial", "partial", "partial", "partial"],
+        "precision": ["relevant", "relevant", "relevant", "partial"]
+    },
+    {
+        "id": 2,
+        "coverage": ["covered", "covered", "covered", "covered"],
+        "precision": ["relevant", "relevant", "relevant", "relevant"]
+    },
+    {
+        "id": 3,
+        "coverage": ["covered", "partial", "covered"],
+        "precision": ["relevant", "relevant", "partial"]
+    },
+    {
+        "id": 4,
+        "coverage": ["covered", "covered", "covered", "covered"],
+        "precision": ["relevant", "relevant", "relevant", "relevant"]
+    },
+    {
+        "id": 5,
+        "coverage": ["covered", "covered", "covered", "covered", "covered", "covered", "covered"],
+        "precision": ["relevant", "relevant", "relevant", "relevant", "relevant", "relevant", "relevant"]
+    }
+]

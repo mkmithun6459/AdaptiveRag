@@ -1,0 +1,10 @@
+Java is a high-level, class-based programming language.
+It follows object-oriented programming principles.
+Java source code is compiled into bytecode that runs on the
+Java Virtual Machine.
+
+Java uses static typing. Variables require declared types.
+Java manages memory automatically through garbage collection.
+
+Java supports multithreading and concurrency through its
+threading APIs, executors and concurrent programming utilities.

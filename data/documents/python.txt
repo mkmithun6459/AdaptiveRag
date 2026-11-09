@@ -1,0 +1,12 @@
+Python is a high-level, interpreted programming language.
+It supports object-oriented, procedural and functional programming.
+Python is widely used in artificial intelligence, machine learning,
+data science, web development and automation.
+
+Python uses dynamic typing. Variables do not need explicit type
+declarations. Python uses automatic memory management and garbage
+collection.
+
+Python supports concurrency through threading, multiprocessing
+and asynchronous programming. The Global Interpreter Lock affects
+CPU-bound multithreading in standard CPython builds.

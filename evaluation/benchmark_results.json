@@ -1,0 +1,854 @@
+{
+    "always_rag": [
+        {
+            "answer": "According to the provided context, Python is a high-level, interpreted programming language that supports object-oriented, procedural and functional programming. It uses dynamic typing, automatic memory management, and garbage collection. Additionally, it supports concurrency through threading, multiprocessing, and asynchronous programming. (Source: python.txt)",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 3464.0690909998284
+        },
+        {
+            "answer": "According to the provided context, Python's main features include:\n\n1. High-level, interpreted programming language (Source: python.txt)\n2. Supports object-oriented, procedural, and functional programming (Source: python.txt)\n3. Dynamic typing - variables do not need explicit type declarations (Sources: python.txt, python_advanced.txt)\n4. Automatic memory management and garbage collection (Sources: python.txt, python_advanced.txt)\n5. Concurrency support through:\n\t* Threading\n\t* Multiprocessing\n\t* Asynchronous programming with asyncio (Source: python_advanced.txt)\n\nNote that the context does not mention other features that might be considered \"main\" or important, such as its extensive libraries and large community of developers.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 7592.219900999908
+        },
+        {
+            "answer": "According to the provided context, Python handles variables as follows:\n\n* Variables do not need explicit type declarations.\n* Python uses dynamic typing.\n\nSource: python.txt and python_advanced.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 2121.2001459998646
+        },
+        {
+            "answer": "According to the provided context, dynamic typing in Python refers to the fact that variables do not need explicit type declarations. This information can be found in both the \"python.txt\" and \"python_advanced.txt\" sources.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 2536.8761009999616
+        },
+        {
+            "answer": "According to the provided context:\n\nA decorator modifies or extends the behaviour of another function or class. (Source: python_advanced.txt)\n\nIn other words, a Python decorator is a special type of function that can modify or extend the behavior of another function or class. It's a way to wrap around existing code and add new functionality without changing the original code itself.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 3972.587188000034
+        },
+        {
+            "answer": "According to the provided context from `python_advanced.txt`, generators in Python produce values lazily using the `yield` keyword.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 1653.9936690001014
+        },
+        {
+            "answer": "According to the provided context:\n\n* Python uses reference counting and cyclic garbage collection as part of its memory management system. (Source: python_advanced.txt)\n* Python uses automatic memory management and garbage collection. (Source: python.txt)\n\nNote that these sources do not provide detailed information on how Python's memory management works, but rather mention it as a feature of the language.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 4120.179252000071
+        },
+        {
+            "answer": "According to the provided context:\n\nThe Global Interpreter Lock (GIL) is a mechanism that limits simultaneous execution of Python bytecode by multiple threads within one interpreter in standard CPython builds. It affects CPU-bound multithreading.\n\nSources: python_advanced.txt, python.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 2958.2711779999045
+        },
+        {
+            "answer": "According to the provided context from \"java.txt\", Java executes programs by compiling source code into bytecode that runs on the Java Virtual Machine (JVM).",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "operating_systems.txt"
+            ],
+            "latency_ms": 1855.412127999898
+        },
+        {
+            "answer": "According to the provided context from the file \"java.txt\", Java bytecode is what Java source code is compiled into, which then runs on the Java Virtual Machine (JVM).",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "cpp.txt"
+            ],
+            "latency_ms": 1985.2544979999038
+        },
+        {
+            "answer": "According to the provided context from \"java.txt\", the role of the JVM (Java Virtual Machine) is to run Java bytecode that has been compiled from Java source code.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "java.txt"
+            ],
+            "latency_ms": 1916.0067479999725
+        },
+        {
+            "answer": "According to the context from \"java.txt\", Java is platform independent because it is compiled into bytecode that runs on the Java Virtual Machine (JVM). This means that Java code can run on any device that has a JVM, without modification or recompilation.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "operating_systems.txt"
+            ],
+            "latency_ms": 2954.7749079999903
+        },
+        {
+            "answer": "According to the context from \"cpp.txt\", C++ is a general-purpose programming language developed from C, which supports procedural, object-oriented, and generic programming. It provides low-level memory management through pointers and dynamic allocation, and offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 3501.574942999923
+        },
+        {
+            "answer": "According to the context in file \"cpp.txt\", pointers in C++ provide low-level memory management through dynamic allocation using `new` and `delete`. Additionally, smart pointers such as `unique_ptr` and `shared_ptr` can be used for manual memory management.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 2983.8062680000803
+        },
+        {
+            "answer": "According to the context provided in \"cpp.txt\", Object-Oriented Programming (OOP) is one of the programming paradigms supported by C++. It mentions that C++ provides classes, inheritance, polymorphism, templates, and operator overloading, which are all key concepts in OOP.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 3399.804697000036
+        },
+        {
+            "answer": "According to the provided context, there is no specific information about the difference between stack and heap memory in C++. However, it does mention that C++ provides low-level memory management through pointers and dynamic allocation, which implies that memory is managed manually using new and delete or smart pointers.\n\nIf you're looking for more detailed information on this topic, I recommend consulting a different source or documentation specific to C++ programming.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt",
+                "operating_systems.txt"
+            ],
+            "latency_ms": 4468.018341000061
+        },
+        {
+            "answer": "According to the provided context from \"operating_systems.txt\", an operating system is:\n\n\"system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security.\"\n\nSource: operating_systems.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt",
+                "linux.txt"
+            ],
+            "latency_ms": 3436.7034469999
+        },
+        {
+            "answer": "According to the context from `operating_systems.txt`, process scheduling refers to the determination of which process or thread receives processor time. This is done using various algorithms, such as First Come First Served, Shortest Job First, and Round Robin.\n\nIn addition, the context mentions that CPU scheduling is a part of process management, which is one of the major responsibilities of an operating system.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt"
+            ],
+            "latency_ms": 4297.230941999942
+        },
+        {
+            "answer": "According to the context from \"operating_systems.txt\", virtual memory allows programs to use an address space larger than available physical memory.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt"
+            ],
+            "latency_ms": 1680.4431690000001
+        },
+        {
+            "answer": "According to the context from `operating_systems.txt`, a process is an executing program with its own address space and resources, whereas a thread is a smaller execution unit that shares process resources.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt"
+            ],
+            "latency_ms": 2320.689275999939
+        },
+        {
+            "answer": "According to the context from \"databases.txt\", a database is an organized collection of data that can be stored, retrieved, and modified efficiently.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 1776.7032750000453
+        },
+        {
+            "answer": "According to the provided context in \"databases.txt\", SQL joins are not explicitly mentioned. However, it does discuss relational databases, tables, rows, columns, primary keys, foreign keys, and database relationships.\n\nTo explain SQL joins, I would need additional information or a different source. If you provide more context or a specific document about SQL joins, I'll be happy to help.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 4128.674821999994
+        },
+        {
+            "answer": "According to the provided context in \"databases.txt\", database transactions follow ACID properties: atomicity, consistency, isolation, and durability.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 1724.567006999905
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 8.335126000019955
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", a computer network allows devices to communicate and exchange information using communication protocols, with the OSI model consisting of seven layers: physical, data link, network, transport, session, presentation, and application.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 2844.882104999897
+        },
+        {
+            "answer": "According to the provided context in \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using:\n\n* Acknowledgements\n* Sequence numbers\n* Retransmission\n\nThis ensures that data is delivered reliably.\n\nNote: The source filename is \"computer_networks.txt\".",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 3336.733198000047
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using acknowledgements, sequence numbers and retransmission to deliver data reliably. On the other hand, UDP (User Datagram Protocol) is connectionless and does not guarantee delivery, making it suitable for real-time applications such as streaming, online gaming, and voice communication.\n\nSource: computer_networks.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 4499.494859000151
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", an IP address identifies devices on a network.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 1343.0051479999747
+        },
+        {
+            "answer": "According to the context from \"machine_learning.txt\", machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. It involves supervised and unsupervised learning techniques, including classification, regression, clustering, and feature engineering.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2732.340223999927
+        },
+        {
+            "answer": "According to the context from \"machine_learning.txt\", supervised learning uses labelled training examples. It involves classification, which predicts categories, or regression, which predicts continuous numerical values.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2038.5359520000748
+        },
+        {
+            "answer": "According to the provided context from \"machine_learning.txt\", overfitting occurs when a model performs well on training data but poorly on unseen examples.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 1739.3877570000313
+        },
+        {
+            "answer": "According to the provided context in \"machine_learning.txt\", the difference between classification and regression is that:\n\n* Classification predicts categories.\n* Regression predicts continuous numerical values.\n\nSource: machine_learning.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2259.1676579997966
+        },
+        {
+            "answer": "According to the context retrieved from \"linux.txt\", Linux is an open-source operating system kernel.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 1294.1592919999039
+        },
+        {
+            "answer": "According to the context provided in the file \"linux.txt\", Linux permissions control access to files and directories. The basic permission types are read, write, and execute.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 2001.3620629999878
+        },
+        {
+            "answer": "According to the context from `linux.txt`, the `chmod` command modifies permissions.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 1142.174230000137
+        },
+        {
+            "answer": "According to the context from \"operating_systems.txt\", a process is an executing program that has its own address space and resources.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt",
+                "linux.txt"
+            ],
+            "latency_ms": 1707.1747990000858
+        },
+        {
+            "answer": "According to the context from `rag_systems.txt`, Retrieval Augmented Generation (RAG) combines information retrieval with large language model generation. It involves loading documents, extracting text, embedding text into numerical vectors, storing them in a vector database, and using these embeddings for semantic search or hybrid search. The goal is to retrieve relevant information based on meaning rather than exact keyword matches, which can reduce unsupported responses by grounding answers in retrieved information.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 4831.26930200001
+        },
+        {
+            "answer": "According to the context from `rag_systems.txt`, vector databases in RAG (Retrieval Augmented Generation) systems store numerical vectors that are converted from text using an embedding model. These vectors are used for comparing with query embeddings to retrieve relevant chunks of documents, which can then be passed to a language model as additional context.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 4177.128697999933
+        },
+        {
+            "answer": "According to the context from rag_systems.txt, semantic search retrieves information based on meaning rather than requiring exact keyword matches.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 1620.8146559999932
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.651794000139489
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.227989000057278
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 6.312118999858285
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.2398119998524635
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.5081269999373035
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 8.14884900000834
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 6.378106000056505
+        }
+    ],
+    "adaptive_rag": [
+        {
+            "answer": "According to the provided context, Python is a high-level, interpreted programming language that supports object-oriented, procedural and functional programming. It uses dynamic typing, automatic memory management, and garbage collection. Additionally, it supports concurrency through threading, multiprocessing, and asynchronous programming. (Source: python.txt)",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 3238.7062590000824
+        },
+        {
+            "answer": "According to the provided context, Python's main features include:\n\n1. High-level, interpreted programming language (Source: python.txt)\n2. Supports object-oriented, procedural, and functional programming (Source: python.txt)\n3. Dynamic typing - variables do not need explicit type declarations (Sources: python.txt, python_advanced.txt)\n4. Automatic memory management and garbage collection (Sources: python.txt, python_advanced.txt)\n5. Concurrency support through:\n\t* Threading\n\t* Multiprocessing\n\t* Asynchronous programming with asyncio (Source: python_advanced.txt)\n\nNote that the context does not mention other features that might be considered \"main\" or important, such as its extensive libraries and large community of developers.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 7585.485556000094
+        },
+        {
+            "answer": "According to the provided context, Python handles variables as follows:\n\n* Variables do not need explicit type declarations.\n* Python uses dynamic typing.\n\nSource: python.txt and python_advanced.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 2117.647118999912
+        },
+        {
+            "answer": "According to the provided context, dynamic typing in Python refers to the fact that variables do not need explicit type declarations. This information can be found in both the \"python.txt\" and \"python_advanced.txt\" sources.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 2514.876677000075
+        },
+        {
+            "answer": "According to the provided context:\n\nA decorator modifies or extends the behaviour of another function or class. (Source: python_advanced.txt)\n\nIn other words, a Python decorator is a special type of function that can modify or extend the behavior of another function or class. It's a way to wrap around existing code and add new functionality without changing the original code itself.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 3974.2343150001034
+        },
+        {
+            "answer": "According to the provided context from `python_advanced.txt`, generators in Python produce values lazily using the `yield` keyword.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 1597.618071999932
+        },
+        {
+            "answer": "According to the provided context:\n\n* Python uses reference counting and cyclic garbage collection as part of its memory management system. (Source: python_advanced.txt)\n* Python uses automatic memory management and garbage collection. (Source: python.txt)\n\nNote that these sources do not provide detailed information on how Python's memory management works, but rather mention it as a feature of the language.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 4118.926192000117
+        },
+        {
+            "answer": "According to the provided context:\n\nThe Global Interpreter Lock (GIL) is a mechanism that limits simultaneous execution of Python bytecode by multiple threads within one interpreter in standard CPython builds. It affects CPU-bound multithreading.\n\nSources: python_advanced.txt, python.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "python_advanced.txt",
+                "python.txt"
+            ],
+            "latency_ms": 2973.1251820001035
+        },
+        {
+            "answer": "According to the provided context from \"java.txt\", Java executes programs by compiling source code into bytecode that runs on the Java Virtual Machine (JVM).",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "operating_systems.txt"
+            ],
+            "latency_ms": 1859.4045590000405
+        },
+        {
+            "answer": "According to the provided context from the file \"java.txt\", Java bytecode is what Java source code is compiled into, which then runs on the Java Virtual Machine (JVM).",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "cpp.txt"
+            ],
+            "latency_ms": 1986.5184580000914
+        },
+        {
+            "answer": "According to the provided context from \"java.txt\", the role of the JVM (Java Virtual Machine) is to run Java bytecode that has been compiled from Java source code.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "java.txt"
+            ],
+            "latency_ms": 1917.1067669999502
+        },
+        {
+            "answer": "According to the context from \"java.txt\", Java is platform independent because it is compiled into bytecode that runs on the Java Virtual Machine (JVM). This means that Java code can run on any device that has a JVM, without modification or recompilation.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "java.txt",
+                "operating_systems.txt"
+            ],
+            "latency_ms": 2960.307094999962
+        },
+        {
+            "answer": "According to the context from \"cpp.txt\", C++ is a general-purpose programming language developed from C, which supports procedural, object-oriented, and generic programming. It provides low-level memory management through pointers and dynamic allocation, and offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 3529.9059720000514
+        },
+        {
+            "answer": "According to the context in file \"cpp.txt\", pointers in C++ provide low-level memory management through dynamic allocation using `new` and `delete`. Additionally, smart pointers such as `unique_ptr` and `shared_ptr` can be used for manual memory management.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 2982.79076599988
+        },
+        {
+            "answer": "According to the context provided in \"cpp.txt\", Object-Oriented Programming (OOP) is one of the programming paradigms supported by C++. It mentions that C++ provides classes, inheritance, polymorphism, templates, and operator overloading, which are all key concepts in OOP.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "cpp.txt"
+            ],
+            "latency_ms": 3344.462372999942
+        },
+        {
+            "answer": "According to the context from `cpp.txt`, there is no explicit information about the difference between stack and heap memory in C++. However, it does mention that C++ provides low-level memory management through pointers and dynamic allocation.\n\nIf you're looking for more detailed information on this topic, I recommend consulting a different source or documentation specific to C++ programming.",
+            "retrieval_attempted": true,
+            "chunk_count": 4,
+            "sources": [
+                "cpp.txt",
+                "operating_systems.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 4224.422023999978
+        },
+        {
+            "answer": "According to the provided context from \"operating_systems.txt\", an operating system is:\n\n\"system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security.\"\n\nSource: operating_systems.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt",
+                "linux.txt"
+            ],
+            "latency_ms": 3386.1074350002127
+        },
+        {
+            "answer": "According to the context from `operating_systems.txt`, process scheduling refers to the determination of which process or thread receives processor time. This is done using various algorithms, such as First Come First Served, Shortest Job First, and Round Robin.\n\nIn addition, the context mentions that CPU scheduling is a part of process management, which is one of the major responsibilities of an operating system.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt"
+            ],
+            "latency_ms": 4341.260172000148
+        },
+        {
+            "answer": "According to the context from \"operating_systems.txt\", virtual memory allows programs to use an address space larger than available physical memory.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt"
+            ],
+            "latency_ms": 1706.503929000064
+        },
+        {
+            "answer": "According to the context from `operating_systems.txt`, a process is an executing program that has its own address space and resources, whereas a thread is a smaller execution unit that shares process resources.\n\nSource: operating_systems.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 3,
+            "sources": [
+                "operating_systems.txt",
+                "python_advanced.txt"
+            ],
+            "latency_ms": 2906.242791000068
+        },
+        {
+            "answer": "According to the context from \"databases.txt\", a database is an organized collection of data that can be stored, retrieved, and modified efficiently.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 1784.296429999813
+        },
+        {
+            "answer": "According to the provided context in \"databases.txt\", SQL joins are not explicitly mentioned. However, it does discuss relational databases, tables, rows, columns, primary keys, foreign keys, and database relationships.\n\nTo explain SQL joins, I would need additional information or a different source. If you provide more context or a specific document about SQL joins, I'll be happy to help.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 4152.591714999971
+        },
+        {
+            "answer": "According to the provided context in \"databases.txt\", database transactions follow ACID properties: atomicity, consistency, isolation, and durability.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "databases.txt"
+            ],
+            "latency_ms": 1722.5196360000155
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.759174000057101
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", a computer network allows devices to communicate and exchange information using communication protocols, with the OSI model consisting of seven layers: physical, data link, network, transport, session, presentation, and application.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 2844.1365779999614
+        },
+        {
+            "answer": "According to the provided context in \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using:\n\n* Acknowledgements\n* Sequence numbers\n* Retransmission\n\nThis ensures that data is delivered reliably.\n\nNote: The source filename is \"computer_networks.txt\".",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 3341.0896059999686
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using acknowledgements, sequence numbers and retransmission to deliver data reliably. On the other hand, UDP (User Datagram Protocol) is connectionless and does not guarantee delivery, making it suitable for real-time applications such as streaming, online gaming, and voice communication.\n\nSource: computer_networks.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 4490.463076000196
+        },
+        {
+            "answer": "According to the provided context from \"computer_networks.txt\", an IP address identifies devices on a network.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "computer_networks.txt"
+            ],
+            "latency_ms": 1345.8997350001027
+        },
+        {
+            "answer": "According to the context from \"machine_learning.txt\", machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. It involves supervised and unsupervised learning techniques, including classification, regression, clustering, and feature engineering.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2725.252864999902
+        },
+        {
+            "answer": "According to the context from \"machine_learning.txt\", supervised learning uses labelled training examples. It involves classification, which predicts categories, or regression, which predicts continuous numerical values.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2036.342199000046
+        },
+        {
+            "answer": "According to the provided context from \"machine_learning.txt\", overfitting occurs when a model performs well on training data but poorly on unseen examples.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 1749.5541069999945
+        },
+        {
+            "answer": "According to the provided context in \"machine_learning.txt\", the difference between classification and regression is that:\n\n* Classification predicts categories.\n* Regression predicts continuous numerical values.\n\nSource: machine_learning.txt",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "machine_learning.txt"
+            ],
+            "latency_ms": 2142.9379219998737
+        },
+        {
+            "answer": "According to the context retrieved from \"linux.txt\", Linux is an open-source operating system kernel.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 1304.7905920000176
+        },
+        {
+            "answer": "According to the context provided in the file \"linux.txt\", Linux permissions control access to files and directories. The basic permission types are read, write, and execute.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 1997.4875480002083
+        },
+        {
+            "answer": "According to the context from `linux.txt`, the `chmod` command modifies permissions.",
+            "retrieval_attempted": true,
+            "chunk_count": 1,
+            "sources": [
+                "linux.txt"
+            ],
+            "latency_ms": 1155.5288810000093
+        },
+        {
+            "answer": "According to the context from \"operating_systems.txt\", a process is an executing program that has its own address space and resources.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "operating_systems.txt",
+                "linux.txt"
+            ],
+            "latency_ms": 1738.3408780001446
+        },
+        {
+            "answer": "According to the context from `rag_systems.txt`, Retrieval Augmented Generation (RAG) combines information retrieval with large language model generation. It involves loading documents, extracting text, embedding text into numerical vectors, storing them in a vector database, and using these embeddings for semantic search or hybrid search. The goal is to retrieve relevant information based on meaning rather than exact keyword matches, which can reduce unsupported responses by grounding answers in retrieved information.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 4816.691141999854
+        },
+        {
+            "answer": "According to the context from `rag_systems.txt`, vector databases in RAG (Retrieval Augmented Generation) systems store numerical vectors that are converted from text using an embedding model. These vectors are used for comparing with query embeddings to retrieve relevant chunks of documents, which can then be passed to a language model as additional context.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 3699.8822389998622
+        },
+        {
+            "answer": "According to the context from rag_systems.txt, semantic search retrieves information based on meaning rather than requiring exact keyword matches.",
+            "retrieval_attempted": true,
+            "chunk_count": 2,
+            "sources": [
+                "rag_systems.txt"
+            ],
+            "latency_ms": 1599.356379000028
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.585041000083947
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 6.645208000009006
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 6.313395000006494
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 6.721403000028658
+        },
+        {
+            "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+            "retrieval_attempted": true,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 7.1071390000270185
+        },
+        {
+            "answer": "Hi! It's nice to meet you. Is there something on your mind that you'd like to chat about, or are you just looking for some friendly conversation? I'm here to listen and help if I can!",
+            "retrieval_attempted": false,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 2374.987489999967
+        },
+        {
+            "answer": "You're welcome! How's your day going so far?",
+            "retrieval_attempted": false,
+            "chunk_count": 0,
+            "sources": [],
+            "latency_ms": 5088.506260000031
+        }
+    ],
+    "summaries": {
+        "always_rag": {
+            "system": "Always-RAG",
+            "queries": 46,
+            "retrieval_attempts": 46,
+            "retrieval_rate": 100.0,
+            "average_latency_ms": 2358.1628882173727,
+            "median_latency_ms": 2079.8680489999697,
+            "p95_latency_ms": 4499.494859000151,
+            "average_chunks": 1.4565217391304348
+        },
+        "adaptive_rag": {
+            "system": "AdaptiveRAG",
+            "queries": 46,
+            "retrieval_attempts": 44,
+            "retrieval_rate": 95.65217391304348,
+            "average_latency_ms": 2509.0964858913258,
+            "median_latency_ms": 2258.96270599992,
+            "p95_latency_ms": 4816.691141999854,
+            "average_chunks": 1.5217391304347827
+        }
+    }
+}

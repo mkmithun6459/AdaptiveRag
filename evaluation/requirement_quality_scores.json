@@ -1,0 +1,57 @@
+{
+    "summary": {
+        "questions_scored": 5,
+        "average_coverage": 0.8667,
+        "average_precision": 0.9417,
+        "average_requirement_f1": 0.8939,
+        "question_type_accuracy": 1.0,
+        "average_latency_seconds": 4.608
+    },
+    "question_scores": [
+        {
+            "id": 1,
+            "query": "What is the difference between stack and heap memory in C++?",
+            "coverage": 0.5,
+            "precision": 0.875,
+            "requirement_f1": 0.6364,
+            "type_correct": true,
+            "latency_seconds": 4.248
+        },
+        {
+            "id": 2,
+            "query": "Explain the TCP three-way handshake step by step.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.815
+        },
+        {
+            "id": 3,
+            "query": "Explain how Python's Global Interpreter Lock works.",
+            "coverage": 0.8333,
+            "precision": 0.8333,
+            "requirement_f1": 0.8333,
+            "type_correct": true,
+            "latency_seconds": 2.876
+        },
+        {
+            "id": 4,
+            "query": "Explain the four ACID properties of database transactions.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.651
+        },
+        {
+            "id": 5,
+            "query": "Explain all seven OSI layers and their functions.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 10.449
+        }
+    ]
+}

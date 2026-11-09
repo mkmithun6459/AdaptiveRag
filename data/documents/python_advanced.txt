@@ -1,0 +1,23 @@
+Python is a high-level programming language with
+dynamic typing and automatic memory management.
+
+Python supports functions, classes, modules, generators,
+decorators and context managers.
+
+A decorator modifies or extends the behaviour of
+another function or class. Generators produce values
+lazily using the yield keyword.
+
+Python uses reference counting and cyclic garbage
+collection as part of its memory management system.
+
+The Global Interpreter Lock in standard CPython builds
+limits simultaneous execution of Python bytecode
+by multiple threads within one interpreter.
+
+Multiprocessing can use separate processes for
+CPU-bound workloads. Asynchronous programming with
+asyncio is useful for handling concurrent I/O operations.
+
+Virtual environments isolate project dependencies.
+Pip installs third-party Python packages.

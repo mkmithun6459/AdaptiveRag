@@ -1,0 +1,1302 @@
+[
+    {
+        "query": "What is Python?",
+        "type": "answerable",
+        "expected_facts": [
+            "high-level programming language",
+            "interpreted",
+            "dynamic typing"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.7686439752578735
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.6352545022964478
+            }
+        ],
+        "answer": "According to the provided context, Python is a high-level, interpreted programming language that supports object-oriented, procedural and functional programming. It uses dynamic typing, automatic memory management, and garbage collection. Additionally, it supports concurrency through threading, multiprocessing, and asynchronous programming. (Source: python.txt)",
+        "retrieval_latency_ms": 3464.81,
+        "generation_latency_ms": 8275.88,
+        "total_latency_ms": 11741.08,
+        "evaluation_runtime_seconds": 11.74,
+        "error": null
+    },
+    {
+        "query": "What are Python's main features?",
+        "type": "answerable",
+        "expected_facts": [
+            "object-oriented programming",
+            "procedural programming",
+            "functional programming",
+            "automatic memory management"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.6713762283325195
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.5797709226608276
+            }
+        ],
+        "answer": "According to the provided context, Python's main features include:\n\n1. High-level, interpreted programming language (Source: python.txt)\n2. Supports object-oriented, procedural, and functional programming (Source: python.txt)\n3. Dynamic typing - variables do not need explicit type declarations (Sources: python.txt, python_advanced.txt)\n4. Automatic memory management and garbage collection (Sources: python.txt, python_advanced.txt)\n5. Concurrency support through:\n\t* Threading\n\t* Multiprocessing\n\t* Asynchronous programming with asyncio (Source: python_advanced.txt)\n\nNote that the context does not mention other features that might be considered \"main\" or important, such as its extensive libraries and large community of developers.",
+        "retrieval_latency_ms": 10.04,
+        "generation_latency_ms": 7546.49,
+        "total_latency_ms": 7556.96,
+        "evaluation_runtime_seconds": 7.56,
+        "error": null
+    },
+    {
+        "query": "How does Python handle variables?",
+        "type": "answerable",
+        "expected_facts": [
+            "dynamic typing",
+            "variables do not require explicit type declarations"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.617942214012146
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.5432916879653931
+            }
+        ],
+        "answer": "According to the provided context, Python handles variables as follows:\n\n* Variables do not need explicit type declarations.\n* Python uses dynamic typing.\n\nSource: python.txt and python_advanced.txt",
+        "retrieval_latency_ms": 7.34,
+        "generation_latency_ms": 2113.66,
+        "total_latency_ms": 2121.04,
+        "evaluation_runtime_seconds": 2.12,
+        "error": null
+    },
+    {
+        "query": "What is dynamic typing in Python?",
+        "type": "answerable",
+        "expected_facts": [
+            "variable types are determined at runtime",
+            "variables do not require explicit type declarations"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.5324159860610962
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.48014557361602783
+            }
+        ],
+        "answer": "According to the provided context, dynamic typing in Python means that variables do not need explicit type declarations. This information can be found in both the \"python.txt\" and \"python_advanced.txt\" sources.",
+        "retrieval_latency_ms": 8.6,
+        "generation_latency_ms": 2355.36,
+        "total_latency_ms": 2364.01,
+        "evaluation_runtime_seconds": 2.36,
+        "error": null
+    },
+    {
+        "query": "Explain Python decorators.",
+        "type": "answerable",
+        "expected_facts": [
+            "decorators modify or extend function behaviour",
+            "decorators use functions as arguments"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python_advanced.txt",
+            "python.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.48786306381225586
+            },
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.4356608986854553
+            }
+        ],
+        "answer": "According to the provided context:\n\nA decorator modifies or extends the behaviour of another function or class. (Source: python_advanced.txt)\n\nIn other words, a Python decorator is a special type of function that can modify or extend the behavior of another function or class. It's a way to add additional functionality to an existing function without changing its original code.",
+        "retrieval_latency_ms": 8.51,
+        "generation_latency_ms": 3856.78,
+        "total_latency_ms": 3865.32,
+        "evaluation_runtime_seconds": 3.87,
+        "error": null
+    },
+    {
+        "query": "What are generators in Python?",
+        "type": "answerable",
+        "expected_facts": [
+            "generators produce values lazily",
+            "generators use yield"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python_advanced.txt",
+            "python.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.5393344163894653
+            },
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.45328259468078613
+            }
+        ],
+        "answer": "According to the provided context from `python_advanced.txt`, generators in Python produce values lazily using the `yield` keyword.",
+        "retrieval_latency_ms": 7.4,
+        "generation_latency_ms": 1612.57,
+        "total_latency_ms": 1620.08,
+        "evaluation_runtime_seconds": 1.62,
+        "error": null
+    },
+    {
+        "query": "How does Python memory management work?",
+        "type": "answerable",
+        "expected_facts": [
+            "automatic memory management",
+            "garbage collection"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python_advanced.txt",
+            "python.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.7098279595375061
+            },
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.5650796294212341
+            }
+        ],
+        "answer": "According to the provided context:\n\n* Python uses reference counting and cyclic garbage collection as part of its memory management system. (Source: python_advanced.txt)\n* Python uses automatic memory management and garbage collection. (Source: python.txt)\n\nNote that these sources do not provide detailed information on how Python's memory management works, but rather mention it as a feature of the language.",
+        "retrieval_latency_ms": 7.61,
+        "generation_latency_ms": 4051.81,
+        "total_latency_ms": 4059.46,
+        "evaluation_runtime_seconds": 4.06,
+        "error": null
+    },
+    {
+        "query": "What is the Global Interpreter Lock?",
+        "type": "answerable",
+        "expected_facts": [
+            "GIL",
+            "limits simultaneous execution of Python bytecode by threads in standard CPython builds"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "python_advanced.txt",
+            "python.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.5527310371398926
+            },
+            {
+                "source": "python.txt",
+                "content": "Python is a high-level, interpreted programming language. It supports object-oriented, procedural and functional programming. Python is widely used in artificial intelligence, machine learning, data science, web development and automation. Python uses dynamic typing. Variables do not need explicit type declarations. Python uses automatic memory management and garbage collection. Python supports concurrency through threading, multiprocessing and asynchronous programming. The Global Interpreter Lock affects CPU-bound multithreading in standard CPython builds.",
+                "similarity": 0.4691222310066223
+            }
+        ],
+        "answer": "The Global Interpreter Lock (GIL) is a mechanism that limits simultaneous execution of Python bytecode by multiple threads within one interpreter in standard CPython builds. It affects CPU-bound multithreading.",
+        "retrieval_latency_ms": 8.03,
+        "generation_latency_ms": 2261.95,
+        "total_latency_ms": 2270.02,
+        "evaluation_runtime_seconds": 2.27,
+        "error": null
+    },
+    {
+        "query": "How does Java execute programs?",
+        "type": "answerable",
+        "expected_facts": [
+            "Java source code is compiled into bytecode",
+            "JVM executes bytecode"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "java.txt",
+            "operating_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "java.txt",
+                "content": "Java is a high-level, class-based programming language. It follows object-oriented programming principles. Java source code is compiled into bytecode that runs on the Java Virtual Machine. Java uses static typing. Variables require declared types. Java manages memory automatically through garbage collection. Java supports multithreading and concurrency through its threading APIs, executors and concurrent programming utilities.",
+                "similarity": 0.6695206165313721
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.4896101951599121
+            }
+        ],
+        "answer": "According to the provided context from \"java.txt\", Java executes programs by compiling source code into bytecode that runs on the Java Virtual Machine (JVM).",
+        "retrieval_latency_ms": 7.37,
+        "generation_latency_ms": 1844.17,
+        "total_latency_ms": 1851.57,
+        "evaluation_runtime_seconds": 1.85,
+        "error": null
+    },
+    {
+        "query": "What is Java bytecode?",
+        "type": "answerable",
+        "expected_facts": [
+            "intermediate representation",
+            "executed by JVM"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "java.txt",
+            "cpp.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "java.txt",
+                "content": "Java is a high-level, class-based programming language. It follows object-oriented programming principles. Java source code is compiled into bytecode that runs on the Java Virtual Machine. Java uses static typing. Variables require declared types. Java manages memory automatically through garbage collection. Java supports multithreading and concurrency through its threading APIs, executors and concurrent programming utilities.",
+                "similarity": 0.7047432661056519
+            },
+            {
+                "source": "cpp.txt",
+                "content": "C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+                "similarity": 0.3603975176811218
+            }
+        ],
+        "answer": "According to the provided context from the file \"java.txt\", Java bytecode is what Java source code is compiled into, which runs on the Java Virtual Machine (JVM).",
+        "retrieval_latency_ms": 8.11,
+        "generation_latency_ms": 1925.2,
+        "total_latency_ms": 1933.35,
+        "evaluation_runtime_seconds": 1.93,
+        "error": null
+    },
+    {
+        "query": "What is the role of the JVM?",
+        "type": "answerable",
+        "expected_facts": [
+            "executes Java bytecode",
+            "provides runtime environment"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "java.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "java.txt",
+                "content": "Java is a high-level, class-based programming language. It follows object-oriented programming principles. Java source code is compiled into bytecode that runs on the Java Virtual Machine. Java uses static typing. Variables require declared types. Java manages memory automatically through garbage collection. Java supports multithreading and concurrency through its threading APIs, executors and concurrent programming utilities.",
+                "similarity": 0.40948164463043213
+            }
+        ],
+        "answer": "According to the provided context from \"java.txt\", the role of the JVM (Java Virtual Machine) is to run Java bytecode that has been compiled from Java source code.",
+        "retrieval_latency_ms": 8.71,
+        "generation_latency_ms": 1912.06,
+        "total_latency_ms": 1920.8,
+        "evaluation_runtime_seconds": 1.92,
+        "error": null
+    },
+    {
+        "query": "How is Java platform independent?",
+        "type": "answerable",
+        "expected_facts": [
+            "bytecode",
+            "JVM"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "java.txt",
+            "operating_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "java.txt",
+                "content": "Java is a high-level, class-based programming language. It follows object-oriented programming principles. Java source code is compiled into bytecode that runs on the Java Virtual Machine. Java uses static typing. Variables require declared types. Java manages memory automatically through garbage collection. Java supports multithreading and concurrency through its threading APIs, executors and concurrent programming utilities.",
+                "similarity": 0.5879951119422913
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.38720566034317017
+            }
+        ],
+        "answer": "According to the context from \"java.txt\", Java is platform independent because it is compiled into bytecode that runs on the Java Virtual Machine (JVM). This means that Java code can run on any device that has a JVM, regardless of the underlying operating system or hardware.",
+        "retrieval_latency_ms": 7.61,
+        "generation_latency_ms": 3055.3,
+        "total_latency_ms": 3062.95,
+        "evaluation_runtime_seconds": 3.06,
+        "error": null
+    },
+    {
+        "query": "What is C++?",
+        "type": "answerable",
+        "expected_facts": [
+            "general-purpose programming language",
+            "compiled language"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "cpp.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "cpp.txt",
+                "content": "C++ is a general-purpose programming language developed from C. It supports procedural, object-oriented and generic programming. C++ provides low-level memory management through pointers and dynamic allocation. The language supports classes, inheritance, polymorphism, templates and operator overloading. The Standard Template Library provides containers, algorithms and iterators. C++ is widely used in game development, operating systems, embedded systems and performance-intensive applications. Memory can be managed manually using new and delete, or through smart pointers such as unique_ptr and shared_ptr. The compiler translates C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and",
+                "similarity": 0.7362064123153687
+            },
+            {
+                "source": "cpp.txt",
+                "content": "C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+                "similarity": 0.6283271312713623
+            }
+        ],
+        "answer": "According to the context from \"cpp.txt\", C++ is a general-purpose programming language developed from C, which supports procedural, object-oriented, and generic programming. It provides low-level memory management through pointers and dynamic allocation, and offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+        "retrieval_latency_ms": 7.37,
+        "generation_latency_ms": 3513.8,
+        "total_latency_ms": 3521.21,
+        "evaluation_runtime_seconds": 3.52,
+        "error": null
+    },
+    {
+        "query": "Explain pointers in C++.",
+        "type": "answerable",
+        "expected_facts": [
+            "pointers store memory addresses",
+            "pointers can access objects indirectly"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "cpp.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "cpp.txt",
+                "content": "C++ is a general-purpose programming language developed from C. It supports procedural, object-oriented and generic programming. C++ provides low-level memory management through pointers and dynamic allocation. The language supports classes, inheritance, polymorphism, templates and operator overloading. The Standard Template Library provides containers, algorithms and iterators. C++ is widely used in game development, operating systems, embedded systems and performance-intensive applications. Memory can be managed manually using new and delete, or through smart pointers such as unique_ptr and shared_ptr. The compiler translates C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and",
+                "similarity": 0.5912637710571289
+            },
+            {
+                "source": "cpp.txt",
+                "content": "C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+                "similarity": 0.4398759603500366
+            }
+        ],
+        "answer": "According to the context in file \"cpp.txt\", pointers in C++ provide low-level memory management through dynamic allocation using `new` and `delete`. This allows for manual memory management, which requires careful management of memory and object lifetimes. Additionally, smart pointers such as `unique_ptr` and `shared_ptr` can also be used to manage memory.",
+        "retrieval_latency_ms": 8.91,
+        "generation_latency_ms": 3865.95,
+        "total_latency_ms": 3874.9,
+        "evaluation_runtime_seconds": 3.87,
+        "error": null
+    },
+    {
+        "query": "What is object oriented programming in C++?",
+        "type": "answerable",
+        "expected_facts": [
+            "classes",
+            "objects",
+            "encapsulation",
+            "inheritance",
+            "polymorphism"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "cpp.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "cpp.txt",
+                "content": "C++ is a general-purpose programming language developed from C. It supports procedural, object-oriented and generic programming. C++ provides low-level memory management through pointers and dynamic allocation. The language supports classes, inheritance, polymorphism, templates and operator overloading. The Standard Template Library provides containers, algorithms and iterators. C++ is widely used in game development, operating systems, embedded systems and performance-intensive applications. Memory can be managed manually using new and delete, or through smart pointers such as unique_ptr and shared_ptr. The compiler translates C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and",
+                "similarity": 0.6522955894470215
+            },
+            {
+                "source": "cpp.txt",
+                "content": "C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+                "similarity": 0.5630033612251282
+            }
+        ],
+        "answer": "According to the context provided in the file \"cpp.txt\", Object-Oriented Programming (OOP) is one of the programming paradigms supported by C++. It mentions that C++ supports procedural, object-oriented, and generic programming. Additionally, it lists specific OOP features such as classes, inheritance, polymorphism, templates, and operator overloading.",
+        "retrieval_latency_ms": 8.09,
+        "generation_latency_ms": 3931.25,
+        "total_latency_ms": 3939.39,
+        "evaluation_runtime_seconds": 3.94,
+        "error": null
+    },
+    {
+        "query": "What is the difference between stack and heap memory in C++?",
+        "type": "answerable",
+        "expected_facts": [
+            "stack handles automatic storage",
+            "heap supports dynamic allocation"
+        ],
+        "category": "complex",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "cpp.txt",
+            "operating_systems.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "cpp.txt",
+                "content": "C++ is a general-purpose programming language developed from C. It supports procedural, object-oriented and generic programming. C++ provides low-level memory management through pointers and dynamic allocation. The language supports classes, inheritance, polymorphism, templates and operator overloading. The Standard Template Library provides containers, algorithms and iterators. C++ is widely used in game development, operating systems, embedded systems and performance-intensive applications. Memory can be managed manually using new and delete, or through smart pointers such as unique_ptr and shared_ptr. The compiler translates C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and",
+                "similarity": 0.5206600427627563
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages. Deadlocks can occur when processes wait indefinitely for resources held by one another.",
+                "similarity": 0.4224357604980469
+            },
+            {
+                "source": "cpp.txt",
+                "content": "C++ source code into machine code. C++ offers fine-grained control over hardware resources but requires careful management of memory and object lifetimes.",
+                "similarity": 0.3969385623931885
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.3695327043533325
+            }
+        ],
+        "answer": "According to the context from \"cpp.txt\", there is no explicit information about the difference between stack and heap memory in C++. However, it does mention that C++ provides low-level memory management through pointers and dynamic allocation.\n\nIf you're looking for more detailed information on this topic, I recommend consulting a different source or documentation specific to C++ programming.",
+        "retrieval_latency_ms": 9.69,
+        "generation_latency_ms": 4148.17,
+        "total_latency_ms": 4157.9,
+        "evaluation_runtime_seconds": 4.16,
+        "error": null
+    },
+    {
+        "query": "What is an operating system?",
+        "type": "answerable",
+        "expected_facts": [
+            "manages hardware resources",
+            "provides services to applications"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "operating_systems.txt",
+            "linux.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.7585647106170654
+            },
+            {
+                "source": "linux.txt",
+                "content": "Linux is an open-source operating system kernel. Linux distributions combine the kernel with system utilities, libraries and application software. The Linux filesystem follows a hierarchical directory structure beginning at the root directory. Common directories include /home for user files, /etc for configuration, /var for variable data, /usr for installed software and /tmp for temporary files. Linux permissions control access to files and directories. The basic permission types are read, write and execute. The chmod command modifies permissions. The chown command changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install",
+                "similarity": 0.4957069158554077
+            }
+        ],
+        "answer": "According to the provided context from \"operating_systems.txt\", an operating system is:\n\n\"system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security.\"\n\nSource: operating_systems.txt",
+        "retrieval_latency_ms": 8.81,
+        "generation_latency_ms": 3318.62,
+        "total_latency_ms": 3327.47,
+        "evaluation_runtime_seconds": 3.33,
+        "error": null
+    },
+    {
+        "query": "Explain process scheduling.",
+        "type": "answerable",
+        "expected_facts": [
+            "selects processes for CPU execution",
+            "scheduling algorithms"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "operating_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.5991452932357788
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages. Deadlocks can occur when processes wait indefinitely for resources held by one another.",
+                "similarity": 0.40369951725006104
+            }
+        ],
+        "answer": "According to the context from `operating_systems.txt`, process scheduling refers to CPU scheduling, which determines which process or thread receives processor time. The operating system uses various algorithms such as First Come First Served, Shortest Job First, and Round Robin to manage this process.\n\n(Source: operating_systems.txt)",
+        "retrieval_latency_ms": 8.04,
+        "generation_latency_ms": 3495.81,
+        "total_latency_ms": 3503.88,
+        "evaluation_runtime_seconds": 3.5,
+        "error": null
+    },
+    {
+        "query": "What is virtual memory?",
+        "type": "answerable",
+        "expected_facts": [
+            "memory abstraction",
+            "uses secondary storage when needed"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "operating_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.5216807723045349
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages. Deadlocks can occur when processes wait indefinitely for resources held by one another.",
+                "similarity": 0.5021616816520691
+            }
+        ],
+        "answer": "According to the context from \"operating_systems.txt\", virtual memory allows programs to use an address space larger than available physical memory.",
+        "retrieval_latency_ms": 9.13,
+        "generation_latency_ms": 1668.46,
+        "total_latency_ms": 1677.63,
+        "evaluation_runtime_seconds": 1.68,
+        "error": null
+    },
+    {
+        "query": "What is the difference between a process and a thread?",
+        "type": "answerable",
+        "expected_facts": [
+            "process has its own address space",
+            "threads share process resources"
+        ],
+        "category": "complex",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "operating_systems.txt",
+            "python_advanced.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.545657753944397
+            },
+            {
+                "source": "operating_systems.txt",
+                "content": "allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages. Deadlocks can occur when processes wait indefinitely for resources held by one another.",
+                "similarity": 0.3699991703033447
+            },
+            {
+                "source": "python_advanced.txt",
+                "content": "Python is a high-level programming language with dynamic typing and automatic memory management. Python supports functions, classes, modules, generators, decorators and context managers. A decorator modifies or extends the behaviour of another function or class. Generators produce values lazily using the yield keyword. Python uses reference counting and cyclic garbage collection as part of its memory management system. The Global Interpreter Lock in standard CPython builds limits simultaneous execution of Python bytecode by multiple threads within one interpreter. Multiprocessing can use separate processes for CPU-bound workloads. Asynchronous programming with asyncio is useful for handling concurrent I/O operations. Virtual environments isolate",
+                "similarity": 0.3540881276130676
+            }
+        ],
+        "answer": "According to the context from `operating_systems.txt`, a process is an executing program that has its own address space and resources, whereas a thread is a smaller execution unit that shares process resources.\n\nSource: operating_systems.txt",
+        "retrieval_latency_ms": 8.2,
+        "generation_latency_ms": 3015.62,
+        "total_latency_ms": 3023.85,
+        "evaluation_runtime_seconds": 3.02,
+        "error": null
+    },
+    {
+        "query": "What is a database?",
+        "type": "answerable",
+        "expected_facts": [
+            "organized collection of data",
+            "data can be stored and retrieved"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "databases.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "databases.txt",
+                "content": "A database is an organized collection of data that can be stored, retrieved and modified efficiently. Relational databases organize information into tables containing rows and columns. SQL is used to query and manipulate relational data. Primary keys uniquely identify records. Foreign keys establish relationships between tables. Database normalization reduces unnecessary data duplication and improves data integrity. Transactions follow ACID properties: atomicity, consistency, isolation and durability. Indexes improve query performance by allowing the database to locate records without scanning every row. However, indexes require storage and can increase the cost of insert and update operations. Database management systems include MySQL, PostgreSQL,",
+                "similarity": 0.6751459836959839
+            },
+            {
+                "source": "databases.txt",
+                "content": "However, indexes require storage and can increase the cost of insert and update operations. Database management systems include MySQL, PostgreSQL, Oracle and Microsoft SQL Server.",
+                "similarity": 0.4366161823272705
+            }
+        ],
+        "answer": "According to the context from \"databases.txt\", a database is an organized collection of data that can be stored, retrieved, and modified efficiently.",
+        "retrieval_latency_ms": 8.89,
+        "generation_latency_ms": 1767.32,
+        "total_latency_ms": 1776.24,
+        "evaluation_runtime_seconds": 1.78,
+        "error": null
+    },
+    {
+        "query": "Explain SQL joins.",
+        "type": "answerable",
+        "expected_facts": [
+            "combine rows from tables",
+            "use related columns"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "databases.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "databases.txt",
+                "content": "A database is an organized collection of data that can be stored, retrieved and modified efficiently. Relational databases organize information into tables containing rows and columns. SQL is used to query and manipulate relational data. Primary keys uniquely identify records. Foreign keys establish relationships between tables. Database normalization reduces unnecessary data duplication and improves data integrity. Transactions follow ACID properties: atomicity, consistency, isolation and durability. Indexes improve query performance by allowing the database to locate records without scanning every row. However, indexes require storage and can increase the cost of insert and update operations. Database management systems include MySQL, PostgreSQL,",
+                "similarity": 0.4649471044540405
+            }
+        ],
+        "answer": "According to the provided context in \"databases.txt\", SQL joins are not explicitly mentioned. However, it does discuss relational databases, tables, rows, columns, primary keys, foreign keys, and database relationships.\n\nTo explain SQL joins, I would need additional information or a separate source that specifically covers this topic.",
+        "retrieval_latency_ms": 8.28,
+        "generation_latency_ms": 3372.1,
+        "total_latency_ms": 3380.41,
+        "evaluation_runtime_seconds": 3.38,
+        "error": null
+    },
+    {
+        "query": "What are database transactions?",
+        "type": "answerable",
+        "expected_facts": [
+            "logical unit of database work",
+            "commit or rollback"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "databases.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "databases.txt",
+                "content": "A database is an organized collection of data that can be stored, retrieved and modified efficiently. Relational databases organize information into tables containing rows and columns. SQL is used to query and manipulate relational data. Primary keys uniquely identify records. Foreign keys establish relationships between tables. Database normalization reduces unnecessary data duplication and improves data integrity. Transactions follow ACID properties: atomicity, consistency, isolation and durability. Indexes improve query performance by allowing the database to locate records without scanning every row. However, indexes require storage and can increase the cost of insert and update operations. Database management systems include MySQL, PostgreSQL,",
+                "similarity": 0.6003618240356445
+            },
+            {
+                "source": "databases.txt",
+                "content": "However, indexes require storage and can increase the cost of insert and update operations. Database management systems include MySQL, PostgreSQL, Oracle and Microsoft SQL Server.",
+                "similarity": 0.3942522406578064
+            }
+        ],
+        "answer": "According to the provided context in \"databases.txt\", database transactions follow ACID properties: atomicity, consistency, isolation, and durability.",
+        "retrieval_latency_ms": 7.93,
+        "generation_latency_ms": 1721.19,
+        "total_latency_ms": 1729.15,
+        "evaluation_runtime_seconds": 1.73,
+        "error": null
+    },
+    {
+        "query": "Explain ACID properties.",
+        "type": "answerable",
+        "expected_facts": [
+            "atomicity",
+            "consistency",
+            "isolation",
+            "durability"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 7.16,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 7.19,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "What is a computer network?",
+        "type": "answerable",
+        "expected_facts": [
+            "connected devices",
+            "exchange data or share resources"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "computer_networks.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "computer_networks.txt",
+                "content": "Computer networks allow devices to communicate and exchange information using communication protocols. The OSI model contains seven layers: physical, data link, network, transport, session, presentation and application. TCP provides reliable, connection-oriented communication. It uses acknowledgements, sequence numbers and retransmission to deliver data reliably. UDP is connectionless and does not guarantee delivery. It is useful in real-time applications such as streaming, online gaming and voice communication. IP addresses identify devices on a network. DNS translates domain names into IP addresses. Routers forward packets between different networks. HTTP is an application-layer protocol used for web communication. HTTPS protects communication using TLS.",
+                "similarity": 0.4386320114135742
+            }
+        ],
+        "answer": "According to the provided context from \"computer_networks.txt\", a computer network allows devices to communicate and exchange information using communication protocols, with the OSI model consisting of seven layers: physical, data link, network, transport, session, presentation, and application.",
+        "retrieval_latency_ms": 6.92,
+        "generation_latency_ms": 2932.93,
+        "total_latency_ms": 2939.89,
+        "evaluation_runtime_seconds": 2.94,
+        "error": null
+    },
+    {
+        "query": "Explain the TCP handshake.",
+        "type": "answerable",
+        "expected_facts": [
+            "SYN",
+            "SYN-ACK",
+            "ACK"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "computer_networks.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "computer_networks.txt",
+                "content": "Computer networks allow devices to communicate and exchange information using communication protocols. The OSI model contains seven layers: physical, data link, network, transport, session, presentation and application. TCP provides reliable, connection-oriented communication. It uses acknowledgements, sequence numbers and retransmission to deliver data reliably. UDP is connectionless and does not guarantee delivery. It is useful in real-time applications such as streaming, online gaming and voice communication. IP addresses identify devices on a network. DNS translates domain names into IP addresses. Routers forward packets between different networks. HTTP is an application-layer protocol used for web communication. HTTPS protects communication using TLS.",
+                "similarity": 0.5098437666893005
+            }
+        ],
+        "answer": "According to the provided context in \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using:\n\n* Acknowledgements\n* Sequence numbers\n* Retransmission\n\nThis ensures that data is delivered reliably.\n\nNote: The source filename is \"computer_networks.txt\".",
+        "retrieval_latency_ms": 7.98,
+        "generation_latency_ms": 3351.22,
+        "total_latency_ms": 3359.25,
+        "evaluation_runtime_seconds": 3.36,
+        "error": null
+    },
+    {
+        "query": "What is the difference between TCP and UDP?",
+        "type": "answerable",
+        "expected_facts": [
+            "TCP is connection-oriented",
+            "UDP is connectionless"
+        ],
+        "category": "complex",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "computer_networks.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "computer_networks.txt",
+                "content": "Computer networks allow devices to communicate and exchange information using communication protocols. The OSI model contains seven layers: physical, data link, network, transport, session, presentation and application. TCP provides reliable, connection-oriented communication. It uses acknowledgements, sequence numbers and retransmission to deliver data reliably. UDP is connectionless and does not guarantee delivery. It is useful in real-time applications such as streaming, online gaming and voice communication. IP addresses identify devices on a network. DNS translates domain names into IP addresses. Routers forward packets between different networks. HTTP is an application-layer protocol used for web communication. HTTPS protects communication using TLS.",
+                "similarity": 0.49200350046157837
+            }
+        ],
+        "answer": "According to the provided context from \"computer_networks.txt\", TCP (Transmission Control Protocol) provides reliable, connection-oriented communication by using acknowledgements, sequence numbers and retransmission to deliver data reliably.\n\nOn the other hand, UDP (User Datagram Protocol) is connectionless and does not guarantee delivery. It is useful in real-time applications such as streaming, online gaming and voice communication.\n\nSource: computer_networks.txt",
+        "retrieval_latency_ms": 8.32,
+        "generation_latency_ms": 4411.97,
+        "total_latency_ms": 4420.32,
+        "evaluation_runtime_seconds": 4.42,
+        "error": null
+    },
+    {
+        "query": "What is an IP address?",
+        "type": "answerable",
+        "expected_facts": [
+            "identifies a device or network interface",
+            "used for network communication"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "computer_networks.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "computer_networks.txt",
+                "content": "Computer networks allow devices to communicate and exchange information using communication protocols. The OSI model contains seven layers: physical, data link, network, transport, session, presentation and application. TCP provides reliable, connection-oriented communication. It uses acknowledgements, sequence numbers and retransmission to deliver data reliably. UDP is connectionless and does not guarantee delivery. It is useful in real-time applications such as streaming, online gaming and voice communication. IP addresses identify devices on a network. DNS translates domain names into IP addresses. Routers forward packets between different networks. HTTP is an application-layer protocol used for web communication. HTTPS protects communication using TLS.",
+                "similarity": 0.3976835608482361
+            }
+        ],
+        "answer": "According to the provided context from \"computer_networks.txt\", an IP address identifies devices on a network.",
+        "retrieval_latency_ms": 8.54,
+        "generation_latency_ms": 1341.07,
+        "total_latency_ms": 1349.63,
+        "evaluation_runtime_seconds": 1.35,
+        "error": null
+    },
+    {
+        "query": "What is machine learning?",
+        "type": "answerable",
+        "expected_facts": [
+            "systems learn patterns from data",
+            "make predictions or decisions"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "machine_learning.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "machine_learning.txt",
+                "content": "Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. Supervised learning uses labelled training examples. Classification predicts categories, while regression predicts continuous numerical values. Unsupervised learning identifies patterns in unlabelled data. Clustering groups similar observations together. A dataset is commonly divided into training, validation and testing subsets. Overfitting occurs when a model performs well on training data but poorly on unseen examples. Regularization, cross-validation and suitable model complexity can help reduce overfitting. Common evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information",
+                "similarity": 0.695110559463501
+            },
+            {
+                "source": "machine_learning.txt",
+                "content": "evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information into useful inputs for machine learning models.",
+                "similarity": 0.4430513381958008
+            }
+        ],
+        "answer": "According to the context from \"machine_learning.txt\", machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. It involves supervised and unsupervised learning techniques, including classification, regression, clustering, and feature engineering.",
+        "retrieval_latency_ms": 7.67,
+        "generation_latency_ms": 2713.66,
+        "total_latency_ms": 2721.36,
+        "evaluation_runtime_seconds": 2.72,
+        "error": null
+    },
+    {
+        "query": "Explain supervised learning.",
+        "type": "answerable",
+        "expected_facts": [
+            "labelled training data",
+            "learns input-output relationships"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "machine_learning.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "machine_learning.txt",
+                "content": "Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. Supervised learning uses labelled training examples. Classification predicts categories, while regression predicts continuous numerical values. Unsupervised learning identifies patterns in unlabelled data. Clustering groups similar observations together. A dataset is commonly divided into training, validation and testing subsets. Overfitting occurs when a model performs well on training data but poorly on unseen examples. Regularization, cross-validation and suitable model complexity can help reduce overfitting. Common evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information",
+                "similarity": 0.592957615852356
+            },
+            {
+                "source": "machine_learning.txt",
+                "content": "evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information into useful inputs for machine learning models.",
+                "similarity": 0.3755863904953003
+            }
+        ],
+        "answer": "According to the context from \"machine_learning.txt\", supervised learning uses labelled training examples. It involves classification, which predicts categories, or regression, which predicts continuous numerical values.",
+        "retrieval_latency_ms": 7.36,
+        "generation_latency_ms": 2028.52,
+        "total_latency_ms": 2035.91,
+        "evaluation_runtime_seconds": 2.04,
+        "error": null
+    },
+    {
+        "query": "What is overfitting?",
+        "type": "answerable",
+        "expected_facts": [
+            "model fits training data too closely",
+            "poor generalization to unseen data"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "machine_learning.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "machine_learning.txt",
+                "content": "Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. Supervised learning uses labelled training examples. Classification predicts categories, while regression predicts continuous numerical values. Unsupervised learning identifies patterns in unlabelled data. Clustering groups similar observations together. A dataset is commonly divided into training, validation and testing subsets. Overfitting occurs when a model performs well on training data but poorly on unseen examples. Regularization, cross-validation and suitable model complexity can help reduce overfitting. Common evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information",
+                "similarity": 0.38450515270233154
+            }
+        ],
+        "answer": "According to the provided context from \"machine_learning.txt\", overfitting occurs when a model performs well on training data but poorly on unseen examples.",
+        "retrieval_latency_ms": 7.88,
+        "generation_latency_ms": 1731.49,
+        "total_latency_ms": 1739.41,
+        "evaluation_runtime_seconds": 1.74,
+        "error": null
+    },
+    {
+        "query": "What is the difference between classification and regression?",
+        "type": "answerable",
+        "expected_facts": [
+            "classification predicts categories",
+            "regression predicts numerical values"
+        ],
+        "category": "complex",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "machine_learning.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "machine_learning.txt",
+                "content": "Machine learning is a branch of artificial intelligence that enables systems to learn patterns from data. Supervised learning uses labelled training examples. Classification predicts categories, while regression predicts continuous numerical values. Unsupervised learning identifies patterns in unlabelled data. Clustering groups similar observations together. A dataset is commonly divided into training, validation and testing subsets. Overfitting occurs when a model performs well on training data but poorly on unseen examples. Regularization, cross-validation and suitable model complexity can help reduce overfitting. Common evaluation metrics include accuracy, precision, recall, F1 score, mean absolute error and mean squared error. Feature engineering transforms raw information",
+                "similarity": 0.4653369188308716
+            }
+        ],
+        "answer": "According to the provided context in \"machine_learning.txt\", the difference between classification and regression is that:\n\n* Classification predicts categories.\n* Regression predicts continuous numerical values.\n\n(Source: machine_learning.txt)",
+        "retrieval_latency_ms": 7.6,
+        "generation_latency_ms": 2193.06,
+        "total_latency_ms": 2200.69,
+        "evaluation_runtime_seconds": 2.2,
+        "error": null
+    },
+    {
+        "query": "What is Linux?",
+        "type": "answerable",
+        "expected_facts": [
+            "open-source operating system kernel",
+            "used in Linux-based operating systems"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "linux.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "linux.txt",
+                "content": "Linux is an open-source operating system kernel. Linux distributions combine the kernel with system utilities, libraries and application software. The Linux filesystem follows a hierarchical directory structure beginning at the root directory. Common directories include /home for user files, /etc for configuration, /var for variable data, /usr for installed software and /tmp for temporary files. Linux permissions control access to files and directories. The basic permission types are read, write and execute. The chmod command modifies permissions. The chown command changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install",
+                "similarity": 0.6624891757965088
+            },
+            {
+                "source": "linux.txt",
+                "content": "changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install and maintain software. Ubuntu uses APT to manage Debian packages. Linux is widely used in servers, cloud infrastructure, containers, development environments and embedded systems.",
+                "similarity": 0.5411404371261597
+            }
+        ],
+        "answer": "According to the context retrieved from \"linux.txt\", Linux is an open-source operating system kernel.",
+        "retrieval_latency_ms": 7.72,
+        "generation_latency_ms": 1285.07,
+        "total_latency_ms": 1292.82,
+        "evaluation_runtime_seconds": 1.29,
+        "error": null
+    },
+    {
+        "query": "Explain Linux file permissions.",
+        "type": "answerable",
+        "expected_facts": [
+            "read permission",
+            "write permission",
+            "execute permission",
+            "owner, group and others"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "linux.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "linux.txt",
+                "content": "Linux is an open-source operating system kernel. Linux distributions combine the kernel with system utilities, libraries and application software. The Linux filesystem follows a hierarchical directory structure beginning at the root directory. Common directories include /home for user files, /etc for configuration, /var for variable data, /usr for installed software and /tmp for temporary files. Linux permissions control access to files and directories. The basic permission types are read, write and execute. The chmod command modifies permissions. The chown command changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install",
+                "similarity": 0.7311228513717651
+            },
+            {
+                "source": "linux.txt",
+                "content": "changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install and maintain software. Ubuntu uses APT to manage Debian packages. Linux is widely used in servers, cloud infrastructure, containers, development environments and embedded systems.",
+                "similarity": 0.4484618902206421
+            }
+        ],
+        "answer": "According to the context provided in the file \"linux.txt\", Linux permissions control access to files and directories. The basic permission types are read, write, and execute.",
+        "retrieval_latency_ms": 7.75,
+        "generation_latency_ms": 1989.83,
+        "total_latency_ms": 1997.61,
+        "evaluation_runtime_seconds": 2.0,
+        "error": null
+    },
+    {
+        "query": "What does the chmod command do?",
+        "type": "answerable",
+        "expected_facts": [
+            "changes file permissions"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "linux.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "linux.txt",
+                "content": "Linux is an open-source operating system kernel. Linux distributions combine the kernel with system utilities, libraries and application software. The Linux filesystem follows a hierarchical directory structure beginning at the root directory. Common directories include /home for user files, /etc for configuration, /var for variable data, /usr for installed software and /tmp for temporary files. Linux permissions control access to files and directories. The basic permission types are read, write and execute. The chmod command modifies permissions. The chown command changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install",
+                "similarity": 0.5111203193664551
+            }
+        ],
+        "answer": "According to the context from `linux.txt`, the `chmod` command modifies permissions.",
+        "retrieval_latency_ms": 7.56,
+        "generation_latency_ms": 1141.16,
+        "total_latency_ms": 1148.75,
+        "evaluation_runtime_seconds": 1.15,
+        "error": null
+    },
+    {
+        "query": "What is a Linux process?",
+        "type": "answerable",
+        "expected_facts": [
+            "running instance of a program",
+            "has process identifier"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "operating_systems.txt",
+            "linux.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "operating_systems.txt",
+                "content": "An operating system is system software that manages computer hardware and provides services to applications. Major operating system responsibilities include process management, memory management, file systems, device management and security. A process is an executing program. Each process has its own address space and resources. Threads are smaller execution units that share process resources. CPU scheduling determines which process or thread receives processor time. Common scheduling algorithms include First Come First Served, Shortest Job First and Round Robin. Virtual memory allows programs to use an address space larger than available physical memory. Paging divides memory into fixed-size blocks called pages.",
+                "similarity": 0.665434718132019
+            },
+            {
+                "source": "linux.txt",
+                "content": "changes file ownership. The ps command displays running processes. The grep command searches text for matching patterns. Package managers install and maintain software. Ubuntu uses APT to manage Debian packages. Linux is widely used in servers, cloud infrastructure, containers, development environments and embedded systems.",
+                "similarity": 0.647155225276947
+            }
+        ],
+        "answer": "According to the provided context from \"operating_systems.txt\", a process is defined as an executing program. Each process has its own address space and resources. This information can be found in the section discussing operating system responsibilities and process management.",
+        "retrieval_latency_ms": 7.82,
+        "generation_latency_ms": 2729.34,
+        "total_latency_ms": 2737.19,
+        "evaluation_runtime_seconds": 2.74,
+        "error": null
+    },
+    {
+        "query": "What is retrieval augmented generation?",
+        "type": "answerable",
+        "expected_facts": [
+            "retrieves external information",
+            "uses retrieved context for generation"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "rag_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "rag_systems.txt",
+                "content": "Retrieval Augmented Generation combines information retrieval with large language model generation. A typical RAG pipeline begins by loading documents, extracting text and dividing it into smaller chunks. An embedding model converts text into numerical vectors. These vectors are stored in a vector database. When a user submits a query, the query is embedded and compared with stored document embeddings. The most relevant chunks are retrieved and passed to a language model as additional context. Semantic search retrieves information based on meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality",
+                "similarity": 0.5825837850570679
+            },
+            {
+                "source": "rag_systems.txt",
+                "content": "meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality by reordering candidate documents using a relevance model. RAG systems can reduce unsupported responses by grounding answers in retrieved information, but retrieval errors and hallucinations can still occur. Evaluation should measure retrieval quality, answer faithfulness, relevance, latency and resource consumption.",
+                "similarity": 0.4757730960845947
+            }
+        ],
+        "answer": "According to the context from `rag_systems.txt`, Retrieval Augmented Generation (RAG) combines information retrieval with large language model generation. It involves loading documents, extracting text, embedding text into numerical vectors, storing them in a vector database, and using these embeddings for semantic search or hybrid search. The goal is to retrieve relevant information based on meaning rather than exact keyword matches, which can reduce unsupported responses by grounding answers in retrieved information.",
+        "retrieval_latency_ms": 7.78,
+        "generation_latency_ms": 4775.87,
+        "total_latency_ms": 4783.68,
+        "evaluation_runtime_seconds": 4.78,
+        "error": null
+    },
+    {
+        "query": "Explain vector databases in RAG.",
+        "type": "answerable",
+        "expected_facts": [
+            "store vector embeddings",
+            "support similarity search"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "rag_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "rag_systems.txt",
+                "content": "Retrieval Augmented Generation combines information retrieval with large language model generation. A typical RAG pipeline begins by loading documents, extracting text and dividing it into smaller chunks. An embedding model converts text into numerical vectors. These vectors are stored in a vector database. When a user submits a query, the query is embedded and compared with stored document embeddings. The most relevant chunks are retrieved and passed to a language model as additional context. Semantic search retrieves information based on meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality",
+                "similarity": 0.4540303349494934
+            },
+            {
+                "source": "rag_systems.txt",
+                "content": "meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality by reordering candidate documents using a relevance model. RAG systems can reduce unsupported responses by grounding answers in retrieved information, but retrieval errors and hallucinations can still occur. Evaluation should measure retrieval quality, answer faithfulness, relevance, latency and resource consumption.",
+                "similarity": 0.39997243881225586
+            }
+        ],
+        "answer": "According to the context from `rag_systems.txt`, vector databases in RAG (Retrieval Augmented Generation) systems store numerical vectors that are converted from text using an embedding model. These vectors represent documents or document chunks, allowing for semantic search and retrieval of information based on meaning rather than exact keyword matches.",
+        "retrieval_latency_ms": 7.67,
+        "generation_latency_ms": 3496.28,
+        "total_latency_ms": 3503.98,
+        "evaluation_runtime_seconds": 3.5,
+        "error": null
+    },
+    {
+        "query": "What is semantic search?",
+        "type": "answerable",
+        "expected_facts": [
+            "searches based on meaning",
+            "uses semantic representations"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [
+            "rag_systems.txt"
+        ],
+        "retrieved_evidence": [
+            {
+                "source": "rag_systems.txt",
+                "content": "Retrieval Augmented Generation combines information retrieval with large language model generation. A typical RAG pipeline begins by loading documents, extracting text and dividing it into smaller chunks. An embedding model converts text into numerical vectors. These vectors are stored in a vector database. When a user submits a query, the query is embedded and compared with stored document embeddings. The most relevant chunks are retrieved and passed to a language model as additional context. Semantic search retrieves information based on meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality",
+                "similarity": 0.5418509840965271
+            },
+            {
+                "source": "rag_systems.txt",
+                "content": "meaning rather than requiring exact keyword matches. Hybrid search combines lexical search and vector search. Reranking can improve retrieval quality by reordering candidate documents using a relevance model. RAG systems can reduce unsupported responses by grounding answers in retrieved information, but retrieval errors and hallucinations can still occur. Evaluation should measure retrieval quality, answer faithfulness, relevance, latency and resource consumption.",
+                "similarity": 0.5343987941741943
+            }
+        ],
+        "answer": "According to the context from rag_systems.txt, semantic search retrieves information based on meaning rather than requiring exact keyword matches.",
+        "retrieval_latency_ms": 7.6,
+        "generation_latency_ms": 1551.16,
+        "total_latency_ms": 1558.8,
+        "evaluation_runtime_seconds": 1.56,
+        "error": null
+    },
+    {
+        "query": "Why does RAG reduce hallucinations?",
+        "type": "answerable",
+        "expected_facts": [
+            "grounds generation in retrieved context",
+            "provides relevant external information"
+        ],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 7.71,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 7.76,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "What is quantum computing?",
+        "type": "unanswerable",
+        "expected_facts": [],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 6.42,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 6.45,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "Who won the FIFA World Cup in 2022?",
+        "type": "unanswerable",
+        "expected_facts": [],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 6.82,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 6.87,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "What is the capital of Japan?",
+        "type": "unanswerable",
+        "expected_facts": [],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 6.78,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 6.83,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "Tell me about the history of ancient Rome.",
+        "type": "unanswerable",
+        "expected_facts": [],
+        "category": "moderate",
+        "retrieval_attempted": true,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "I could not find sufficient information in the available documents to answer this question. Please provide a relevant document.",
+        "retrieval_latency_ms": 6.77,
+        "generation_latency_ms": 0.0,
+        "total_latency_ms": 6.81,
+        "evaluation_runtime_seconds": 0.01,
+        "error": null
+    },
+    {
+        "query": "Hello",
+        "type": "conversational",
+        "expected_facts": [],
+        "category": "simple",
+        "retrieval_attempted": false,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "Hi! It's nice to meet you. Is there something on your mind that you'd like to chat about, or are you just looking for some friendly conversation? I'm here to listen and help if I can!",
+        "retrieval_latency_ms": 0.0,
+        "generation_latency_ms": 2339.14,
+        "total_latency_ms": 2339.15,
+        "evaluation_runtime_seconds": 2.34,
+        "error": null
+    },
+    {
+        "query": "Thank you",
+        "type": "conversational",
+        "expected_facts": [],
+        "category": "simple",
+        "retrieval_attempted": false,
+        "retrieved_sources": [],
+        "retrieved_evidence": [],
+        "answer": "You're welcome! How's your day going so far?",
+        "retrieval_latency_ms": 0.0,
+        "generation_latency_ms": 786.85,
+        "total_latency_ms": 786.87,
+        "evaluation_runtime_seconds": 0.79,
+        "error": null
+    }
+]

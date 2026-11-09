@@ -1,0 +1,27 @@
+Retrieval Augmented Generation combines information
+retrieval with large language model generation.
+
+A typical RAG pipeline begins by loading documents,
+extracting text and dividing it into smaller chunks.
+
+An embedding model converts text into numerical vectors.
+These vectors are stored in a vector database.
+
+When a user submits a query, the query is embedded
+and compared with stored document embeddings.
+The most relevant chunks are retrieved and passed
+to a language model as additional context.
+
+Semantic search retrieves information based on meaning
+rather than requiring exact keyword matches.
+
+Hybrid search combines lexical search and vector search.
+Reranking can improve retrieval quality by reordering
+candidate documents using a relevance model.
+
+RAG systems can reduce unsupported responses by
+grounding answers in retrieved information, but retrieval
+errors and hallucinations can still occur.
+
+Evaluation should measure retrieval quality, answer
+faithfulness, relevance, latency and resource consumption.

@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "query": "What is the difference between stack and heap memory in C++?",
+        "expected_type": "comparison",
+        "expected_requirements": [
+            "Explain how memory is allocated in stack memory.",
+            "Explain how memory is allocated in heap memory.",
+            "Compare stack and heap memory in terms of allocation and deallocation.",
+            "Compare stack and heap memory in terms of object lifetime and memory management."
+        ]
+    },
+    {
+        "id": 2,
+        "query": "Explain the TCP three-way handshake step by step.",
+        "expected_type": "process",
+        "expected_requirements": [
+            "Explain the initial SYN message sent by the client.",
+            "Explain the SYN-ACK response sent by the server.",
+            "Explain the final ACK sent by the client.",
+            "Explain how these three messages establish a TCP connection."
+        ]
+    },
+    {
+        "id": 3,
+        "query": "Explain how Python's Global Interpreter Lock works.",
+        "expected_type": "mechanism",
+        "expected_requirements": [
+            "Explain what the Global Interpreter Lock is.",
+            "Explain how the GIL controls access to Python bytecode execution.",
+            "Explain how the GIL affects multithreading in Python."
+        ]
+    },
+    {
+        "id": 4,
+        "query": "Explain the four ACID properties of database transactions.",
+        "expected_type": "explanation",
+        "expected_requirements": [
+            "Explain Atomicity.",
+            "Explain Consistency.",
+            "Explain Isolation.",
+            "Explain Durability."
+        ]
+    },
+    {
+        "id": 5,
+        "query": "Explain all seven OSI layers and their functions.",
+        "expected_type": "explanation",
+        "expected_requirements": [
+            "Explain the function of the Physical layer.",
+            "Explain the function of the Data Link layer.",
+            "Explain the function of the Network layer.",
+            "Explain the function of the Transport layer.",
+            "Explain the function of the Session layer.",
+            "Explain the function of the Presentation layer.",
+            "Explain the function of the Application layer."
+        ]
+    }
+]

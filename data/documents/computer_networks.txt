@@ -1,0 +1,20 @@
+Computer networks allow devices to communicate and
+exchange information using communication protocols.
+
+The OSI model contains seven layers: physical, data link,
+network, transport, session, presentation and application.
+
+TCP provides reliable, connection-oriented communication.
+It uses acknowledgements, sequence numbers and
+retransmission to deliver data reliably.
+
+UDP is connectionless and does not guarantee delivery.
+It is useful in real-time applications such as streaming,
+online gaming and voice communication.
+
+IP addresses identify devices on a network.
+DNS translates domain names into IP addresses.
+Routers forward packets between different networks.
+
+HTTP is an application-layer protocol used for web
+communication. HTTPS protects communication using TLS.

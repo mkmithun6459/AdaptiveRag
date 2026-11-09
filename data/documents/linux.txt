@@ -1,0 +1,24 @@
+Linux is an open-source operating system kernel.
+Linux distributions combine the kernel with system
+utilities, libraries and application software.
+
+The Linux filesystem follows a hierarchical directory
+structure beginning at the root directory.
+
+Common directories include /home for user files,
+/etc for configuration, /var for variable data,
+/usr for installed software and /tmp for temporary files.
+
+Linux permissions control access to files and directories.
+The basic permission types are read, write and execute.
+
+The chmod command modifies permissions.
+The chown command changes file ownership.
+The ps command displays running processes.
+The grep command searches text for matching patterns.
+
+Package managers install and maintain software.
+Ubuntu uses APT to manage Debian packages.
+
+Linux is widely used in servers, cloud infrastructure,
+containers, development environments and embedded systems.

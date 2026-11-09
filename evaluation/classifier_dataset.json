@@ -1,0 +1,38 @@
+
+[
+  {"query": "Hello", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Hi", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Hey", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Thank you", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Good morning", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Good night", "expected_retrieve": false, "expected_category": "simple"},
+
+  {"query": "What is Python?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is Java?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "Explain pointers in C++", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is Linux?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is a database?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "Explain TCP handshake", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is machine learning?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is semantic search?", "expected_retrieve": true, "expected_category": "moderate"},
+
+  {"query": "Compare Python and Java architecture", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Explain the advantages and disadvantages of Linux", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Analyze the difference between TCP and UDP", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Evaluate the architecture of a RAG system", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Explain in detail how Python memory management works", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Compare relational and non relational databases", "expected_retrieve": true, "expected_category": "complex"},
+
+  {"query": "What is quantum computing?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "Who won the FIFA World Cup in 2022?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "What is the capital of Japan?", "expected_retrieve": true, "expected_category": "moderate"},
+  
+  {"query": "Could you tell me a little about your day?", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "How are Python and Java different?", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "In what ways does TCP differ from UDP?", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "I hope you are having a wonderful day today", "expected_retrieve": false, "expected_category": "simple"},
+  {"query": "Explain the internal working of the Java virtual machine", "expected_retrieve": true, "expected_category": "complex"},
+  {"query": "Can you explain Linux?", "expected_retrieve": true, "expected_category": "moderate"},
+  {"query": "Tell me something interesting", "expected_retrieve": false, "expected_category": "simple"}
+
+]

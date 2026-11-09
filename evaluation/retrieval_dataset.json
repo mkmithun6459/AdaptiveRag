@@ -1,0 +1,233 @@
+
+[
+    {
+        "query": "What is Python?",
+        "expected_sources": ["python.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What are Python's main features?",
+        "expected_sources": ["python.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "How does Python handle variables?",
+        "expected_sources": ["python.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is dynamic typing in Python?",
+        "expected_sources": ["python.txt", "python_advanced.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain Python decorators.",
+        "expected_sources": ["python_advanced.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What are generators in Python?",
+        "expected_sources": ["python_advanced.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "How does Python memory management work?",
+        "expected_sources": ["python_advanced.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is the Global Interpreter Lock?",
+        "expected_sources": ["python_advanced.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "How does Java execute programs?",
+        "expected_sources": ["java.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is Java bytecode?",
+        "expected_sources": ["java.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is the role of the JVM?",
+        "expected_sources": ["java.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "How is Java platform independent?",
+        "expected_sources": ["java.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is C++?",
+        "expected_sources": ["cpp.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain pointers in C++.",
+        "expected_sources": ["cpp.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is object oriented programming in C++?",
+        "expected_sources": ["cpp.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is the difference between stack and heap memory in C++?",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "What is an operating system?",
+        "expected_sources": ["operating_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain process scheduling.",
+        "expected_sources": ["operating_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is virtual memory?",
+        "expected_sources": ["operating_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is the difference between a process and a thread?",
+        "expected_sources": ["operating_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is a database?",
+        "expected_sources": ["databases.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain SQL joins.",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "What are database transactions?",
+        "expected_sources": ["databases.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain ACID properties.",
+        "expected_sources": ["databases.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is a computer network?",
+        "expected_sources": ["computer_networks.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain the TCP handshake.",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "What is the difference between TCP and UDP?",
+        "expected_sources": ["computer_networks.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is an IP address?",
+        "expected_sources": ["computer_networks.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is machine learning?",
+        "expected_sources": ["machine_learning.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain supervised learning.",
+        "expected_sources": ["machine_learning.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is overfitting?",
+        "expected_sources": ["machine_learning.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is the difference between classification and regression?",
+        "expected_sources": ["machine_learning.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is Linux?",
+        "expected_sources": ["linux.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain Linux file permissions.",
+        "expected_sources": ["linux.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What does the chmod command do?",
+        "expected_sources": ["linux.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is a Linux process?",
+        "expected_sources": ["linux.txt", "operating_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is retrieval augmented generation?",
+        "expected_sources": ["rag_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Explain vector databases in RAG.",
+        "expected_sources": ["rag_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is semantic search?",
+        "expected_sources": ["rag_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "Why does RAG reduce hallucinations?",
+        "expected_sources": ["rag_systems.txt"],
+        "type": "answerable"
+    },
+    {
+        "query": "What is quantum computing?",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "Who won the FIFA World Cup in 2022?",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "What is the capital of Japan?",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "Tell me about the history of ancient Rome.",
+        "expected_sources": [],
+        "type": "unanswerable"
+    },
+    {
+        "query": "Hello",
+        "expected_sources": [],
+        "type": "conversational"
+    },
+    {
+        "query": "Thank you",
+        "expected_sources": [],
+        "type": "conversational"
+    }
+]

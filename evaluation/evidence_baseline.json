@@ -1,0 +1,182 @@
+[
+    {
+        "query": "What is the difference between stack and heap memory in C++?",
+        "expected": "INSUFFICIENT",
+        "predicted": "PARTIAL",
+        "reason": "The evidence does not explicitly explain the difference between stack and heap memory in C++."
+    },
+    {
+        "query": "Explain SQL joins.",
+        "expected": "INSUFFICIENT",
+        "predicted": "INSUFFICIENT",
+        "reason": "The evidence does not explicitly support any information about SQL joins. The provided text only mentions SQL in the context of querying and manipulating relational data, but does not provide any details about joining tables."
+    },
+    {
+        "query": "Explain the TCP handshake.",
+        "expected": "INSUFFICIENT",
+        "predicted": "INSUFFICIENT",
+        "reason": "No description of the TCP handshake is provided in the given evidence."
+    },
+    {
+        "query": "Explain pointers in C++.",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What are database transactions?",
+        "expected": "PARTIAL",
+        "predicted": "PARTIAL",
+        "reason": "The evidence only mentions that transactions follow ACID properties, but does not explicitly define or explain what database transactions are."
+    },
+    {
+        "query": "What is the difference between TCP and UDP?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": "The evidence explicitly states the differences between TCP and UDP, providing sufficient information to answer the question."
+    },
+    {
+        "query": "Explain ACID properties.",
+        "expected": "PARTIAL",
+        "predicted": "PARTIAL",
+        "reason": "The evidence only mentions that transactions follow ACID properties, but does not provide an explanation of what these properties entail."
+    },
+    {
+        "query": "What is Python used for?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain Python's Global Interpreter Lock.",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What is dynamic typing in Python?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": "The provided evidence explicitly states that Python uses dynamic typing, which is the requested information."
+    },
+    {
+        "query": "Explain Python memory management.",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What is the Java Virtual Machine?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": "The evidence explicitly states that the Java Virtual Machine is where Java bytecode runs, providing sufficient information to answer the question."
+    },
+    {
+        "query": "Explain Java garbage collection.",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What is the difference between Java and C++?",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": "The evidence provides explicit information about the characteristics of each language, but does not explicitly state the differences between them."
+    },
+    {
+        "query": "What is the OSI model?",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain all seven OSI layers and their functions.",
+        "expected": "PARTIAL",
+        "predicted": "INSUFFICIENT",
+        "reason": "The provided evidence does not explicitly describe the seven OSI layers or their functions."
+    },
+    {
+        "query": "What is paging in operating systems?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain how deadlocks occur.",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What is DNS?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain how the TCP retransmission mechanism works.",
+        "expected": "PARTIAL",
+        "predicted": "PARTIAL",
+        "reason": "The evidence only mentions that TCP uses retransmission, but does not provide a detailed explanation of how it works."
+    },
+    {
+        "query": "What is a primary key in a relational database?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain database normalization.",
+        "expected": "PARTIAL",
+        "predicted": "SUFFICIENT",
+        "reason": "The evidence explicitly states the purpose of database normalization, which is to reduce unnecessary data duplication and improve data integrity."
+    },
+    {
+        "query": "Why do database indexes improve query performance?",
+        "expected": "SUFFICIENT",
+        "predicted": "INSUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain the different types of SQL joins.",
+        "expected": "INSUFFICIENT",
+        "predicted": "INSUFFICIENT",
+        "reason": "The provided evidence does not explicitly support any information about the different types of SQL joins."
+    },
+    {
+        "query": "What is the Standard Template Library in C++?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain inheritance and polymorphism in C++.",
+        "expected": "PARTIAL",
+        "predicted": "PARTIAL",
+        "reason": "Although the evidence mentions that C++ supports inheritance, it does not provide an explanation of what inheritance is or how it works."
+    },
+    {
+        "query": "What is Retrieval-Augmented Generation?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": "The evidence explicitly supports the definition of Retrieval-Augmented Generation, its characteristics, and limitations. However, it does not provide an explanation of how the typical RAG pipeline begins."
+    },
+    {
+        "query": "Explain how embeddings are used in a RAG pipeline.",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "What is reranking in information retrieval?",
+        "expected": "SUFFICIENT",
+        "predicted": "SUFFICIENT",
+        "reason": ""
+    },
+    {
+        "query": "Explain quantum computing.",
+        "expected": "INSUFFICIENT",
+        "predicted": "INSUFFICIENT",
+        "reason": "The provided evidence does not explicitly support any important part of the question about quantum computing."
+    }
+]

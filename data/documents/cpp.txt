@@ -1,0 +1,17 @@
+C++ is a general-purpose programming language developed
+from C. It supports procedural, object-oriented and
+generic programming. C++ provides low-level memory
+management through pointers and dynamic allocation.
+
+The language supports classes, inheritance, polymorphism,
+templates and operator overloading. The Standard Template
+Library provides containers, algorithms and iterators.
+
+C++ is widely used in game development, operating systems,
+embedded systems and performance-intensive applications.
+Memory can be managed manually using new and delete,
+or through smart pointers such as unique_ptr and shared_ptr.
+
+The compiler translates C++ source code into machine code.
+C++ offers fine-grained control over hardware resources
+but requires careful management of memory and object lifetimes.

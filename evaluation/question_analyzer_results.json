@@ -1,0 +1,397 @@
+[
+    {
+        "query": "What is the difference between stack and heap memory in C++?",
+        "expected_evidence": "INSUFFICIENT",
+        "question_type": "comparison",
+        "requirements": [
+            "Explain stack memory.",
+            "Explain heap memory.",
+            "Compare the concepts using their relevant characteristics."
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 4.872,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain SQL joins.",
+        "expected_evidence": "INSUFFICIENT",
+        "question_type": "explanation",
+        "requirements": [
+            "Define what a SQL join is",
+            "Explain the different types of SQL joins (inner, left, right, full)",
+            "Describe the purpose of each type of SQL join"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.423,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain the TCP handshake.",
+        "expected_evidence": "INSUFFICIENT",
+        "question_type": "process",
+        "requirements": [
+            "Explain the initial SYN message from the client.",
+            "Explain the SYN-ACK response from the server.",
+            "Explain the final ACK from the client."
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.21,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain pointers in C++.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "definition",
+        "requirements": [
+            "Define what a pointer is in C++",
+            "Explain the concept of memory address and how it relates to pointers",
+            "Describe the difference between a pointer and a reference in C++"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.453,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What are database transactions?",
+        "expected_evidence": "PARTIAL",
+        "question_type": "definition",
+        "requirements": [
+            "Define a database transaction",
+            "Explain the purpose of a database transaction"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.512,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is the difference between TCP and UDP?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "comparison",
+        "requirements": [
+            "Identify the key differences between TCP and UDP protocols",
+            "Explain how TCP ensures reliable data transfer",
+            "Explain how UDP prioritizes speed over reliability",
+            "Compare the concepts using their relevant characteristics."
+        ],
+        "requirement_count": 4,
+        "latency_seconds": 2.28,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain ACID properties.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "definition",
+        "requirements": [
+            "Define the Atomicity property",
+            "Define the Consistency property",
+            "Define the Isolation property",
+            "Define the Durability property"
+        ],
+        "requirement_count": 4,
+        "latency_seconds": 2.059,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is Python used for?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Identify Python as a programming language",
+            "Explain its basic purpose"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.512,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain Python's Global Interpreter Lock.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "mechanism",
+        "requirements": [
+            "Explain the purpose of the Global Interpreter Lock (GIL) in Python",
+            "Describe how the GIL is acquired and released",
+            "Explain how the GIL affects multithreading in Python"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.651,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is dynamic typing in Python?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define dynamic typing in Python",
+            "Explain how it differs from static typing"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.541,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain Python memory management.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "mechanism",
+        "requirements": [
+            "Explain how Python uses reference counting for memory management",
+            "Explain how Python's garbage collector works",
+            "Explain how Python handles circular references"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.213,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is the Java Virtual Machine?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define the Java Virtual Machine (JVM) as a software layer",
+            "Explain the JVM's role in executing Java bytecode"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.946,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain Java garbage collection.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "explanation",
+        "requirements": [
+            "Explain how Java's garbage collector identifies unreachable objects",
+            "Explain how Java's garbage collector reclaims memory from unreachable objects",
+            "Explain the role of the mark-and-sweep algorithm in Java's garbage collection"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.721,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is the difference between Java and C++?",
+        "expected_evidence": "PARTIAL",
+        "question_type": "comparison",
+        "requirements": [
+            "Identify the key differences between Java and C++",
+            "Compare the syntax and structure of Java and C++",
+            "Highlight the main advantages and disadvantages of each language"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.327,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is the OSI model?",
+        "expected_evidence": "PARTIAL",
+        "question_type": "definition",
+        "requirements": [
+            "Define the OSI model",
+            "Explain its purpose",
+            "Identify the seven layers"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 1.664,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain all seven OSI layers and their functions.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "explanation",
+        "requirements": [
+            "Explain the function of the Physical layer (Layer 1)",
+            "Explain the function of the Data Link layer (Layer 2)",
+            "Explain the function of the Network layer (Layer 3)",
+            "Explain the function of the Transport layer (Layer 4)",
+            "Explain the function of the Session layer (Layer 5)",
+            "Explain the function of the Presentation layer (Layer 6)",
+            "Explain the function of the Application layer (Layer 7)"
+        ],
+        "requirement_count": 7,
+        "latency_seconds": 7.249,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is paging in operating systems?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define paging in the context of operating systems",
+            "Explain how paging works in terms of memory allocation"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.749,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain how deadlocks occur.",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "process",
+        "requirements": [
+            "Explain the concept of mutual exclusion",
+            "Explain how two processes can be in a waiting state",
+            "Explain how a cycle of dependencies can lead to a deadlock"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.339,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is DNS?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Identify DNS as a system for translating domain names into IP addresses",
+            "Explain the essential meaning of DNS as a naming system for computers"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 2.053,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain how the TCP retransmission mechanism works.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "mechanism",
+        "requirements": [
+            "Explain how the sender initiates retransmission",
+            "Describe the role of the sequence number in retransmission",
+            "Explain how the receiver acknowledges retransmitted data"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.495,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is a primary key in a relational database?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define a primary key in a relational database",
+            "Explain the purpose of a primary key in a relational database"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.857,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain database normalization.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "explanation",
+        "requirements": [
+            "Define what is meant by database normalization",
+            "Explain the concept of first normal form (1NF)",
+            "Explain the concept of second normal form (2NF)",
+            "Explain the concept of third normal form (3NF)",
+            "Explain the benefits of database normalization"
+        ],
+        "requirement_count": 5,
+        "latency_seconds": 3.263,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Why do database indexes improve query performance?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "explanation",
+        "requirements": [
+            "Explain how database indexes speed up query execution",
+            "Describe how indexes reduce the number of disk I/O operations",
+            "Explain how indexes improve query performance by minimizing the amount of data to be scanned"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.628,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain the different types of SQL joins.",
+        "expected_evidence": "INSUFFICIENT",
+        "question_type": "comparison",
+        "requirements": [
+            "Explain how Inner Join combines rows from two tables where the join condition is met.",
+            "Explain how Left Join combines rows from two tables, returning all rows from the left table and matching rows from the right table.",
+            "Explain how Right Join combines rows from two tables, returning all rows from the right table and matching rows from the left table.",
+            "Explain how Full Join combines rows from two tables, returning all rows from both tables.",
+            "Compare Inner Join and Left Join in terms of join condition, resulting rows."
+        ],
+        "requirement_count": 5,
+        "latency_seconds": 9.507,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is the Standard Template Library in C++?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define the Standard Template Library (STL) in C++",
+            "Explain the purpose of the STL",
+            "Identify the key components of the STL"
+        ],
+        "requirement_count": 3,
+        "latency_seconds": 2.252,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain inheritance and polymorphism in C++.",
+        "expected_evidence": "PARTIAL",
+        "question_type": "explanation",
+        "requirements": [
+            "Define inheritance in C++",
+            "Explain how inheritance works in C++",
+            "Define polymorphism in C++",
+            "Explain how polymorphism works in C++",
+            "Compare and contrast inheritance and polymorphism in C++"
+        ],
+        "requirement_count": 5,
+        "latency_seconds": 5.798,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is Retrieval-Augmented Generation?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define Retrieval-Augmented Generation"
+        ],
+        "requirement_count": 1,
+        "latency_seconds": 1.175,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain how embeddings are used in a RAG pipeline.",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "explanation",
+        "requirements": [
+            "Define what embeddings are in the context of natural language processing",
+            "Explain how embeddings are used in a RAG (Retrieve, Analyze, Generate) pipeline to represent semantic meaning",
+            "Describe how embeddings help in retrieving relevant documents",
+            "Explain how embeddings are used in the analysis phase to identify important concepts and relationships",
+            "Describe how embeddings are used in the generation phase to generate coherent and relevant text"
+        ],
+        "requirement_count": 5,
+        "latency_seconds": 4.368,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "What is reranking in information retrieval?",
+        "expected_evidence": "SUFFICIENT",
+        "question_type": "definition",
+        "requirements": [
+            "Define reranking in the context of information retrieval",
+            "Explain the purpose of reranking in IR"
+        ],
+        "requirement_count": 2,
+        "latency_seconds": 1.767,
+        "status": "SUCCESS"
+    },
+    {
+        "query": "Explain quantum computing.",
+        "expected_evidence": "INSUFFICIENT",
+        "question_type": "explanation",
+        "requirements": [
+            "Define quantum computing and its fundamental principles",
+            "Explain how quantum bits (qubits) differ from classical bits",
+            "Describe the concept of superposition and entanglement in quantum computing",
+            "Explain how quantum gates and operations are used to process quantum information"
+        ],
+        "requirement_count": 4,
+        "latency_seconds": 3.17,
+        "status": "SUCCESS"
+    }
+]

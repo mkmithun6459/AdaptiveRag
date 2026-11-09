@@ -1,0 +1,363 @@
+
+[
+  {
+    "query": "What is Python?",
+    "type": "answerable",
+    "expected_facts": [
+      "high-level programming language",
+      "interpreted",
+      "dynamic typing"
+    ]
+  },
+  {
+    "query": "What are Python's main features?",
+    "type": "answerable",
+    "expected_facts": [
+      "object-oriented programming",
+      "procedural programming",
+      "functional programming",
+      "automatic memory management"
+    ]
+  },
+  {
+    "query": "How does Python handle variables?",
+    "type": "answerable",
+    "expected_facts": [
+      "dynamic typing",
+      "variables do not require explicit type declarations"
+    ]
+  },
+  {
+    "query": "What is dynamic typing in Python?",
+    "type": "answerable",
+    "expected_facts": [
+      "variable types are determined at runtime",
+      "variables do not require explicit type declarations"
+    ]
+  },
+  {
+    "query": "Explain Python decorators.",
+    "type": "answerable",
+    "expected_facts": [
+      "decorators modify or extend function behaviour",
+      "decorators use functions as arguments"
+    ]
+  },
+  {
+    "query": "What are generators in Python?",
+    "type": "answerable",
+    "expected_facts": [
+      "generators produce values lazily",
+      "generators use yield"
+    ]
+  },
+  {
+    "query": "How does Python memory management work?",
+    "type": "answerable",
+    "expected_facts": [
+      "automatic memory management",
+      "garbage collection"
+    ]
+  },
+  {
+    "query": "What is the Global Interpreter Lock?",
+    "type": "answerable",
+    "expected_facts": [
+      "GIL",
+      "limits simultaneous execution of Python bytecode by threads in standard CPython builds"
+    ]
+  },
+  {
+    "query": "How does Java execute programs?",
+    "type": "answerable",
+    "expected_facts": [
+      "Java source code is compiled into bytecode",
+      "JVM executes bytecode"
+    ]
+  },
+  {
+    "query": "What is Java bytecode?",
+    "type": "answerable",
+    "expected_facts": [
+      "intermediate representation",
+      "executed by JVM"
+    ]
+  },
+  {
+    "query": "What is the role of the JVM?",
+    "type": "answerable",
+    "expected_facts": [
+      "executes Java bytecode",
+      "provides runtime environment"
+    ]
+  },
+  {
+    "query": "How is Java platform independent?",
+    "type": "answerable",
+    "expected_facts": [
+      "bytecode",
+      "JVM"
+    ]
+  },
+  {
+    "query": "What is C++?",
+    "type": "answerable",
+    "expected_facts": [
+      "general-purpose programming language",
+      "compiled language"
+    ]
+  },
+  {
+    "query": "Explain pointers in C++.",
+    "type": "answerable",
+    "expected_facts": [
+      "pointers store memory addresses",
+      "pointers can access objects indirectly"
+    ]
+  },
+  {
+    "query": "What is object oriented programming in C++?",
+    "type": "answerable",
+    "expected_facts": [
+      "classes",
+      "objects",
+      "encapsulation",
+      "inheritance",
+      "polymorphism"
+    ]
+  },
+  {
+    "query": "What is the difference between stack and heap memory in C++?",
+    "type": "answerable",
+    "expected_facts": [
+      "stack handles automatic storage",
+      "heap supports dynamic allocation"
+    ]
+  },
+  {
+    "query": "What is an operating system?",
+    "type": "answerable",
+    "expected_facts": [
+      "manages hardware resources",
+      "provides services to applications"
+    ]
+  },
+  {
+    "query": "Explain process scheduling.",
+    "type": "answerable",
+    "expected_facts": [
+      "selects processes for CPU execution",
+      "scheduling algorithms"
+    ]
+  },
+  {
+    "query": "What is virtual memory?",
+    "type": "answerable",
+    "expected_facts": [
+      "memory abstraction",
+      "uses secondary storage when needed"
+    ]
+  },
+  {
+    "query": "What is the difference between a process and a thread?",
+    "type": "answerable",
+    "expected_facts": [
+      "process has its own address space",
+      "threads share process resources"
+    ]
+  },
+  {
+    "query": "What is a database?",
+    "type": "answerable",
+    "expected_facts": [
+      "organized collection of data",
+      "data can be stored and retrieved"
+    ]
+  },
+  {
+    "query": "Explain SQL joins.",
+    "type": "answerable",
+    "expected_facts": [
+      "combine rows from tables",
+      "use related columns"
+    ]
+  },
+  {
+    "query": "What are database transactions?",
+    "type": "answerable",
+    "expected_facts": [
+      "logical unit of database work",
+      "commit or rollback"
+    ]
+  },
+  {
+    "query": "Explain ACID properties.",
+    "type": "answerable",
+    "expected_facts": [
+      "atomicity",
+      "consistency",
+      "isolation",
+      "durability"
+    ]
+  },
+  {
+    "query": "What is a computer network?",
+    "type": "answerable",
+    "expected_facts": [
+      "connected devices",
+      "exchange data or share resources"
+    ]
+  },
+  {
+    "query": "Explain the TCP handshake.",
+    "type": "answerable",
+    "expected_facts": [
+      "SYN",
+      "SYN-ACK",
+      "ACK"
+    ]
+  },
+  {
+    "query": "What is the difference between TCP and UDP?",
+    "type": "answerable",
+    "expected_facts": [
+      "TCP is connection-oriented",
+      "UDP is connectionless"
+    ]
+  },
+  {
+    "query": "What is an IP address?",
+    "type": "answerable",
+    "expected_facts": [
+      "identifies a device or network interface",
+      "used for network communication"
+    ]
+  },
+  {
+    "query": "What is machine learning?",
+    "type": "answerable",
+    "expected_facts": [
+      "systems learn patterns from data",
+      "make predictions or decisions"
+    ]
+  },
+  {
+    "query": "Explain supervised learning.",
+    "type": "answerable",
+    "expected_facts": [
+      "labelled training data",
+      "learns input-output relationships"
+    ]
+  },
+  {
+    "query": "What is overfitting?",
+    "type": "answerable",
+    "expected_facts": [
+      "model fits training data too closely",
+      "poor generalization to unseen data"
+    ]
+  },
+  {
+    "query": "What is the difference between classification and regression?",
+    "type": "answerable",
+    "expected_facts": [
+      "classification predicts categories",
+      "regression predicts numerical values"
+    ]
+  },
+  {
+    "query": "What is Linux?",
+    "type": "answerable",
+    "expected_facts": [
+      "open-source operating system kernel",
+      "used in Linux-based operating systems"
+    ]
+  },
+  {
+    "query": "Explain Linux file permissions.",
+    "type": "answerable",
+    "expected_facts": [
+      "read permission",
+      "write permission",
+      "execute permission",
+      "owner, group and others"
+    ]
+  },
+  {
+    "query": "What does the chmod command do?",
+    "type": "answerable",
+    "expected_facts": [
+      "changes file permissions"
+    ]
+  },
+  {
+    "query": "What is a Linux process?",
+    "type": "answerable",
+    "expected_facts": [
+      "running instance of a program",
+      "has process identifier"
+    ]
+  },
+  {
+    "query": "What is retrieval augmented generation?",
+    "type": "answerable",
+    "expected_facts": [
+      "retrieves external information",
+      "uses retrieved context for generation"
+    ]
+  },
+  {
+    "query": "Explain vector databases in RAG.",
+    "type": "answerable",
+    "expected_facts": [
+      "store vector embeddings",
+      "support similarity search"
+    ]
+  },
+  {
+    "query": "What is semantic search?",
+    "type": "answerable",
+    "expected_facts": [
+      "searches based on meaning",
+      "uses semantic representations"
+    ]
+  },
+  {
+    "query": "Why does RAG reduce hallucinations?",
+    "type": "answerable",
+    "expected_facts": [
+      "grounds generation in retrieved context",
+      "provides relevant external information"
+    ]
+  },
+  {
+    "query": "What is quantum computing?",
+    "type": "unanswerable",
+    "expected_facts": []
+  },
+  {
+    "query": "Who won the FIFA World Cup in 2022?",
+    "type": "unanswerable",
+    "expected_facts": []
+  },
+  {
+    "query": "What is the capital of Japan?",
+    "type": "unanswerable",
+    "expected_facts": []
+  },
+  {
+    "query": "Tell me about the history of ancient Rome.",
+    "type": "unanswerable",
+    "expected_facts": []
+  },
+  {
+    "query": "Hello",
+    "type": "conversational",
+    "expected_facts": []
+  },
+  {
+    "query": "Thank you",
+    "type": "conversational",
+    "expected_facts": []
+  }
+]

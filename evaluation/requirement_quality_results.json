@@ -1,0 +1,116 @@
+[
+    {
+        "id": 1,
+        "query": "What is the difference between stack and heap memory in C++?",
+        "expected_type": "comparison",
+        "predicted_type": "comparison",
+        "expected_requirements": [
+            "Explain how memory is allocated in stack memory.",
+            "Explain how memory is allocated in heap memory.",
+            "Compare stack and heap memory in terms of allocation and deallocation.",
+            "Compare stack and heap memory in terms of object lifetime and memory management."
+        ],
+        "generated_requirements": [
+            "Compare Stack and Heap in terms of Memory Allocation.",
+            "Compare Stack and Heap in terms of Lifetime.",
+            "Compare Stack and Heap in terms of Access.",
+            "Compare Stack and Heap in terms of Purpose."
+        ],
+        "requirement_count": 4,
+        "type_correct": true,
+        "latency_seconds": 4.248,
+        "status": "SUCCESS"
+    },
+    {
+        "id": 2,
+        "query": "Explain the TCP three-way handshake step by step.",
+        "expected_type": "process",
+        "predicted_type": "process",
+        "expected_requirements": [
+            "Explain the initial SYN message sent by the client.",
+            "Explain the SYN-ACK response sent by the server.",
+            "Explain the final ACK sent by the client.",
+            "Explain how these three messages establish a TCP connection."
+        ],
+        "generated_requirements": [
+            "Explain the initial SYN message from the client.",
+            "Explain the SYN-ACK response from the server.",
+            "Explain the final ACK from the client.",
+            "Explain how the exchange establishes a connection."
+        ],
+        "requirement_count": 4,
+        "type_correct": true,
+        "latency_seconds": 2.815,
+        "status": "SUCCESS"
+    },
+    {
+        "id": 3,
+        "query": "Explain how Python's Global Interpreter Lock works.",
+        "expected_type": "mechanism",
+        "predicted_type": "mechanism",
+        "expected_requirements": [
+            "Explain what the Global Interpreter Lock is.",
+            "Explain how the GIL controls access to Python bytecode execution.",
+            "Explain how the GIL affects multithreading in Python."
+        ],
+        "generated_requirements": [
+            "Explain the purpose of the Global Interpreter Lock (GIL) in Python",
+            "Describe how the GIL is acquired and released",
+            "Explain how the GIL affects multithreading and multiprocessing in Python"
+        ],
+        "requirement_count": 3,
+        "type_correct": true,
+        "latency_seconds": 2.876,
+        "status": "SUCCESS"
+    },
+    {
+        "id": 4,
+        "query": "Explain the four ACID properties of database transactions.",
+        "expected_type": "explanation",
+        "predicted_type": "explanation",
+        "expected_requirements": [
+            "Explain Atomicity.",
+            "Explain Consistency.",
+            "Explain Isolation.",
+            "Explain Durability."
+        ],
+        "generated_requirements": [
+            "Define the Atomicity property of database transactions",
+            "Define the Consistency property of database transactions",
+            "Define the Isolation property of database transactions",
+            "Define the Durability property of database transactions"
+        ],
+        "requirement_count": 4,
+        "type_correct": true,
+        "latency_seconds": 2.651,
+        "status": "SUCCESS"
+    },
+    {
+        "id": 5,
+        "query": "Explain all seven OSI layers and their functions.",
+        "expected_type": "explanation",
+        "predicted_type": "explanation",
+        "expected_requirements": [
+            "Explain the function of the Physical layer.",
+            "Explain the function of the Data Link layer.",
+            "Explain the function of the Network layer.",
+            "Explain the function of the Transport layer.",
+            "Explain the function of the Session layer.",
+            "Explain the function of the Presentation layer.",
+            "Explain the function of the Application layer."
+        ],
+        "generated_requirements": [
+            "Define the Physical layer (Layer 1) and its function in the OSI model.",
+            "Define the Data Link layer (Layer 2) and its function in the OSI model.",
+            "Define the Network layer (Layer 3) and its function in the OSI model.",
+            "Define the Transport layer (Layer 4) and its function in the OSI model.",
+            "Define the Session layer (Layer 5) and its function in the OSI model.",
+            "Define the Presentation layer (Layer 6) and its function in the OSI model.",
+            "Define the Application layer (Layer 7) and its function in the OSI model."
+        ],
+        "requirement_count": 7,
+        "type_correct": true,
+        "latency_seconds": 10.449,
+        "status": "SUCCESS"
+    }
+]
