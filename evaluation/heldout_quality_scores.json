@@ -1,0 +1,283 @@
+{
+    "summary": {
+        "dataset": "heldout",
+        "questions_scored": 30,
+        "average_coverage": 0.6708,
+        "average_precision": 0.7931,
+        "average_requirement_f1": 0.6826,
+        "question_type_accuracy": 0.8333,
+        "average_latency_seconds": 3.487
+    },
+    "question_scores": [
+        {
+            "id": 101,
+            "query": "What is cache coherence in a multiprocessor system?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 5.742
+        },
+        {
+            "id": 102,
+            "query": "Define deadlock in an operating system.",
+            "coverage": 0.75,
+            "precision": 0.75,
+            "requirement_f1": 0.75,
+            "type_correct": true,
+            "latency_seconds": 1.687
+        },
+        {
+            "id": 103,
+            "query": "What is a REST API?",
+            "coverage": 0.75,
+            "precision": 0.75,
+            "requirement_f1": 0.75,
+            "type_correct": true,
+            "latency_seconds": 1.52
+        },
+        {
+            "id": 104,
+            "query": "What is a vector database?",
+            "coverage": 0.75,
+            "precision": 0.75,
+            "requirement_f1": 0.75,
+            "type_correct": true,
+            "latency_seconds": 1.677
+        },
+        {
+            "id": 105,
+            "query": "Explain why normalization is used in relational databases.",
+            "coverage": 0.5,
+            "precision": 0.75,
+            "requirement_f1": 0.6,
+            "type_correct": true,
+            "latency_seconds": 5.464
+        },
+        {
+            "id": 106,
+            "query": "Explain how HTTPS protects information transmitted over a network.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 3.769
+        },
+        {
+            "id": 107,
+            "query": "Explain why context windows matter in large language models.",
+            "coverage": 0.6667,
+            "precision": 0.5,
+            "requirement_f1": 0.5714,
+            "type_correct": true,
+            "latency_seconds": 4.763
+        },
+        {
+            "id": 108,
+            "query": "Explain the purpose of virtual memory in an operating system.",
+            "coverage": 0.5,
+            "precision": 0.8333,
+            "requirement_f1": 0.625,
+            "type_correct": true,
+            "latency_seconds": 2.329
+        },
+        {
+            "id": 109,
+            "query": "Explain how load balancing improves the availability of a web application.",
+            "coverage": 0.6667,
+            "precision": 0.75,
+            "requirement_f1": 0.7059,
+            "type_correct": true,
+            "latency_seconds": 3.267
+        },
+        {
+            "id": 110,
+            "query": "Compare processes and threads in terms of memory sharing and resource overhead.",
+            "coverage": 0.6667,
+            "precision": 1.0,
+            "requirement_f1": 0.8,
+            "type_correct": true,
+            "latency_seconds": 4.614
+        },
+        {
+            "id": 111,
+            "query": "Compare REST and GraphQL in terms of data retrieval and API requests.",
+            "coverage": 1.0,
+            "precision": 0.8,
+            "requirement_f1": 0.8889,
+            "type_correct": true,
+            "latency_seconds": 6.652
+        },
+        {
+            "id": 112,
+            "query": "Compare symmetric and asymmetric encryption.",
+            "coverage": 1.0,
+            "precision": 0.8,
+            "requirement_f1": 0.8889,
+            "type_correct": true,
+            "latency_seconds": 4.802
+        },
+        {
+            "id": 113,
+            "query": "Compare relational databases and document databases in terms of data organization and querying.",
+            "coverage": 0.6667,
+            "precision": 1.0,
+            "requirement_f1": 0.8,
+            "type_correct": true,
+            "latency_seconds": 4.985
+        },
+        {
+            "id": 114,
+            "query": "Compare precision and recall in information retrieval.",
+            "coverage": 0.5,
+            "precision": 0.4,
+            "requirement_f1": 0.4444,
+            "type_correct": true,
+            "latency_seconds": 6.529
+        },
+        {
+            "id": 115,
+            "query": "Describe the sequence of events that occurs when a browser loads a webpage.",
+            "coverage": 0.875,
+            "precision": 0.9167,
+            "requirement_f1": 0.8953,
+            "type_correct": false,
+            "latency_seconds": 4.645
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "coverage": 0.0,
+            "precision": 0.5,
+            "requirement_f1": 0.0,
+            "type_correct": false,
+            "latency_seconds": 3.268
+        },
+        {
+            "id": 117,
+            "query": "Explain the steps involved in obtaining an IP address through DHCP.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 4.711
+        },
+        {
+            "id": 118,
+            "query": "Describe the steps involved in committing a database transaction.",
+            "coverage": 0.6667,
+            "precision": 1.0,
+            "requirement_f1": 0.8,
+            "type_correct": true,
+            "latency_seconds": 2.057
+        },
+        {
+            "id": 119,
+            "query": "Explain how the self-attention mechanism in a Transformer works.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 3.787
+        },
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "coverage": 0.6667,
+            "precision": 0.625,
+            "requirement_f1": 0.6452,
+            "type_correct": false,
+            "latency_seconds": 3.162
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "coverage": 0.3333,
+            "precision": 0.875,
+            "requirement_f1": 0.4828,
+            "type_correct": false,
+            "latency_seconds": 4.198
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "coverage": 0.1667,
+            "precision": 0.625,
+            "requirement_f1": 0.2632,
+            "type_correct": false,
+            "latency_seconds": 3.263
+        },
+        {
+            "id": 123,
+            "query": "What are the advantages and disadvantages of microservices architecture?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 2.59
+        },
+        {
+            "id": 124,
+            "query": "Discuss the benefits and drawbacks of serverless computing.",
+            "coverage": 1.0,
+            "precision": 0.8333,
+            "requirement_f1": 0.9091,
+            "type_correct": true,
+            "latency_seconds": 2.299
+        },
+        {
+            "id": 125,
+            "query": "What are the pros and cons of using a statically typed programming language?",
+            "coverage": 1.0,
+            "precision": 0.8333,
+            "requirement_f1": 0.9091,
+            "type_correct": true,
+            "latency_seconds": 2.947
+        },
+        {
+            "id": 126,
+            "query": "Explain the advantages and disadvantages of edge computing.",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 3.782
+        },
+        {
+            "id": 127,
+            "query": "Which HTTP status code indicates that a requested resource was not found?",
+            "coverage": 0.0,
+            "precision": 0.5,
+            "requirement_f1": 0.0,
+            "type_correct": true,
+            "latency_seconds": 1.539
+        },
+        {
+            "id": 128,
+            "query": "Which OSI layer is responsible for end-to-end transport using TCP?",
+            "coverage": 1.0,
+            "precision": 1.0,
+            "requirement_f1": 1.0,
+            "type_correct": true,
+            "latency_seconds": 1.582
+        },
+        {
+            "id": 129,
+            "query": "What is the default port number for SSH?",
+            "coverage": 0.0,
+            "precision": 0.5,
+            "requirement_f1": 0.0,
+            "type_correct": true,
+            "latency_seconds": 1.353
+        },
+        {
+            "id": 130,
+            "query": "Which data structure follows the Last In, First Out principle?",
+            "coverage": 0.0,
+            "precision": 0.5,
+            "requirement_f1": 0.0,
+            "type_correct": true,
+            "latency_seconds": 1.624
+        }
+    ]
+}
