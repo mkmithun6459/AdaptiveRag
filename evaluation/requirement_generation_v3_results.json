@@ -1,0 +1,120 @@
+{
+    "dataset": "requirement_generation_v3",
+    "total_questions": 5,
+    "successful": 5,
+    "failed": 0,
+    "classification_accuracy": 100.0,
+    "average_latency_seconds": 6.543,
+    "results": [
+        {
+            "id": 1,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how keys are organized and stored within B-tree nodes.",
+                "Explain how searching starts at the root and uses key comparisons to select child pointers.",
+                "Explain how traversal continues through internal nodes until the target key or leaf node is reached.",
+                "Explain how the balanced tree structure limits its height and reduces lookup complexity and disk accesses."
+            ],
+            "generated_requirements": [
+                "Define a B-tree index and its role in database lookups",
+                "Explain how a B-tree index supports efficient database lookups",
+                "Compare B-tree indexes with other indexing methods (e.g., hash indexes) in terms of lookup efficiency"
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 11.189,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 2,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how frequently or recently accessed data is stored in CPU cache.",
+                "Explain what happens during a cache hit.",
+                "Explain what happens during a cache miss and how data is fetched from a lower cache level or main memory.",
+                "Explain the differences and access hierarchy of L1, L2 and L3 caches.",
+                "Explain how cache hits and misses across cache levels influence average memory access latency."
+            ],
+            "generated_requirements": [
+                "Describe the role of Level 1 (L1) cache in reducing memory access latency.",
+                "Explain how Level 2 (L2) cache reduces memory access latency compared to L1 cache.",
+                "Describe how Level 3 (L3) cache reduces memory access latency compared to L2 cache.",
+                "Compare the average memory access latency for each cache level, highlighting the reduction in latency as you move from L1 to L3."
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 5.893,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 3,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how a cryptographic hash function generates a message digest.",
+                "Explain how the sender creates a digital signature using the private key and message digest.",
+                "Explain how the receiver uses the sender's public key to verify the signature.",
+                "Explain how verification detects modifications to the signed message.",
+                "Explain how successful verification supports authenticity and integrity."
+            ],
+            "generated_requirements": [
+                "Define what public-key digital signatures are and their purpose.",
+                "Explain how public-key digital signatures provide authenticity.",
+                "Explain how public-key digital signatures provide integrity."
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 5.297,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 4,
+            "query": "Explain how virtual memory translates virtual addresses into physical addresses.",
+            "expected_type": "mechanism",
+            "predicted_type": "mechanism",
+            "expected_requirements": [
+                "Explain how a process generates and uses virtual addresses.",
+                "Explain how page tables map virtual pages to physical memory frames.",
+                "Explain how the memory management unit translates addresses using page-table information.",
+                "Explain how the translation lookaside buffer (TLB) accelerates address translation.",
+                "Explain what happens when a page fault occurs and how the operating system handles it."
+            ],
+            "generated_requirements": [
+                "Describe the role of the Memory Management Unit (MMU) in virtual-to-physical address translation.",
+                "Explain how the MMU uses page tables to map virtual addresses to physical addresses.",
+                "Describe the process of page table walks and how they facilitate the translation.",
+                "Explain how the MMU handles page faults and page replacements during the translation process."
+            ],
+            "discarded_requirement_count": 0,
+            "latency_seconds": 5.031,
+            "status": "SUCCESS"
+        },
+        {
+            "id": 5,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "expected_type": "process",
+            "predicted_type": "process",
+            "expected_requirements": [
+                "Explain preprocessing and how source code is prepared for compilation.",
+                "Explain lexical analysis and token generation.",
+                "Explain syntax analysis and construction of a syntax tree.",
+                "Explain semantic analysis and validation.",
+                "Explain intermediate representation and optimization.",
+                "Explain code generation and production of machine code.",
+                "Explain assembling and linking when producing the final executable."
+            ],
+            "generated_requirements": [
+                "Describe the preprocessing step in the compilation process.",
+                "Explain the lexical analysis step in the compilation process.",
+                "Describe the syntax analysis step in the compilation process.",
+                "Explain the semantic analysis step in the compilation process.",
+                "Describe the code generation step in the compilation process."
+            ],
+            "discarded_requirement_count": 2,
+            "latency_seconds": 5.307,
+            "status": "SUCCESS"
+        }
+    ]
+}

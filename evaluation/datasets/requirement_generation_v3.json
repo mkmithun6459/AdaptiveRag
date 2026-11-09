@@ -1,0 +1,64 @@
+
+[
+  {
+    "id": 1,
+    "query": "Explain how a B-tree index supports efficient database lookups.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how keys are organized and stored within B-tree nodes.",
+      "Explain how searching starts at the root and uses key comparisons to select child pointers.",
+      "Explain how traversal continues through internal nodes until the target key or leaf node is reached.",
+      "Explain how the balanced tree structure limits its height and reduces lookup complexity and disk accesses."
+    ]
+  },
+  {
+    "id": 2,
+    "query": "Explain how CPU cache levels reduce average memory access latency.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how frequently or recently accessed data is stored in CPU cache.",
+      "Explain what happens during a cache hit.",
+      "Explain what happens during a cache miss and how data is fetched from a lower cache level or main memory.",
+      "Explain the differences and access hierarchy of L1, L2 and L3 caches.",
+      "Explain how cache hits and misses across cache levels influence average memory access latency."
+    ]
+  },
+  {
+    "id": 3,
+    "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how a cryptographic hash function generates a message digest.",
+      "Explain how the sender creates a digital signature using the private key and message digest.",
+      "Explain how the receiver uses the sender's public key to verify the signature.",
+      "Explain how verification detects modifications to the signed message.",
+      "Explain how successful verification supports authenticity and integrity."
+    ]
+  },
+  {
+    "id": 4,
+    "query": "Explain how virtual memory translates virtual addresses into physical addresses.",
+    "expected_type": "mechanism",
+    "expected_requirements": [
+      "Explain how a process generates and uses virtual addresses.",
+      "Explain how page tables map virtual pages to physical memory frames.",
+      "Explain how the memory management unit translates addresses using page-table information.",
+      "Explain how the translation lookaside buffer (TLB) accelerates address translation.",
+      "Explain what happens when a page fault occurs and how the operating system handles it."
+    ]
+  },
+  {
+    "id": 5,
+    "query": "Describe the steps a compiler follows to translate source code into an executable.",
+    "expected_type": "process",
+    "expected_requirements": [
+      "Explain preprocessing and how source code is prepared for compilation.",
+      "Explain lexical analysis and token generation.",
+      "Explain syntax analysis and construction of a syntax tree.",
+      "Explain semantic analysis and validation.",
+      "Explain intermediate representation and optimization.",
+      "Explain code generation and production of machine code.",
+      "Explain assembling and linking when producing the final executable."
+    ]
+  }
+]
