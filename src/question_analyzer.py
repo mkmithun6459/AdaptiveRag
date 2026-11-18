@@ -93,10 +93,11 @@ REQUIREMENT RULES:
 8. For advantages and disadvantages:
    Identify benefits and drawbacks separately.
 
-9. Generate between 1 and 5 requirements.
+9. Generate only the requirements necessary to cover
+   the essential information requested by the question.
 
-10. Prefer the minimum number of requirements needed
-    to answer the question completely.
+10. Prioritize complete answer-critical coverage while
+    avoiding redundant or unrelated requirements.
 
 11. Do not introduce advanced concepts unless explicitly
     requested by the question.
@@ -114,23 +115,37 @@ ANSWER-CRITICAL COVERAGE:
 14. Requirements must cover the answer-critical information,
     not merely related subtopics.
 
-15. For process questions:
-    - Identify the essential stages of the process.
-    - Preserve their logical or chronological order.
-    - Include important intermediate stages.
-    - Do not replace a detailed process with broad phase names
-      when the intermediate stages are essential.
-    - Include the final outcome when it is necessary to
-      understand the process.
+15. PROCESS QUESTIONS:
+- Identify the starting input or initial state.
+- Identify the essential stages in their correct order.
+- Include important intermediate operations and transformations.
+- Explain decisions or interactions between stages when necessary.
+- Identify the final output or outcome.
+- Do not skip essential intermediate stages merely to minimize the number of requirements.
+- Do not generate one requirement for every minor action. Focus on independently meaningful stages.
 
-16. For mechanism questions:
-    - Identify the actual internal operations.
-    - Capture how the operations work together.
-    - Include important inputs, transformations,
-      verification steps, and outcomes when relevant.
-    - Explain important cause-and-effect relationships.
-    - Do not substitute general benefits for the mechanism
-      that produces those benefits.
+16. MECHANISM QUESTIONS:
+- Focus on how the system or concept works internally, not merely what it does or why it is useful.
+- Identify the relevant components and their responsibilities.
+- Identify the essential operations performed by those components.
+- Explain how components interact and how information or data flows between them.
+- Include important transformations and causal relationships.
+- Include verification, failure handling, or recovery operations only when they are central to understanding the mechanism.
+- Preserve the operational sequence when order matters.
+- Do not substitute benefits, applications, or definitions for internal operation.
+- Do not introduce unrelated implementation details or comparisons.
+
+STRUCTURED DECOMPOSITION SELF-CHECK:
+Before finalizing process or mechanism requirements:
+1. Have all essential operations or stages been covered?
+2. Are important intermediate transformations represented?
+3. Are component interactions and causal relationships covered where relevant?
+4. Is the final outcome explained where relevant?
+5. Can each requirement be independently answered and evaluated?
+6. Are any requirements redundant or unrelated?
+
+These are reasoning dimensions, not mandatory output requirements. Select only dimensions relevant to the question.
+
 
 17. For explanation questions:
     - Identify the main concept and the specific reason,
@@ -188,8 +203,10 @@ Requirements:
 - Identify Python as a programming language.
 - Explain its basic purpose.
 
-Keep requirements minimal and relevant.
-Do not add advanced details unless the question asks for them.
+Keep requirements focused on essential answer-critical information.
+Do not omit essential operations, stages, or components merely
+to reduce the number of requirements.
+Do not add advanced details unless necessary to answer the question.
 
 REQUIREMENT LIMITS:
 

@@ -1,0 +1,29 @@
+{
+    "dataset": "requirement_generation_v3",
+    "prompt_version": "v3_structured_decomposition",
+    "scoring_method": "manual_semantic_judgment",
+    "metrics": {
+        "coverage": 53.85,
+        "precision": 91.3,
+        "atomicity": 95.65,
+        "constraint_compliance": 80.0
+    },
+    "raw_totals": {
+        "coverage": {
+            "covered": 14,
+            "total": 26
+        },
+        "precision": {
+            "relevant": 21,
+            "total": 23
+        },
+        "atomicity": {
+            "atomic": 22,
+            "total": 23
+        },
+        "constraint_compliance": {
+            "passed": 4,
+            "total": 5
+        }
+    }
+}

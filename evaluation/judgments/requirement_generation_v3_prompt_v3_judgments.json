@@ -1,0 +1,42 @@
+{
+  "dataset": "requirement_generation_v3",
+  "prompt_version": "v3_structured_decomposition",
+  "scoring_method": "manual_semantic_judgment",
+  "cases": [
+    {
+      "id": 1,
+      "coverage": {"covered": 2, "total": 4},
+      "precision": {"relevant": 4, "total": 5},
+      "atomicity": {"atomic": 4, "total": 5},
+      "constraint_compliance": {"passed": true}
+    },
+    {
+      "id": 2,
+      "coverage": {"covered": 3, "total": 5},
+      "precision": {"relevant": 5, "total": 5},
+      "atomicity": {"atomic": 5, "total": 5},
+      "constraint_compliance": {"passed": true}
+    },
+    {
+      "id": 3,
+      "coverage": {"covered": 3, "total": 5},
+      "precision": {"relevant": 4, "total": 4},
+      "atomicity": {"atomic": 4, "total": 4},
+      "constraint_compliance": {"passed": true}
+    },
+    {
+      "id": 4,
+      "coverage": {"covered": 3, "total": 5},
+      "precision": {"relevant": 4, "total": 4},
+      "atomicity": {"atomic": 4, "total": 4},
+      "constraint_compliance": {"passed": true}
+    },
+    {
+      "id": 5,
+      "coverage": {"covered": 3, "total": 7},
+      "precision": {"relevant": 4, "total": 5},
+      "atomicity": {"atomic": 5, "total": 5},
+      "constraint_compliance": {"passed": false}
+    }
+  ]
+}
