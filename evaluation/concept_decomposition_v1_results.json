@@ -1,0 +1,204 @@
+[
+    {
+        "id": 120,
+        "query": "Explain how a B-tree index supports efficient database lookups.",
+        "concepts": [
+            {
+                "id": 1,
+                "concept": "B-tree data structure",
+                "importance": "ESSENTIAL",
+                "reason": "The B-tree index is based on this data structure, which is crucial for efficient database lookups."
+            },
+            {
+                "id": 2,
+                "concept": "Key-value pairs",
+                "importance": "ESSENTIAL",
+                "reason": "The B-tree index stores key-value pairs, allowing for efficient lookup and retrieval of data."
+            },
+            {
+                "id": 3,
+                "concept": "Node splitting and merging",
+                "importance": "ESSENTIAL",
+                "reason": "The B-tree index uses node splitting and merging to maintain a balanced tree, enabling efficient search and retrieval."
+            },
+            {
+                "id": 4,
+                "concept": "Leaf node storage",
+                "importance": "ESSENTIAL",
+                "reason": "Leaf nodes in the B-tree index store the actual data, allowing for efficient retrieval and lookup."
+            },
+            {
+                "id": 5,
+                "concept": "Search and retrieval algorithms",
+                "importance": "ESSENTIAL",
+                "reason": "The B-tree index uses specific search and retrieval algorithms to efficiently locate and retrieve data."
+            }
+        ],
+        "reason": "The B-tree index supports efficient database lookups by leveraging its unique data structure, key-value pairs, node splitting and merging, leaf node storage, and search and retrieval algorithms.",
+        "concept_count": 5
+    },
+    {
+        "id": 121,
+        "query": "Explain how CPU cache levels reduce average memory access latency.",
+        "concepts": [
+            {
+                "id": 1,
+                "concept": "CPU cache hierarchy",
+                "importance": "ESSENTIAL",
+                "reason": "The CPU cache hierarchy is the foundation for understanding how CPU cache levels reduce average memory access latency."
+            },
+            {
+                "id": 2,
+                "concept": "Level 1 (L1) cache",
+                "importance": "ESSENTIAL",
+                "reason": "L1 cache is the smallest and fastest cache level, which plays a crucial role in reducing average memory access latency."
+            },
+            {
+                "id": 3,
+                "concept": "Level 2 (L2) cache",
+                "importance": "ESSENTIAL",
+                "reason": "L2 cache is larger and slower than L1 cache, but still provides a significant reduction in average memory access latency."
+            },
+            {
+                "id": 4,
+                "concept": "Level 3 (L3) cache",
+                "importance": "ESSENTIAL",
+                "reason": "L3 cache is shared among multiple CPU cores and provides a further reduction in average memory access latency."
+            },
+            {
+                "id": 5,
+                "concept": "Memory access latency",
+                "importance": "ESSENTIAL",
+                "reason": "Understanding the concept of memory access latency is crucial for explaining how CPU cache levels reduce it."
+            },
+            {
+                "id": 6,
+                "concept": "Cache hit and cache miss",
+                "importance": "ESSENTIAL",
+                "reason": "The concepts of cache hit and cache miss are essential for explaining how CPU cache levels reduce average memory access latency."
+            }
+        ],
+        "reason": "The CPU cache hierarchy, including L1, L2, and L3 caches, plays a crucial role in reducing average memory access latency by providing a fast and efficient way to access frequently used data.",
+        "concept_count": 6
+    },
+    {
+        "id": 122,
+        "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+        "concepts": [
+            {
+                "id": 1,
+                "concept": "Public-key cryptography",
+                "importance": "ESSENTIAL",
+                "reason": "Public-key cryptography is the underlying mechanism for digital signatures, providing the foundation for authenticity and integrity"
+            },
+            {
+                "id": 2,
+                "concept": "Key pair generation",
+                "importance": "ESSENTIAL",
+                "reason": "Key pair generation is necessary for the creation of public and private keys, which are used to verify and sign digital messages"
+            },
+            {
+                "id": 3,
+                "concept": "Digital signature generation",
+                "importance": "ESSENTIAL",
+                "reason": "Digital signature generation is the process of creating a unique code that verifies the authenticity and integrity of a digital message"
+            },
+            {
+                "id": 4,
+                "concept": "Verification process",
+                "importance": "ESSENTIAL",
+                "reason": "The verification process is the mechanism by which the recipient of a digitally signed message can confirm its authenticity and integrity"
+            },
+            {
+                "id": 5,
+                "concept": "Hash function",
+                "importance": "SUPPORTING",
+                "reason": "Hash functions are used to create a digital fingerprint of the message, which is then used to generate the digital signature"
+            }
+        ],
+        "reason": "Public-key digital signatures provide authenticity and integrity by using public-key cryptography to generate and verify unique digital codes that are tied to the sender's identity and the message itself",
+        "concept_count": 5
+    },
+    {
+        "id": 128,
+        "query": "Explain how virtual memory address translation works.",
+        "concepts": [
+            {
+                "id": 1,
+                "concept": "Memory Management Unit (MMU)",
+                "importance": "ESSENTIAL",
+                "reason": "The MMU is responsible for translating virtual memory addresses to physical memory addresses."
+            },
+            {
+                "id": 2,
+                "concept": "Page Table",
+                "importance": "ESSENTIAL",
+                "reason": "The page table is a data structure used by the MMU to store the mapping between virtual memory addresses and physical memory addresses."
+            },
+            {
+                "id": 3,
+                "concept": "Page Frame",
+                "importance": "ESSENTIAL",
+                "reason": "A page frame is a block of physical memory that can be mapped to a virtual memory page."
+            },
+            {
+                "id": 4,
+                "concept": "Translation Lookaside Buffer (TLB)",
+                "importance": "SUPPORTING",
+                "reason": "The TLB is a cache that stores recently accessed page table entries to speed up the translation process."
+            },
+            {
+                "id": 5,
+                "concept": "Page Fault",
+                "importance": "ESSENTIAL",
+                "reason": "A page fault occurs when the MMU cannot find a valid mapping in the page table, requiring a page table walk to resolve the translation."
+            }
+        ],
+        "reason": "The decomposition focuses on the key components and processes involved in virtual memory address translation, highlighting the essential concepts that enable the translation mechanism.",
+        "concept_count": 5
+    },
+    {
+        "id": 116,
+        "query": "Describe the steps a compiler follows to translate source code into an executable.",
+        "concepts": [
+            {
+                "id": 1,
+                "concept": "Lexical Analysis",
+                "importance": "ESSENTIAL",
+                "reason": "The compiler starts by breaking the source code into individual tokens, such as keywords, identifiers, and symbols, which is a crucial step in the translation process."
+            },
+            {
+                "id": 2,
+                "concept": "Syntax Analysis",
+                "importance": "ESSENTIAL",
+                "reason": "The compiler then analyzes the tokens to ensure they follow the language's syntax rules, which is necessary to ensure the code is valid and can be translated correctly."
+            },
+            {
+                "id": 3,
+                "concept": "Semantic Analysis",
+                "importance": "ESSENTIAL",
+                "reason": "The compiler performs semantic analysis to check the meaning and correctness of the code, including type checking and scoping, which is critical to generating accurate machine code."
+            },
+            {
+                "id": 4,
+                "concept": "Intermediate Code Generation",
+                "importance": "ESSENTIAL",
+                "reason": "The compiler generates intermediate code, such as three-address code, which represents the source code in a form that can be easily translated into machine code."
+            },
+            {
+                "id": 5,
+                "concept": "Code Optimization",
+                "importance": "SUPPORTING",
+                "reason": "The compiler may perform code optimization to improve the performance and efficiency of the generated machine code, although this is not strictly necessary for a minimally adequate answer."
+            },
+            {
+                "id": 6,
+                "concept": "Code Generation",
+                "importance": "ESSENTIAL",
+                "reason": "The compiler generates machine code from the intermediate code, which is the final step in translating the source code into an executable."
+            }
+        ],
+        "reason": "The decomposition highlights the essential steps a compiler follows to translate source code into an executable, including lexical analysis, syntax analysis, semantic analysis, intermediate code generation, and code generation.",
+        "concept_count": 6
+    }
+]

@@ -1,0 +1,50 @@
+{
+    "experiment": "Concept Decomposition V1",
+    "scoring_scale": {
+        "0": "Not covered",
+        "0.5": "Partially covered",
+        "1": "Explicitly covered"
+    },
+    "cases": [
+        {
+            "case_id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "covered_score": 2.0,
+            "total_concepts": 4,
+            "coverage_percent": 50.0
+        },
+        {
+            "case_id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "covered_score": 2.5,
+            "total_concepts": 4,
+            "coverage_percent": 62.5
+        },
+        {
+            "case_id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "covered_score": 2.5,
+            "total_concepts": 5,
+            "coverage_percent": 50.0
+        },
+        {
+            "case_id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "covered_score": 3.0,
+            "total_concepts": 6,
+            "coverage_percent": 50.0
+        },
+        {
+            "case_id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "covered_score": 5,
+            "total_concepts": 6,
+            "coverage_percent": 83.33
+        }
+    ],
+    "overall": {
+        "covered_score": 15.0,
+        "total_concepts": 25,
+        "coverage_percent": 60.0
+    }
+}

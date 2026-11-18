@@ -1,0 +1,338 @@
+{
+    "experiment": "concept_decomposition_v1",
+    "evaluation_method": "Manual concept-level evaluation",
+    "scoring_scale": {
+        "1": "Explicitly identified",
+        "0.5": "Partially or indirectly identified",
+        "0": "Not identified"
+    },
+    "cases": [
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "generated_concepts": [
+                {
+                    "id": 1,
+                    "concept": "B-tree data structure",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index is based on this data structure, which is crucial for efficient database lookups."
+                },
+                {
+                    "id": 2,
+                    "concept": "Key-value pairs",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index stores key-value pairs, allowing for efficient lookup and retrieval of data."
+                },
+                {
+                    "id": 3,
+                    "concept": "Node splitting and merging",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index uses node splitting and merging to maintain a balanced tree, enabling efficient search and retrieval."
+                },
+                {
+                    "id": 4,
+                    "concept": "Leaf node storage",
+                    "importance": "ESSENTIAL",
+                    "reason": "Leaf nodes in the B-tree index store the actual data, allowing for efficient retrieval and lookup."
+                },
+                {
+                    "id": 5,
+                    "concept": "Search and retrieval algorithms",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index uses specific search and retrieval algorithms to efficiently locate and retrieve data."
+                }
+            ],
+            "reference_concepts": [
+                {
+                    "concept": "How keys are organized across B-tree nodes",
+                    "score": 1,
+                    "reason": "Key-value pairs explicitly identify key organization."
+                },
+                {
+                    "concept": "How key comparisons guide the search within a node",
+                    "score": 0,
+                    "reason": "No concept identifies key comparisons within a node."
+                },
+                {
+                    "concept": "How search follows child pointers from the root toward a leaf",
+                    "score": 0.5,
+                    "reason": "Search and retrieval algorithms are broad references to traversal."
+                },
+                {
+                    "concept": "How the balanced tree structure reduces lookup complexity",
+                    "score": 0.5,
+                    "reason": "Balancing is identified, but its effect on lookup complexity is not explicit."
+                }
+            ]
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "generated_concepts": [
+                {
+                    "id": 1,
+                    "concept": "CPU cache hierarchy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The CPU cache hierarchy is the foundation for understanding how CPU cache levels reduce average memory access latency."
+                },
+                {
+                    "id": 2,
+                    "concept": "Level 1 (L1) cache",
+                    "importance": "ESSENTIAL",
+                    "reason": "L1 cache is the smallest and fastest cache level, which plays a crucial role in reducing average memory access latency."
+                },
+                {
+                    "id": 3,
+                    "concept": "Level 2 (L2) cache",
+                    "importance": "ESSENTIAL",
+                    "reason": "L2 cache is larger and slower than L1 cache, but still provides a significant reduction in average memory access latency."
+                },
+                {
+                    "id": 4,
+                    "concept": "Level 3 (L3) cache",
+                    "importance": "ESSENTIAL",
+                    "reason": "L3 cache is shared among multiple CPU cores and provides a further reduction in average memory access latency."
+                },
+                {
+                    "id": 5,
+                    "concept": "Memory access latency",
+                    "importance": "ESSENTIAL",
+                    "reason": "Understanding the concept of memory access latency is crucial for explaining how CPU cache levels reduce it."
+                },
+                {
+                    "id": 6,
+                    "concept": "Cache hit and cache miss",
+                    "importance": "ESSENTIAL",
+                    "reason": "The concepts of cache hit and cache miss are essential for explaining how CPU cache levels reduce average memory access latency."
+                }
+            ],
+            "reference_concepts": [
+                {
+                    "concept": "How frequently accessed data is stored in CPU caches",
+                    "score": 0.5,
+                    "reason": "Cache hierarchy implies storage across CPU cache levels but not frequently accessed data."
+                },
+                {
+                    "concept": "How cache hits allow faster data access",
+                    "score": 0.5,
+                    "reason": "Cache hits are identified, but their faster access behavior is not explained."
+                },
+                {
+                    "concept": "How cache misses cause access to lower-level caches or main memory",
+                    "score": 0.5,
+                    "reason": "Cache misses are identified, but fallback to lower-level caches or memory is not described."
+                },
+                {
+                    "concept": "How multiple cache levels (L1, L2, L3) reduce average memory access latency",
+                    "score": 1,
+                    "reason": "The L1, L2 and L3 hierarchy and latency reduction are identified."
+                }
+            ]
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "generated_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Public-key cryptography",
+                    "importance": "ESSENTIAL",
+                    "reason": "Public-key cryptography is the underlying mechanism for digital signatures, providing the foundation for authenticity and integrity"
+                },
+                {
+                    "id": 2,
+                    "concept": "Key pair generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "Key pair generation is necessary for the creation of public and private keys, which are used to verify and sign digital messages"
+                },
+                {
+                    "id": 3,
+                    "concept": "Digital signature generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "Digital signature generation is the process of creating a unique code that verifies the authenticity and integrity of a digital message"
+                },
+                {
+                    "id": 4,
+                    "concept": "Verification process",
+                    "importance": "ESSENTIAL",
+                    "reason": "The verification process is the mechanism by which the recipient of a digitally signed message can confirm its authenticity and integrity"
+                },
+                {
+                    "id": 5,
+                    "concept": "Hash function",
+                    "importance": "SUPPORTING",
+                    "reason": "Hash functions are used to create a digital fingerprint of the message, which is then used to generate the digital signature"
+                }
+            ],
+            "reference_concepts": [
+                {
+                    "concept": "How a hash is generated from the original message",
+                    "score": 1,
+                    "reason": "Hash function is explicitly identified as creating a message fingerprint."
+                },
+                {
+                    "concept": "How the private key is used to create the digital signature",
+                    "score": 0.5,
+                    "reason": "Signature generation and key-pair generation are identified, but private-key signing is not explicit."
+                },
+                {
+                    "concept": "How the public key is used to verify the signature",
+                    "score": 0.5,
+                    "reason": "Verification and key-pair generation are identified, but public-key verification is not explicit."
+                },
+                {
+                    "concept": "How verification compares the expected and recovered message hashes",
+                    "score": 0,
+                    "reason": "Comparison of expected and recovered hashes is not identified."
+                },
+                {
+                    "concept": "How verification detects message modification and supports authenticity",
+                    "score": 0.5,
+                    "reason": "Verification is identified as supporting authenticity and integrity, but modification detection is not explained."
+                }
+            ]
+        },
+        {
+            "id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "generated_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Memory Management Unit (MMU)",
+                    "importance": "ESSENTIAL",
+                    "reason": "The MMU is responsible for translating virtual memory addresses to physical memory addresses."
+                },
+                {
+                    "id": 2,
+                    "concept": "Page Table",
+                    "importance": "ESSENTIAL",
+                    "reason": "The page table is a data structure used by the MMU to store the mapping between virtual memory addresses and physical memory addresses."
+                },
+                {
+                    "id": 3,
+                    "concept": "Page Frame",
+                    "importance": "ESSENTIAL",
+                    "reason": "A page frame is a block of physical memory that can be mapped to a virtual memory page."
+                },
+                {
+                    "id": 4,
+                    "concept": "Translation Lookaside Buffer (TLB)",
+                    "importance": "SUPPORTING",
+                    "reason": "The TLB is a cache that stores recently accessed page table entries to speed up the translation process."
+                },
+                {
+                    "id": 5,
+                    "concept": "Page Fault",
+                    "importance": "ESSENTIAL",
+                    "reason": "A page fault occurs when the MMU cannot find a valid mapping in the page table, requiring a page table walk to resolve the translation."
+                }
+            ],
+            "reference_concepts": [
+                {
+                    "concept": "How a virtual address is divided into a virtual page number and offset",
+                    "score": 0,
+                    "reason": "Virtual page number and offset decomposition are not identified."
+                },
+                {
+                    "concept": "How the page table maps virtual pages to physical frames",
+                    "score": 1,
+                    "reason": "Page tables and physical page frames are explicitly identified as mapping components."
+                },
+                {
+                    "concept": "How the TLB caches recent address translations",
+                    "score": 1,
+                    "reason": "TLB is explicitly identified as caching recent translations."
+                },
+                {
+                    "concept": "How the system performs a page-table lookup when the TLB misses",
+                    "score": 0,
+                    "reason": "The TLB-miss-triggered page-table lookup is not identified."
+                },
+                {
+                    "concept": "How the operating system handles a page fault when a required mapping is unavailable",
+                    "score": 0.5,
+                    "reason": "Page faults are identified, but the operating-system handling process is not accurately decomposed."
+                },
+                {
+                    "concept": "How the physical address is formed using the physical frame number and offset",
+                    "score": 0.5,
+                    "reason": "Page frames and address translation are identified, but offset combination is not explicit."
+                }
+            ]
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "generated_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Lexical Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler starts by breaking the source code into individual tokens, such as keywords, identifiers, and symbols, which is a crucial step in the translation process."
+                },
+                {
+                    "id": 2,
+                    "concept": "Syntax Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler then analyzes the tokens to ensure they follow the language's syntax rules, which is necessary to ensure the code is valid and can be translated correctly."
+                },
+                {
+                    "id": 3,
+                    "concept": "Semantic Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler performs semantic analysis to check the meaning and correctness of the code, including type checking and scoping, which is critical to generating accurate machine code."
+                },
+                {
+                    "id": 4,
+                    "concept": "Intermediate Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates intermediate code, such as three-address code, which represents the source code in a form that can be easily translated into machine code."
+                },
+                {
+                    "id": 5,
+                    "concept": "Code Optimization",
+                    "importance": "SUPPORTING",
+                    "reason": "The compiler may perform code optimization to improve the performance and efficiency of the generated machine code, although this is not strictly necessary for a minimally adequate answer."
+                },
+                {
+                    "id": 6,
+                    "concept": "Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates machine code from the intermediate code, which is the final step in translating the source code into an executable."
+                }
+            ],
+            "reference_concepts": [
+                {
+                    "concept": "How lexical analysis converts source code into tokens",
+                    "score": 1,
+                    "reason": "Lexical analysis is explicitly identified."
+                },
+                {
+                    "concept": "How syntax analysis parses tokens according to grammar",
+                    "score": 1,
+                    "reason": "Syntax analysis is explicitly identified."
+                },
+                {
+                    "concept": "How semantic analysis checks meaning and language rules",
+                    "score": 1,
+                    "reason": "Semantic analysis is explicitly identified."
+                },
+                {
+                    "concept": "How intermediate representation and optimization prepare code for generation",
+                    "score": 1,
+                    "reason": "Intermediate code generation is explicitly identified."
+                },
+                {
+                    "concept": "How code generation produces lower-level or machine code",
+                    "score": 1,
+                    "reason": "Intermediate code generation and optimization are both identified."
+                },
+                {
+                    "concept": "How linking combines required object files and libraries into an executable",
+                    "score": 0,
+                    "reason": "Linking object files and libraries is not identified."
+                }
+            ]
+        }
+    ]
+}
