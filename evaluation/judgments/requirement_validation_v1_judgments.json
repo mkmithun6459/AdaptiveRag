@@ -1,0 +1,191 @@
+{
+    "dataset": "requirement_validation_v1",
+    "scoring_scale": {
+        "1": "Explicitly covered",
+        "0.5": "Partially or indirectly covered",
+        "0": "Not covered"
+    },
+    "evaluation_note": "Human judgments against manually defined answer-critical concepts. Do not use the validator's own coverage classifications as ground truth.",
+    "cases": [
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "concept_judgments": [
+                {
+                    "concept": "How keys are organized across B-tree nodes",
+                    "baseline_score": 1,
+                    "final_score": 1,
+                    "reason": "Key-value storage and organization explicitly address key organization."
+                },
+                {
+                    "concept": "How key comparisons guide the search within a node",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "No requirement explicitly describes key comparisons within a node."
+                },
+                {
+                    "concept": "How search follows child pointers from the root toward a leaf",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Efficient lookup organization implies traversal, but child pointers and root-to-leaf traversal are not explicit."
+                },
+                {
+                    "concept": "How the balanced tree structure reduces lookup complexity",
+                    "baseline_score": 1,
+                    "final_score": 1,
+                    "reason": "Self-balancing is explicitly connected to maintaining lookup efficiency."
+                }
+            ]
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "concept_judgments": [
+                {
+                    "concept": "How frequently accessed data is stored in CPU caches",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Cache levels are discussed, but frequently accessed data is not explicit."
+                },
+                {
+                    "concept": "How cache hits allow faster data access",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Reduced latency is discussed, but cache-hit behavior is not explicit."
+                },
+                {
+                    "concept": "How cache misses cause access to lower-level caches or main memory",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "No requirement describes cache misses and fallback to lower levels or memory."
+                },
+                {
+                    "concept": "How multiple cache levels (L1, L2, L3) reduce average memory access latency",
+                    "baseline_score": 1,
+                    "final_score": 1,
+                    "reason": "L1, L2 and L3 levels and their latency impact are explicitly addressed."
+                }
+            ]
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "concept_judgments": [
+                {
+                    "concept": "How a hash is generated from the original message",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "No requirement explicitly describes message hashing."
+                },
+                {
+                    "concept": "How the private key is used to create the digital signature",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Asymmetric cryptography is mentioned, but private-key signing is not specified."
+                },
+                {
+                    "concept": "How the public key is used to verify the signature",
+                    "baseline_score": 1,
+                    "final_score": 1,
+                    "reason": "Public-key verification is explicitly required."
+                },
+                {
+                    "concept": "How verification compares the expected and recovered message hashes",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Hash comparison during verification is not described."
+                },
+                {
+                    "concept": "How verification detects message modification and supports authenticity",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Integrity and authenticity are mentioned, but the detection mechanism is not explained."
+                }
+            ]
+        },
+        {
+            "id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "concept_judgments": [
+                {
+                    "concept": "How a virtual address is divided into a virtual page number and offset",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Virtual page number and offset are not mentioned."
+                },
+                {
+                    "concept": "How the page table maps virtual pages to physical frames",
+                    "baseline_score": 1,
+                    "final_score": 1,
+                    "reason": "Page-table mapping between virtual and physical addresses is explicit."
+                },
+                {
+                    "concept": "How the TLB caches recent address translations",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "TLB caching is not mentioned."
+                },
+                {
+                    "concept": "How the system performs a page-table lookup when the TLB misses",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Page-table walk is mentioned, but the TLB-miss condition is not."
+                },
+                {
+                    "concept": "How the operating system handles a page fault when a required mapping is unavailable",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Operating-system page-fault handling is not mentioned."
+                },
+                {
+                    "concept": "How the physical address is formed using the physical frame number and offset",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Physical frame number and offset combination is not explained."
+                }
+            ]
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "concept_judgments": [
+                {
+                    "concept": "How lexical analysis converts source code into tokens",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Preprocessing and compilation are mentioned, but tokenization is not."
+                },
+                {
+                    "concept": "How syntax analysis parses tokens according to grammar",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Parsing and grammar analysis are not explicit."
+                },
+                {
+                    "concept": "How semantic analysis checks meaning and language rules",
+                    "baseline_score": 0,
+                    "final_score": 0,
+                    "reason": "Semantic analysis is not explicit."
+                },
+                {
+                    "concept": "How intermediate representation and optimization prepare code for generation",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Compilation is mentioned broadly, but intermediate representation and optimization are not explicit."
+                },
+                {
+                    "concept": "How code generation produces lower-level or machine code",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Assembly and code generation are mentioned broadly, but the actual code-generation process is unclear."
+                },
+                {
+                    "concept": "How linking combines required object files and libraries into an executable",
+                    "baseline_score": 0.5,
+                    "final_score": 0.5,
+                    "reason": "Linking is explicit, but combining both object files and libraries is not fully specified."
+                }
+            ]
+        }
+    ]
+}

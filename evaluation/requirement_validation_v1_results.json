@@ -1,0 +1,287 @@
+{
+    "dataset": "requirement_validation_v1",
+    "total_questions": 5,
+    "successful": 5,
+    "validation_errors": 0,
+    "failed": 0,
+    "average_generation_latency_seconds": 6.237,
+    "average_validation_latency_seconds": 11.063,
+    "average_total_latency_seconds": 17.299,
+    "results": [
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "expected_question_type": "mechanism",
+            "predicted_question_type": "mechanism",
+            "ground_truth_concepts": [
+                "How keys are organized across B-tree nodes",
+                "How key comparisons guide the search within a node",
+                "How search follows child pointers from the root toward a leaf",
+                "How the balanced tree structure reduces lookup complexity"
+            ],
+            "baseline_requirements": [
+                "Explain how a B-tree index stores key-value pairs",
+                "Describe how the index is organized to support efficient lookup",
+                "Explain how the index uses self-balancing to maintain efficiency",
+                "Describe how the index handles node splits and merges",
+                "Explain how the index supports range queries and point queries"
+            ],
+            "validation_status": "INCOMPLETE",
+            "coverage_analysis": [
+                {
+                    "concept": "The mechanism by which a B-tree index supports efficient database lookups",
+                    "coverage": "PARTIALLY_COVERED",
+                    "supporting_requirement": "Describe how the index is organized to support efficient lookup"
+                }
+            ],
+            "missing_aspects": [
+                "The specific operations and transformations that enable efficient lookups",
+                "The mechanism by which a B-tree index supports efficient database lookups"
+            ],
+            "additional_requirements": [
+                "Explain how the B-tree index's self-balancing mechanism ensures efficient lookup times",
+                "Describe how the index's node splits and merges affect lookup efficiency"
+            ],
+            "final_requirements": [
+                "Explain how a B-tree index stores key-value pairs",
+                "Describe how the index is organized to support efficient lookup",
+                "Explain how the index uses self-balancing to maintain efficiency",
+                "Describe how the index handles node splits and merges",
+                "Explain how the index supports range queries and point queries",
+                "Explain how the B-tree index's self-balancing mechanism ensures efficient lookup times",
+                "Describe how the index's node splits and merges affect lookup efficiency"
+            ],
+            "changed": true,
+            "generation_latency_seconds": 8.299,
+            "validation_latency_seconds": 9.648,
+            "total_latency_seconds": 17.946,
+            "status": "SUCCESS",
+            "reason": "The existing requirements provide some context, but do not fully cover the essential information needed to explain how the B-tree index supports efficient database lookups"
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "expected_question_type": "mechanism",
+            "predicted_question_type": "mechanism",
+            "ground_truth_concepts": [
+                "How frequently accessed data is stored in CPU caches",
+                "How cache hits allow faster data access",
+                "How cache misses cause access to lower-level caches or main memory",
+                "How multiple cache levels (L1, L2, L3) reduce average memory access latency"
+            ],
+            "baseline_requirements": [
+                "Describe the role of CPU cache levels in reducing average memory access latency.",
+                "Explain how Level 1 (L1) cache reduces memory access latency.",
+                "Explain how Level 2 (L2) cache reduces memory access latency.",
+                "Explain how Level 3 (L3) cache reduces memory access latency.",
+                "Compare the cache levels in terms of their impact on memory access latency."
+            ],
+            "validation_status": "INCOMPLETE",
+            "coverage_analysis": [
+                {
+                    "concept": "The role of CPU cache levels in reducing average memory access latency",
+                    "coverage": "PARTIALLY_COVERED",
+                    "supporting_requirement": "Describe the role of CPU cache levels in reducing average memory access latency."
+                },
+                {
+                    "concept": "How L1 cache reduces memory access latency",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Explain how Level 1 (L1) cache reduces memory access latency."
+                },
+                {
+                    "concept": "How L2 cache reduces memory access latency",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Explain how Level 2 (L2) cache reduces memory access latency."
+                },
+                {
+                    "concept": "How L3 cache reduces memory access latency",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Explain how Level 3 (L3) cache reduces memory access latency."
+                },
+                {
+                    "concept": "Comparison of cache levels' impact on memory access latency",
+                    "coverage": "PARTIALLY_COVERED",
+                    "supporting_requirement": "Compare the cache levels in terms of their impact on memory access latency."
+                }
+            ],
+            "missing_aspects": [
+                "How CPU cache levels interact to reduce average memory access latency",
+                "The role of CPU cache levels in reducing average memory access latency",
+                "Comparison of cache levels' impact on memory access latency"
+            ],
+            "additional_requirements": [
+                "Explain how the interaction between CPU cache levels reduces average memory access latency."
+            ],
+            "final_requirements": [
+                "Describe the role of CPU cache levels in reducing average memory access latency.",
+                "Explain how Level 1 (L1) cache reduces memory access latency.",
+                "Explain how Level 2 (L2) cache reduces memory access latency.",
+                "Explain how Level 3 (L3) cache reduces memory access latency.",
+                "Compare the cache levels in terms of their impact on memory access latency.",
+                "Explain how the interaction between CPU cache levels reduces average memory access latency."
+            ],
+            "changed": true,
+            "generation_latency_seconds": 4.966,
+            "validation_latency_seconds": 17.77,
+            "total_latency_seconds": 22.736,
+            "status": "SUCCESS",
+            "reason": "The existing requirements provide a good foundation, but do not cover the interaction between CPU cache levels, which is essential to fully understand how they reduce average memory access latency."
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "expected_question_type": "mechanism",
+            "predicted_question_type": "mechanism",
+            "ground_truth_concepts": [
+                "How a hash is generated from the original message",
+                "How the private key is used to create the digital signature",
+                "How the public key is used to verify the signature",
+                "How verification compares the expected and recovered message hashes",
+                "How verification detects message modification and supports authenticity"
+            ],
+            "baseline_requirements": [
+                "Define what public-key digital signatures are and their purpose.",
+                "Explain how public-key digital signatures use asymmetric cryptography to ensure authenticity.",
+                "Describe how public-key digital signatures ensure integrity by preventing tampering.",
+                "Explain the role of the public key in verifying the authenticity and integrity of a digital signature."
+            ],
+            "validation_status": "INCOMPLETE",
+            "coverage_analysis": [
+                {
+                    "concept": "Authenticity",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Explain how public-key digital signatures use asymmetric cryptography to ensure authenticity."
+                },
+                {
+                    "concept": "Integrity",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Describe how public-key digital signatures ensure integrity by preventing tampering."
+                }
+            ],
+            "missing_aspects": [
+                "How public-key digital signatures provide authenticity and integrity in a single mechanism"
+            ],
+            "additional_requirements": [
+                "Explain how the combination of asymmetric cryptography and digital signatures provides a mechanism for both authenticity and integrity."
+            ],
+            "final_requirements": [
+                "Define what public-key digital signatures are and their purpose.",
+                "Explain how public-key digital signatures use asymmetric cryptography to ensure authenticity.",
+                "Describe how public-key digital signatures ensure integrity by preventing tampering.",
+                "Explain the role of the public key in verifying the authenticity and integrity of a digital signature.",
+                "Explain how the combination of asymmetric cryptography and digital signatures provides a mechanism for both authenticity and integrity."
+            ],
+            "changed": true,
+            "generation_latency_seconds": 10.52,
+            "validation_latency_seconds": 9.272,
+            "total_latency_seconds": 19.792,
+            "status": "SUCCESS",
+            "reason": "The existing requirements cover the individual aspects of authenticity and integrity, but do not explicitly explain how they are provided in a single mechanism."
+        },
+        {
+            "id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "expected_question_type": "mechanism",
+            "predicted_question_type": "mechanism",
+            "ground_truth_concepts": [
+                "How a virtual address is divided into a virtual page number and offset",
+                "How the page table maps virtual pages to physical frames",
+                "How the TLB caches recent address translations",
+                "How the system performs a page-table lookup when the TLB misses",
+                "How the operating system handles a page fault when a required mapping is unavailable",
+                "How the physical address is formed using the physical frame number and offset"
+            ],
+            "baseline_requirements": [
+                "Explain how the MMU (Memory Management Unit) maps virtual addresses to physical addresses.",
+                "Describe the role of the page table in virtual memory address translation.",
+                "Explain how the page table is indexed and how it maps virtual addresses to physical addresses.",
+                "Describe the process of page table walk and how it translates virtual addresses to physical addresses."
+            ],
+            "validation_status": "INCOMPLETE",
+            "coverage_analysis": [
+                {
+                    "concept": "The process of mapping virtual addresses to physical addresses",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Explain how the MMU (Memory Management Unit) maps virtual addresses to physical addresses."
+                },
+                {
+                    "concept": "The role of the page table in virtual memory address translation",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Describe the role of the page table in virtual memory address translation."
+                },
+                {
+                    "concept": "The process of page table walk and how it translates virtual addresses to physical addresses",
+                    "coverage": "COVERED",
+                    "supporting_requirement": "Describe the process of page table walk and how it translates virtual addresses to physical addresses."
+                }
+            ],
+            "missing_aspects": [],
+            "additional_requirements": [],
+            "final_requirements": [
+                "Explain how the MMU (Memory Management Unit) maps virtual addresses to physical addresses.",
+                "Describe the role of the page table in virtual memory address translation.",
+                "Explain how the page table is indexed and how it maps virtual addresses to physical addresses.",
+                "Describe the process of page table walk and how it translates virtual addresses to physical addresses."
+            ],
+            "changed": false,
+            "generation_latency_seconds": 4.4,
+            "validation_latency_seconds": 9.301,
+            "total_latency_seconds": 13.701,
+            "status": "SUCCESS",
+            "reason": "The existing requirements cover the essential information needed to explain how virtual memory address translation works, including the role of the MMU, the page table, and the page table walk process."
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "expected_question_type": "process",
+            "predicted_question_type": "process",
+            "ground_truth_concepts": [
+                "How lexical analysis converts source code into tokens",
+                "How syntax analysis parses tokens according to grammar",
+                "How semantic analysis checks meaning and language rules",
+                "How intermediate representation and optimization prepare code for generation",
+                "How code generation produces lower-level or machine code",
+                "How linking combines required object files and libraries into an executable"
+            ],
+            "baseline_requirements": [
+                "Describe the preprocessing step",
+                "Explain the compilation step",
+                "Describe the assembly step",
+                "Explain the linking step",
+                "Describe the loading step"
+            ],
+            "validation_status": "INCOMPLETE",
+            "coverage_analysis": [
+                {
+                    "concept": "The steps a compiler follows to translate source code into an executable",
+                    "coverage": "PARTIALLY_COVERED",
+                    "supporting_requirement": "Explain the compilation step"
+                }
+            ],
+            "missing_aspects": [
+                "The steps a compiler follows to translate source code into an executable"
+            ],
+            "additional_requirements": [
+                "Describe the steps a compiler takes to translate source code into assembly code",
+                "Explain how the compiler generates machine code from assembly code",
+                "Describe the steps a compiler follows to link object files into an executable"
+            ],
+            "final_requirements": [
+                "Describe the preprocessing step",
+                "Explain the compilation step",
+                "Describe the assembly step",
+                "Explain the linking step",
+                "Describe the loading step",
+                "Describe the steps a compiler takes to translate source code into assembly code",
+                "Explain how the compiler generates machine code from assembly code",
+                "Describe the steps a compiler follows to link object files into an executable"
+            ],
+            "changed": true,
+            "generation_latency_seconds": 2.998,
+            "validation_latency_seconds": 9.323,
+            "total_latency_seconds": 12.322,
+            "status": "SUCCESS",
+            "reason": "The existing requirements provide some insight into the compilation process, but they do not cover the entire process of translating source code into an executable. Additional requirements are needed to provide a comprehensive overview."
+        }
+    ]
+}

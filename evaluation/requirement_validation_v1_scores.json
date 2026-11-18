@@ -1,0 +1,52 @@
+{
+    "dataset": "requirement_validation_v1",
+    "evaluation_method": "Manual concept-level scoring",
+    "total_concepts": 25,
+    "baseline_coverage_percent": 36.0,
+    "final_coverage_percent": 36.0,
+    "coverage_improvement_percentage_points": 0.0,
+    "baseline_score_sum": 9.0,
+    "final_score_sum": 9.0,
+    "case_results": [
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "concept_count": 4,
+            "baseline_coverage_percent": 62.5,
+            "final_coverage_percent": 62.5,
+            "improvement_percentage_points": 0.0
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "concept_count": 4,
+            "baseline_coverage_percent": 50.0,
+            "final_coverage_percent": 50.0,
+            "improvement_percentage_points": 0.0
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "concept_count": 5,
+            "baseline_coverage_percent": 30.0,
+            "final_coverage_percent": 30.0,
+            "improvement_percentage_points": 0.0
+        },
+        {
+            "id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "concept_count": 6,
+            "baseline_coverage_percent": 25.0,
+            "final_coverage_percent": 25.0,
+            "improvement_percentage_points": 0.0
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "concept_count": 6,
+            "baseline_coverage_percent": 25.0,
+            "final_coverage_percent": 25.0,
+            "improvement_percentage_points": 0.0
+        }
+    ]
+}
