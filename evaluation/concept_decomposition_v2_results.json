@@ -1,0 +1,586 @@
+{
+    "experiment": "Concept Decomposition V2",
+    "model": "llama3:latest",
+    "total_questions": 5,
+    "successful": 5,
+    "failed": 0,
+    "results": [
+        {
+            "id": 120,
+            "query": "Explain how a B-tree index supports efficient database lookups.",
+            "question_type": "mechanism",
+            "initial_concepts": [
+                {
+                    "id": 1,
+                    "concept": "B-tree data structure",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index is built upon this data structure, which enables efficient lookup."
+                },
+                {
+                    "id": 2,
+                    "concept": "Key-value pairs",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index stores key-value pairs, allowing for efficient lookup based on the key."
+                },
+                {
+                    "id": 3,
+                    "concept": "Node splitting",
+                    "importance": "SUPPORTING",
+                    "reason": "Node splitting allows the B-tree to maintain a balanced structure, ensuring efficient lookup."
+                },
+                {
+                    "id": 4,
+                    "concept": "Leaf node storage",
+                    "importance": "ESSENTIAL",
+                    "reason": "Leaf nodes store the actual data, making them essential for efficient lookup."
+                },
+                {
+                    "id": 5,
+                    "concept": "Search algorithm",
+                    "importance": "ESSENTIAL",
+                    "reason": "The search algorithm, such as a traversal, is used to locate the desired data in the B-tree."
+                }
+            ],
+            "audit": [
+                {
+                    "id": 1,
+                    "concept": "Page replacement strategy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index requires a page replacement strategy to manage disk space and ensure efficient lookup."
+                }
+            ],
+            "added_concepts": [
+                {
+                    "id": 6,
+                    "concept": "Page replacement strategy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index requires a page replacement strategy to manage disk space and ensure efficient lookup."
+                }
+            ],
+            "final_concepts": [
+                {
+                    "id": 1,
+                    "concept": "B-tree data structure",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index is built upon this data structure, which enables efficient lookup."
+                },
+                {
+                    "id": 2,
+                    "concept": "Key-value pairs",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index stores key-value pairs, allowing for efficient lookup based on the key."
+                },
+                {
+                    "id": 3,
+                    "concept": "Node splitting",
+                    "importance": "SUPPORTING",
+                    "reason": "Node splitting allows the B-tree to maintain a balanced structure, ensuring efficient lookup."
+                },
+                {
+                    "id": 4,
+                    "concept": "Leaf node storage",
+                    "importance": "ESSENTIAL",
+                    "reason": "Leaf nodes store the actual data, making them essential for efficient lookup."
+                },
+                {
+                    "id": 5,
+                    "concept": "Search algorithm",
+                    "importance": "ESSENTIAL",
+                    "reason": "The search algorithm, such as a traversal, is used to locate the desired data in the B-tree."
+                },
+                {
+                    "id": 6,
+                    "concept": "Page replacement strategy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The B-tree index requires a page replacement strategy to manage disk space and ensure efficient lookup."
+                }
+            ],
+            "initial_count": 5,
+            "audit_count": 1,
+            "added_count": 1,
+            "final_count": 6,
+            "changed": true,
+            "latency": {
+                "decomposition_seconds": 19.417,
+                "audit_seconds": 4.169,
+                "total_seconds": 23.586
+            },
+            "audit_reason": "The initial concept inventory does not explicitly mention the page replacement strategy, which is crucial for the B-tree index's efficient operation."
+        },
+        {
+            "id": 121,
+            "query": "Explain how CPU cache levels reduce average memory access latency.",
+            "question_type": "mechanism",
+            "initial_concepts": [
+                {
+                    "id": 1,
+                    "concept": "CPU Cache Hierarchy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The CPU cache hierarchy is the foundation for understanding how CPU cache levels reduce average memory access latency."
+                },
+                {
+                    "id": 2,
+                    "concept": "Memory Hierarchy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The memory hierarchy is the context in which CPU cache levels operate, and understanding how they interact is crucial for reducing average memory access latency."
+                },
+                {
+                    "id": 3,
+                    "concept": "Cache Miss",
+                    "importance": "ESSENTIAL",
+                    "reason": "A cache miss occurs when the CPU cannot find the required data in the cache, and understanding how cache levels reduce the likelihood of cache misses is key to reducing average memory access latency."
+                },
+                {
+                    "id": 4,
+                    "concept": "Cache Hit",
+                    "importance": "ESSENTIAL",
+                    "reason": "A cache hit occurs when the CPU finds the required data in the cache, and understanding how cache levels increase the likelihood of cache hits is essential for reducing average memory access latency."
+                },
+                {
+                    "id": 5,
+                    "concept": "Level 1 (L1) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L1 cache is the smallest and fastest cache level, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                },
+                {
+                    "id": 6,
+                    "concept": "Level 2 (L2) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L2 cache is a larger and slower cache level than the L1 cache, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                },
+                {
+                    "id": 7,
+                    "concept": "Level 3 (L3) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L3 cache is a shared cache level that is accessed by multiple CPU cores, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                }
+            ],
+            "audit": [
+                {
+                    "id": 1,
+                    "concept": "Average Memory Access Latency",
+                    "importance": "ESSENTIAL",
+                    "reason": "The concept of average memory access latency is critical to understanding how CPU cache levels reduce it, but it is missing from the initial concept inventory."
+                },
+                {
+                    "id": 2,
+                    "concept": "Cache Replacement Policy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The cache replacement policy determines which cache lines are evicted when the cache is full, and understanding how it affects average memory access latency is important, but it is missing from the initial concept inventory."
+                }
+            ],
+            "added_concepts": [
+                {
+                    "id": 8,
+                    "concept": "Average Memory Access Latency",
+                    "importance": "ESSENTIAL",
+                    "reason": "The concept of average memory access latency is critical to understanding how CPU cache levels reduce it, but it is missing from the initial concept inventory."
+                },
+                {
+                    "id": 9,
+                    "concept": "Cache Replacement Policy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The cache replacement policy determines which cache lines are evicted when the cache is full, and understanding how it affects average memory access latency is important, but it is missing from the initial concept inventory."
+                }
+            ],
+            "final_concepts": [
+                {
+                    "id": 1,
+                    "concept": "CPU Cache Hierarchy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The CPU cache hierarchy is the foundation for understanding how CPU cache levels reduce average memory access latency."
+                },
+                {
+                    "id": 2,
+                    "concept": "Memory Hierarchy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The memory hierarchy is the context in which CPU cache levels operate, and understanding how they interact is crucial for reducing average memory access latency."
+                },
+                {
+                    "id": 3,
+                    "concept": "Cache Miss",
+                    "importance": "ESSENTIAL",
+                    "reason": "A cache miss occurs when the CPU cannot find the required data in the cache, and understanding how cache levels reduce the likelihood of cache misses is key to reducing average memory access latency."
+                },
+                {
+                    "id": 4,
+                    "concept": "Cache Hit",
+                    "importance": "ESSENTIAL",
+                    "reason": "A cache hit occurs when the CPU finds the required data in the cache, and understanding how cache levels increase the likelihood of cache hits is essential for reducing average memory access latency."
+                },
+                {
+                    "id": 5,
+                    "concept": "Level 1 (L1) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L1 cache is the smallest and fastest cache level, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                },
+                {
+                    "id": 6,
+                    "concept": "Level 2 (L2) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L2 cache is a larger and slower cache level than the L1 cache, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                },
+                {
+                    "id": 7,
+                    "concept": "Level 3 (L3) Cache",
+                    "importance": "SUPPORTING",
+                    "reason": "The L3 cache is a shared cache level that is accessed by multiple CPU cores, and understanding its role in the CPU cache hierarchy is important for reducing average memory access latency."
+                },
+                {
+                    "id": 8,
+                    "concept": "Average Memory Access Latency",
+                    "importance": "ESSENTIAL",
+                    "reason": "The concept of average memory access latency is critical to understanding how CPU cache levels reduce it, but it is missing from the initial concept inventory."
+                },
+                {
+                    "id": 9,
+                    "concept": "Cache Replacement Policy",
+                    "importance": "ESSENTIAL",
+                    "reason": "The cache replacement policy determines which cache lines are evicted when the cache is full, and understanding how it affects average memory access latency is important, but it is missing from the initial concept inventory."
+                }
+            ],
+            "initial_count": 7,
+            "audit_count": 2,
+            "added_count": 2,
+            "final_count": 9,
+            "changed": true,
+            "latency": {
+                "decomposition_seconds": 22.281,
+                "audit_seconds": 15.174,
+                "total_seconds": 37.456
+            },
+            "audit_reason": "The initial concept inventory provides a solid foundation for understanding the CPU cache hierarchy and its role in reducing average memory access latency, but it lacks critical concepts that explain how cache levels reduce average memory access latency."
+        },
+        {
+            "id": 122,
+            "query": "Explain how public-key digital signatures provide authenticity and integrity.",
+            "question_type": "mechanism",
+            "initial_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Public-key cryptography",
+                    "importance": "ESSENTIAL",
+                    "reason": "Public-key cryptography is the foundation for digital signatures, enabling the use of public and private keys."
+                },
+                {
+                    "id": 2,
+                    "concept": "Digital signature",
+                    "importance": "ESSENTIAL",
+                    "reason": "Digital signatures are a type of public-key cryptography that provides authenticity and integrity."
+                },
+                {
+                    "id": 3,
+                    "concept": "Hash function",
+                    "importance": "ESSENTIAL",
+                    "reason": "Hash functions are used to create a unique digital fingerprint of the message, ensuring its integrity."
+                },
+                {
+                    "id": 4,
+                    "concept": "Encryption",
+                    "importance": "SUPPORTING",
+                    "reason": "Encryption is used to ensure the confidentiality of the private key, but is not essential for authenticity and integrity."
+                },
+                {
+                    "id": 5,
+                    "concept": "Verification",
+                    "importance": "ESSENTIAL",
+                    "reason": "Verification is the process of checking the digital signature to ensure its authenticity and integrity."
+                }
+            ],
+            "audit": [
+                {
+                    "id": 1,
+                    "concept": "Message authentication code (MAC)",
+                    "importance": "ESSENTIAL",
+                    "reason": "A MAC is a cryptographic checksum that ensures the integrity of the message, which is a critical component of digital signatures."
+                }
+            ],
+            "added_concepts": [
+                {
+                    "id": 6,
+                    "concept": "Message authentication code (MAC)",
+                    "importance": "ESSENTIAL",
+                    "reason": "A MAC is a cryptographic checksum that ensures the integrity of the message, which is a critical component of digital signatures."
+                }
+            ],
+            "final_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Public-key cryptography",
+                    "importance": "ESSENTIAL",
+                    "reason": "Public-key cryptography is the foundation for digital signatures, enabling the use of public and private keys."
+                },
+                {
+                    "id": 2,
+                    "concept": "Digital signature",
+                    "importance": "ESSENTIAL",
+                    "reason": "Digital signatures are a type of public-key cryptography that provides authenticity and integrity."
+                },
+                {
+                    "id": 3,
+                    "concept": "Hash function",
+                    "importance": "ESSENTIAL",
+                    "reason": "Hash functions are used to create a unique digital fingerprint of the message, ensuring its integrity."
+                },
+                {
+                    "id": 4,
+                    "concept": "Encryption",
+                    "importance": "SUPPORTING",
+                    "reason": "Encryption is used to ensure the confidentiality of the private key, but is not essential for authenticity and integrity."
+                },
+                {
+                    "id": 5,
+                    "concept": "Verification",
+                    "importance": "ESSENTIAL",
+                    "reason": "Verification is the process of checking the digital signature to ensure its authenticity and integrity."
+                },
+                {
+                    "id": 6,
+                    "concept": "Message authentication code (MAC)",
+                    "importance": "ESSENTIAL",
+                    "reason": "A MAC is a cryptographic checksum that ensures the integrity of the message, which is a critical component of digital signatures."
+                }
+            ],
+            "initial_count": 5,
+            "audit_count": 1,
+            "added_count": 1,
+            "final_count": 6,
+            "changed": true,
+            "latency": {
+                "decomposition_seconds": 13.083,
+                "audit_seconds": 4.63,
+                "total_seconds": 17.713
+            },
+            "audit_reason": "The initial concept inventory does not explicitly mention the role of message authentication codes in digital signatures, which is essential for ensuring the integrity of the message."
+        },
+        {
+            "id": 128,
+            "query": "Explain how virtual memory address translation works.",
+            "question_type": "mechanism",
+            "initial_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Page Table",
+                    "importance": "ESSENTIAL",
+                    "reason": "The page table is the data structure that stores the mapping between virtual memory addresses and physical memory addresses."
+                },
+                {
+                    "id": 2,
+                    "concept": "Virtual Memory",
+                    "importance": "ESSENTIAL",
+                    "reason": "Virtual memory is the combination of physical memory and secondary storage (such as disk storage) that appears as a single, large memory space to the operating system."
+                },
+                {
+                    "id": 3,
+                    "concept": "Translation Lookaside Buffer (TLB)",
+                    "importance": "SUPPORTING",
+                    "reason": "The TLB is a cache that stores the most recently accessed page table entries to speed up the translation process."
+                },
+                {
+                    "id": 4,
+                    "concept": "Page Fault",
+                    "importance": "ESSENTIAL",
+                    "reason": "A page fault occurs when the CPU attempts to access a virtual memory address that is not currently mapped to a physical memory address."
+                },
+                {
+                    "id": 5,
+                    "concept": "Page Replacement Algorithm",
+                    "importance": "SUPPORTING",
+                    "reason": "Page replacement algorithms determine which page to replace when the system runs out of physical memory."
+                }
+            ],
+            "audit": [
+                {
+                    "id": 1,
+                    "concept": "Memory-Mapped File",
+                    "importance": "ESSENTIAL",
+                    "reason": "Memory-mapped files are a type of file that can be accessed using virtual memory addresses, which is crucial for understanding how virtual memory address translation works."
+                }
+            ],
+            "added_concepts": [
+                {
+                    "id": 6,
+                    "concept": "Memory-Mapped File",
+                    "importance": "ESSENTIAL",
+                    "reason": "Memory-mapped files are a type of file that can be accessed using virtual memory addresses, which is crucial for understanding how virtual memory address translation works."
+                }
+            ],
+            "final_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Page Table",
+                    "importance": "ESSENTIAL",
+                    "reason": "The page table is the data structure that stores the mapping between virtual memory addresses and physical memory addresses."
+                },
+                {
+                    "id": 2,
+                    "concept": "Virtual Memory",
+                    "importance": "ESSENTIAL",
+                    "reason": "Virtual memory is the combination of physical memory and secondary storage (such as disk storage) that appears as a single, large memory space to the operating system."
+                },
+                {
+                    "id": 3,
+                    "concept": "Translation Lookaside Buffer (TLB)",
+                    "importance": "SUPPORTING",
+                    "reason": "The TLB is a cache that stores the most recently accessed page table entries to speed up the translation process."
+                },
+                {
+                    "id": 4,
+                    "concept": "Page Fault",
+                    "importance": "ESSENTIAL",
+                    "reason": "A page fault occurs when the CPU attempts to access a virtual memory address that is not currently mapped to a physical memory address."
+                },
+                {
+                    "id": 5,
+                    "concept": "Page Replacement Algorithm",
+                    "importance": "SUPPORTING",
+                    "reason": "Page replacement algorithms determine which page to replace when the system runs out of physical memory."
+                },
+                {
+                    "id": 6,
+                    "concept": "Memory-Mapped File",
+                    "importance": "ESSENTIAL",
+                    "reason": "Memory-mapped files are a type of file that can be accessed using virtual memory addresses, which is crucial for understanding how virtual memory address translation works."
+                }
+            ],
+            "initial_count": 5,
+            "audit_count": 1,
+            "added_count": 1,
+            "final_count": 6,
+            "changed": true,
+            "latency": {
+                "decomposition_seconds": 14.701,
+                "audit_seconds": 4.575,
+                "total_seconds": 19.276
+            },
+            "audit_reason": "The initial concept inventory does not explicitly mention memory-mapped files, which are an essential aspect of virtual memory address translation."
+        },
+        {
+            "id": 116,
+            "query": "Describe the steps a compiler follows to translate source code into an executable.",
+            "question_type": "process",
+            "initial_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Lexical Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler starts by breaking the source code into individual tokens, such as keywords, identifiers, and symbols."
+                },
+                {
+                    "id": 2,
+                    "concept": "Syntax Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler then analyzes the tokens to ensure they follow the language's syntax rules."
+                },
+                {
+                    "id": 3,
+                    "concept": "Semantic Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler checks the meaning of the source code, including variable declarations and type checking."
+                },
+                {
+                    "id": 4,
+                    "concept": "Intermediate Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates intermediate code, such as three-address code, that represents the source code."
+                },
+                {
+                    "id": 5,
+                    "concept": "Optimization",
+                    "importance": "SUPPORTING",
+                    "reason": "The compiler may apply optimizations to the intermediate code to improve the executable's performance."
+                },
+                {
+                    "id": 6,
+                    "concept": "Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates machine code from the intermediate code, taking into account the target machine's architecture."
+                },
+                {
+                    "id": 7,
+                    "concept": "Linking",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler links the generated machine code with libraries and object files to create the executable."
+                }
+            ],
+            "audit": [
+                {
+                    "id": 1,
+                    "concept": "Error Handling",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler should include error handling mechanisms to detect and report errors during the translation process."
+                }
+            ],
+            "added_concepts": [
+                {
+                    "id": 8,
+                    "concept": "Error Handling",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler should include error handling mechanisms to detect and report errors during the translation process."
+                }
+            ],
+            "final_concepts": [
+                {
+                    "id": 1,
+                    "concept": "Lexical Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler starts by breaking the source code into individual tokens, such as keywords, identifiers, and symbols."
+                },
+                {
+                    "id": 2,
+                    "concept": "Syntax Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler then analyzes the tokens to ensure they follow the language's syntax rules."
+                },
+                {
+                    "id": 3,
+                    "concept": "Semantic Analysis",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler checks the meaning of the source code, including variable declarations and type checking."
+                },
+                {
+                    "id": 4,
+                    "concept": "Intermediate Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates intermediate code, such as three-address code, that represents the source code."
+                },
+                {
+                    "id": 5,
+                    "concept": "Optimization",
+                    "importance": "SUPPORTING",
+                    "reason": "The compiler may apply optimizations to the intermediate code to improve the executable's performance."
+                },
+                {
+                    "id": 6,
+                    "concept": "Code Generation",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler generates machine code from the intermediate code, taking into account the target machine's architecture."
+                },
+                {
+                    "id": 7,
+                    "concept": "Linking",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler links the generated machine code with libraries and object files to create the executable."
+                },
+                {
+                    "id": 8,
+                    "concept": "Error Handling",
+                    "importance": "ESSENTIAL",
+                    "reason": "The compiler should include error handling mechanisms to detect and report errors during the translation process."
+                }
+            ],
+            "initial_count": 7,
+            "audit_count": 1,
+            "added_count": 1,
+            "final_count": 8,
+            "changed": true,
+            "latency": {
+                "decomposition_seconds": 16.903,
+                "audit_seconds": 3.868,
+                "total_seconds": 20.771
+            },
+            "audit_reason": "The initial concept inventory does not explicitly mention error handling, which is a crucial aspect of the compilation process."
+        }
+    ],
+    "errors": []
+}
