@@ -220,6 +220,12 @@ def normalize_concept(concept):
         "domain name resolution":
             "domain name resolution",
 
+        "dns resolution process":
+            "domain name resolution",
+
+        "tcp three-way handshake":
+            "connection establishment",
+
         "level 1 l1 cache":
             "level 1 cache",
 
