@@ -1,0 +1,1159 @@
+{
+  "benchmark": "AdaptiveRAG Reference Concepts V1",
+  "version": "1.0",
+  "description": "Manually defined answer-critical reference concepts, independent of model-generated decompositions.",
+  "references": [
+    {
+      "question_id": 120,
+      "concepts": [
+        {
+          "id": "120-C1",
+          "concept": "Multiway balanced search tree structure",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a B-tree is a balanced multiway search tree with keys and child pointers organized in nodes."
+        },
+        {
+          "id": "120-C2",
+          "concept": "Ordered keys and search traversal",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how ordered keys and comparisons guide traversal through child pointers to locate a target key."
+        },
+        {
+          "id": "120-C3",
+          "concept": "Balanced tree height",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how maintaining balance keeps the tree height small and lookup time logarithmic."
+        },
+        {
+          "id": "120-C4",
+          "concept": "Disk page or block access efficiency",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how high fan-out and node organization reduce the number of disk page accesses during lookup."
+        },
+        {
+          "id": "120-C5",
+          "concept": "B-tree insertion and node splitting",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how insertion and node splitting preserve the B-tree's balance and structural properties."
+        }
+      ]
+    },
+    {
+      "question_id": 121,
+      "concepts": [
+        {
+          "id": "121-C1",
+          "concept": "CPU cache hierarchy",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the hierarchical organization of CPU caches and the relationship between cache levels."
+        },
+        {
+          "id": "121-C2",
+          "concept": "L1, L2 and L3 cache characteristics",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Distinguishes the cache levels by their relative speed, size and typical proximity to the CPU cores."
+        },
+        {
+          "id": "121-C3",
+          "concept": "Temporal and spatial locality",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how frequently or recently accessed data and nearby data are likely to be reused."
+        },
+        {
+          "id": "121-C4",
+          "concept": "Cache hit and cache miss behavior",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains cache hits, misses and how a miss causes data to be fetched from a slower memory level."
+        },
+        {
+          "id": "121-C5",
+          "concept": "Average memory access time",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how hit rates and the access costs of successive memory levels determine average memory access time."
+        },
+        {
+          "id": "121-C6",
+          "concept": "Cache line replacement",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Describes how cache replacement policies select cache lines for eviction when space is needed."
+        }
+      ]
+    },
+    {
+      "question_id": 122,
+      "concepts": [
+        {
+          "id": "122-C1",
+          "concept": "Public and private key pair",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that the signer uses a private key to create a signature and the corresponding public key is used for verification."
+        },
+        {
+          "id": "122-C2",
+          "concept": "Message hashing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a cryptographic hash function produces a digest of the message."
+        },
+        {
+          "id": "122-C3",
+          "concept": "Digital signature generation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the signer creates a digital signature using the private key and message digest."
+        },
+        {
+          "id": "122-C4",
+          "concept": "Digital signature verification",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the recipient uses the public key to verify the signature and validate the signed message."
+        },
+        {
+          "id": "122-C5",
+          "concept": "Integrity assurance",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how modification of the signed message causes verification to fail."
+        },
+        {
+          "id": "122-C6",
+          "concept": "Authenticity assurance and key ownership",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how successful verification supports the claim that the signature was created using the corresponding private key, assuming the public key is correctly associated with the signer."
+        },
+        {
+          "id": "122-C7",
+          "concept": "Digital certificates and trust",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Describes how certificates or a trusted public-key infrastructure can establish the association between a public key and its owner."
+        }
+      ]
+    },
+    {
+      "question_id": 128,
+      "concepts": [
+        {
+          "id": "128-C1",
+          "concept": "Virtual and physical address structure",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the distinction between virtual addresses and physical addresses, including page number and offset."
+        },
+        {
+          "id": "128-C2",
+          "concept": "Memory Management Unit (MMU)",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that the MMU performs or coordinates virtual-to-physical address translation."
+        },
+        {
+          "id": "128-C3",
+          "concept": "Page table mapping",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how page-table entries map virtual page numbers to physical frame numbers."
+        },
+        {
+          "id": "128-C4",
+          "concept": "Translation Lookaside Buffer (TLB)",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how the TLB caches recent page-table translations to speed up address translation."
+        },
+        {
+          "id": "128-C5",
+          "concept": "Page-table walk and page fault handling",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains what happens when a translation is not found in the TLB and how an invalid or unavailable mapping can trigger a page fault handled by the operating system."
+        },
+        {
+          "id": "128-C6",
+          "concept": "Physical memory access after translation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the physical frame number is combined with the page offset to form the physical address used to access memory."
+        }
+      ]
+    },
+    {
+      "question_id": 116,
+      "concepts": [
+        {
+          "id": "116-C1",
+          "concept": "Lexical analysis",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how source code is converted into tokens such as keywords, identifiers and operators."
+        },
+        {
+          "id": "116-C2",
+          "concept": "Syntax analysis",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how tokens are parsed according to grammar rules to construct a syntax tree."
+        },
+        {
+          "id": "116-C3",
+          "concept": "Semantic analysis",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains semantic checks such as type checking, scope and declaration validation."
+        },
+        {
+          "id": "116-C4",
+          "concept": "Intermediate representation generation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the compiler converts the source representation into an intermediate representation."
+        },
+        {
+          "id": "116-C5",
+          "concept": "Code optimization",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how the compiler optimizes intermediate code to improve execution efficiency or code size."
+        },
+        {
+          "id": "116-C6",
+          "concept": "Target code generation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how intermediate code is translated into target assembly or machine code."
+        },
+        {
+          "id": "116-C7",
+          "concept": "Assembly and linking",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how object code is produced and linked with required object files and libraries to create an executable."
+        }
+      ]
+    },
+    {
+      "question_id": 201,
+      "concepts": [
+        {
+          "id": "201-C1",
+          "concept": "Hash table structure",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines a hash table as a data structure that stores key-value pairs."
+        },
+        {
+          "id": "201-C2",
+          "concept": "Hash function",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a hash function transforms a key into an index or hash value used to determine storage location."
+        },
+        {
+          "id": "201-C3",
+          "concept": "Purpose of hashing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how hashing supports efficient insertion, searching and retrieval using keys."
+        },
+        {
+          "id": "201-C4",
+          "concept": "Collision",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Defines a collision as the situation where multiple keys map to the same hash table index."
+        }
+      ]
+    },
+    {
+      "question_id": 202,
+      "concepts": [
+        {
+          "id": "202-C1",
+          "concept": "Process definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines a process as a program in execution."
+        },
+        {
+          "id": "202-C2",
+          "concept": "Process execution state",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a process has an execution state such as new, ready, running, waiting or terminated."
+        },
+        {
+          "id": "202-C3",
+          "concept": "Process address space and resources",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies the memory address space and resources associated with a process, such as CPU context, files or allocated memory."
+        },
+        {
+          "id": "202-C4",
+          "concept": "Process Control Block (PCB)",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Describes the PCB as the operating system data structure that stores process management information."
+        }
+      ]
+    },
+    {
+      "question_id": 203,
+      "concepts": [
+        {
+          "id": "203-C1",
+          "concept": "DNS definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines DNS as a distributed hierarchical naming system used to resolve domain names."
+        },
+        {
+          "id": "203-C2",
+          "concept": "Domain name and IP address mapping",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that DNS maps human-readable domain names to corresponding IP addresses."
+        },
+        {
+          "id": "203-C3",
+          "concept": "DNS hierarchy",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Identifies the hierarchical organization involving root, top-level domain and authoritative DNS servers."
+        },
+        {
+          "id": "203-C4",
+          "concept": "DNS resolution purpose",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how DNS allows users and applications to locate network services without remembering numerical IP addresses."
+        }
+      ]
+    },
+    {
+      "question_id": 204,
+      "concepts": [
+        {
+          "id": "204-C1",
+          "concept": "Database normalization definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines normalization as organizing relational database tables to reduce redundancy and undesirable dependencies."
+        },
+        {
+          "id": "204-C2",
+          "concept": "Data redundancy",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how normalization minimizes unnecessary duplication of data."
+        },
+        {
+          "id": "204-C3",
+          "concept": "Database anomalies",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies insertion, update and deletion anomalies that normalization aims to prevent."
+        },
+        {
+          "id": "204-C4",
+          "concept": "Normal forms",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Identifies normal forms such as 1NF, 2NF and 3NF as stages or rules of normalization."
+        }
+      ]
+    },
+    {
+      "question_id": 205,
+      "concepts": [
+        {
+          "id": "205-C1",
+          "concept": "Overfitting definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines overfitting as a model learning training data patterns too closely, including noise or irrelevant details."
+        },
+        {
+          "id": "205-C2",
+          "concept": "Training and generalization performance",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that an overfitted model performs well on training data but poorly on unseen data."
+        },
+        {
+          "id": "205-C3",
+          "concept": "Model complexity",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how excessive model complexity can contribute to overfitting."
+        },
+        {
+          "id": "205-C4",
+          "concept": "Generalization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the inability of an overfitted model to generalize reliably to new observations."
+        }
+      ]
+    },
+    {
+      "question_id": 206,
+      "concepts": [
+        {
+          "id": "206-C1",
+          "concept": "Cache memory and CPU-memory speed difference",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that cache memory is faster than main memory and reduces the CPU's waiting time for data."
+        },
+        {
+          "id": "206-C2",
+          "concept": "Temporal locality",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that recently accessed data or instructions are likely to be accessed again."
+        },
+        {
+          "id": "206-C3",
+          "concept": "Spatial locality",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that memory locations near recently accessed locations are likely to be accessed soon."
+        },
+        {
+          "id": "206-C4",
+          "concept": "Cache hits and cache misses",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains cache hits and misses and how they affect memory access performance."
+        },
+        {
+          "id": "206-C5",
+          "concept": "Reduced average memory access time",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Connects cache hits and reduced main-memory accesses to lower average memory access time and improved CPU performance."
+        }
+      ]
+    },
+    {
+      "question_id": 207,
+      "concepts": [
+        {
+          "id": "207-C1",
+          "concept": "Context switching definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines context switching as saving the state of one process or thread and restoring another's state."
+        },
+        {
+          "id": "207-C2",
+          "concept": "Saving and restoring execution context",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that CPU registers, program counter and other relevant execution state are saved and restored."
+        },
+        {
+          "id": "207-C3",
+          "concept": "Process Control Block or thread context",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Identifies the operating system data structure or context information used to preserve execution state."
+        },
+        {
+          "id": "207-C4",
+          "concept": "Multitasking and CPU sharing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how context switching allows multiple processes or threads to share CPU execution time."
+        },
+        {
+          "id": "207-C5",
+          "concept": "Context-switching overhead",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Recognizes that switching consumes time and CPU resources without directly performing application work."
+        }
+      ]
+    },
+    {
+      "question_id": 208,
+      "concepts": [
+        {
+          "id": "208-C1",
+          "concept": "Atomicity",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a transaction is completed entirely or has no effect."
+        },
+        {
+          "id": "208-C2",
+          "concept": "Consistency",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a transaction preserves database rules and constraints, moving the database from one valid state to another."
+        },
+        {
+          "id": "208-C3",
+          "concept": "Isolation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that concurrent transactions should not interfere in a way that produces invalid results."
+        },
+        {
+          "id": "208-C4",
+          "concept": "Durability",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that committed transaction changes persist even after a system failure."
+        },
+        {
+          "id": "208-C5",
+          "concept": "Database reliability and transaction correctness",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Connects the ACID properties to reliable transaction processing and protection of database correctness."
+        }
+      ]
+    },
+    {
+      "question_id": 209,
+      "concepts": [
+        {
+          "id": "209-C1",
+          "concept": "Network congestion definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines congestion as a condition where network demand exceeds available network capacity."
+        },
+        {
+          "id": "209-C2",
+          "concept": "Packet loss and queueing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how congestion can cause packet queues to build up and packets to be dropped."
+        },
+        {
+          "id": "209-C3",
+          "concept": "Increased delay and reduced throughput",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how congestion increases transmission delays and can reduce effective network throughput."
+        },
+        {
+          "id": "209-C4",
+          "concept": "Congestion control mechanisms",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies how congestion control adjusts data transmission rates or sending behavior to manage network load."
+        },
+        {
+          "id": "209-C5",
+          "concept": "Network resource utilization and stability",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how congestion control helps use network resources efficiently and avoid persistent overload."
+        }
+      ]
+    },
+    {
+      "question_id": 210,
+      "concepts": [
+        {
+          "id": "210-C1",
+          "concept": "Feature scaling definition",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Defines feature scaling as transforming numerical features to comparable scales or ranges."
+        },
+        {
+          "id": "210-C2",
+          "concept": "Differences in feature ranges",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how features with very different numerical ranges can disproportionately influence certain algorithms."
+        },
+        {
+          "id": "210-C3",
+          "concept": "Distance-based algorithm behavior",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains why scaling matters for distance-based algorithms such as k-nearest neighbors or k-means."
+        },
+        {
+          "id": "210-C4",
+          "concept": "Gradient-based optimization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how scaling can improve optimization behavior or convergence for gradient-based algorithms."
+        },
+        {
+          "id": "210-C5",
+          "concept": "Feature scaling methods",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Identifies methods such as normalization or standardization."
+        }
+      ]
+    },
+    {
+      "question_id": 211,
+      "concepts": [
+        {
+          "id": "211-C1",
+          "concept": "Array memory organization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that array elements are stored in contiguous memory locations."
+        },
+        {
+          "id": "211-C2",
+          "concept": "Linked list memory organization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that linked-list nodes are dynamically allocated and connected using pointers, without requiring contiguous memory."
+        },
+        {
+          "id": "211-C3",
+          "concept": "Array access time",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that arrays support constant-time O(1) indexed access."
+        },
+        {
+          "id": "211-C4",
+          "concept": "Linked list access time",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that accessing an arbitrary linked-list element generally requires sequential traversal and takes O(n) time."
+        },
+        {
+          "id": "211-C5",
+          "concept": "Array insertion operations",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that insertion at an arbitrary position in an array may require shifting elements."
+        },
+        {
+          "id": "211-C6",
+          "concept": "Linked list insertion operations",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that insertion can be performed by updating links, provided the relevant node or position is already located."
+        }
+      ]
+    },
+    {
+      "question_id": 212,
+      "concepts": [
+        {
+          "id": "212-C1",
+          "concept": "Process execution characteristics",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a process is an executing program with its own execution context."
+        },
+        {
+          "id": "212-C2",
+          "concept": "Thread execution characteristics",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a thread is an execution unit within a process and that multiple threads can execute within one process."
+        },
+        {
+          "id": "212-C3",
+          "concept": "Process memory organization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that processes generally have separate virtual address spaces."
+        },
+        {
+          "id": "212-C4",
+          "concept": "Thread memory sharing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that threads within the same process share its address space and process resources, while maintaining their own stacks and execution state."
+        },
+        {
+          "id": "212-C5",
+          "concept": "Process resource management",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that the operating system manages process-level resources and execution contexts."
+        },
+        {
+          "id": "212-C6",
+          "concept": "Thread resource management",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains which resources threads share and which resources, such as registers and stacks, are maintained separately."
+        }
+      ]
+    },
+    {
+      "question_id": 213,
+      "concepts": [
+        {
+          "id": "213-C1",
+          "concept": "TCP reliability",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains TCP's reliable delivery mechanisms, such as acknowledgments, retransmissions and sequence numbers."
+        },
+        {
+          "id": "213-C2",
+          "concept": "UDP delivery characteristics",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that UDP provides best-effort datagram delivery without built-in guarantees of delivery, ordering or retransmission."
+        },
+        {
+          "id": "213-C3",
+          "concept": "TCP connection establishment",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that TCP establishes a connection using a handshake before data transfer."
+        },
+        {
+          "id": "213-C4",
+          "concept": "UDP connectionless operation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that UDP does not establish a transport-layer connection before sending datagrams."
+        },
+        {
+          "id": "213-C5",
+          "concept": "TCP data delivery",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains TCP's ordered byte-stream delivery to the receiving application."
+        },
+        {
+          "id": "213-C6",
+          "concept": "UDP data delivery",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that UDP sends independent datagrams and does not guarantee their delivery order."
+        }
+      ]
+    },
+    {
+      "question_id": 214,
+      "concepts": [
+        {
+          "id": "214-C1",
+          "concept": "Clustered index data organization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a clustered index determines the physical or logical ordering of table data according to the indexed key, depending on the database system."
+        },
+        {
+          "id": "214-C2",
+          "concept": "Non-clustered index data organization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a non-clustered index is a separate index structure containing indexed keys and references to the corresponding table rows."
+        },
+        {
+          "id": "214-C3",
+          "concept": "Clustered index lookup behavior",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the clustered index locates rows through the data organization determined by the clustered key."
+        },
+        {
+          "id": "214-C4",
+          "concept": "Non-clustered index lookup behavior",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a non-clustered index lookup may require following row references to retrieve additional table data."
+        },
+        {
+          "id": "214-C5",
+          "concept": "Clustered index ordering limitation",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Recognizes that a table's data organization can generally follow only one clustered ordering at a time."
+        },
+        {
+          "id": "214-C6",
+          "concept": "Non-clustered index multiplicity",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Recognizes that multiple non-clustered indexes can generally be created on a table."
+        }
+      ]
+    },
+    {
+      "question_id": 215,
+      "concepts": [
+        {
+          "id": "215-C1",
+          "concept": "Supervised learning training data",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that supervised learning uses labeled training examples containing input features and target outputs."
+        },
+        {
+          "id": "215-C2",
+          "concept": "Unsupervised learning training data",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that unsupervised learning uses data without provided target labels."
+        },
+        {
+          "id": "215-C3",
+          "concept": "Supervised learning objectives",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that supervised learning learns mappings from inputs to known targets, commonly for classification or regression."
+        },
+        {
+          "id": "215-C4",
+          "concept": "Unsupervised learning objectives",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that unsupervised learning identifies patterns or structures in data, such as clusters or lower-dimensional representations."
+        },
+        {
+          "id": "215-C5",
+          "concept": "Supervised learning applications",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Provides relevant applications such as spam classification, image classification or house-price prediction."
+        },
+        {
+          "id": "215-C6",
+          "concept": "Unsupervised learning applications",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Provides relevant applications such as customer segmentation, clustering or anomaly exploration."
+        }
+      ]
+    },
+    {
+      "question_id": 216,
+      "concepts": [
+        {
+          "id": "216-C1",
+          "concept": "SQL query parsing and validation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the DBMS parses SQL syntax and checks query validity, including relevant schema and authorization checks."
+        },
+        {
+          "id": "216-C2",
+          "concept": "Query translation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the SQL query is translated into an internal representation such as a relational algebra expression."
+        },
+        {
+          "id": "216-C3",
+          "concept": "Query optimization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the query optimizer evaluates alternative execution strategies and selects an efficient plan."
+        },
+        {
+          "id": "216-C4",
+          "concept": "Execution plan generation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies the execution plan or physical operations selected for processing the query."
+        },
+        {
+          "id": "216-C5",
+          "concept": "Query execution",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the execution engine performs operations such as scans, joins, filtering or sorting using database storage and indexes."
+        },
+        {
+          "id": "216-C6",
+          "concept": "Query result production",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the processed query produces and returns the requested result to the client."
+        }
+      ]
+    },
+    {
+      "question_id": 217,
+      "concepts": [
+        {
+          "id": "217-C1",
+          "concept": "TCP connection establishment using three-way handshake",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the SYN, SYN-ACK and ACK exchange used to establish a TCP connection."
+        },
+        {
+          "id": "217-C2",
+          "concept": "TCP connection state and sequence synchronization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the communicating endpoints synchronize initial sequence numbers and establish connection state."
+        },
+        {
+          "id": "217-C3",
+          "concept": "TCP data transfer",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies that data can be exchanged after the connection has been established."
+        },
+        {
+          "id": "217-C4",
+          "concept": "TCP connection termination using FIN and ACK",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the FIN and ACK exchanges used by endpoints to close a TCP connection."
+        },
+        {
+          "id": "217-C5",
+          "concept": "Independent closure of TCP communication directions",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains that TCP is full-duplex and each direction can be closed independently during connection termination."
+        },
+        {
+          "id": "217-C6",
+          "concept": "TIME_WAIT state",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Identifies the TIME_WAIT state and its role in allowing delayed segments to expire and ensuring reliable connection termination."
+        }
+      ]
+    },
+    {
+      "question_id": 218,
+      "concepts": [
+        {
+          "id": "218-C1",
+          "concept": "Dataset preparation and preprocessing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains preparing the supervised dataset, including handling missing or inconsistent data and preparing features and labels."
+        },
+        {
+          "id": "218-C2",
+          "concept": "Training and testing data separation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains separating data into training and testing sets to evaluate performance on unseen examples."
+        },
+        {
+          "id": "218-C3",
+          "concept": "Model selection and configuration",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies selecting a suitable supervised learning algorithm and configuring its parameters."
+        },
+        {
+          "id": "218-C4",
+          "concept": "Model training",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the model learns patterns or parameters from labeled training data."
+        },
+        {
+          "id": "218-C5",
+          "concept": "Model validation and hyperparameter tuning",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains using validation data or cross-validation to assess and tune model configurations."
+        },
+        {
+          "id": "218-C6",
+          "concept": "Model evaluation using test data and metrics",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains evaluating the trained model on held-out test data using appropriate metrics such as accuracy, precision, recall, F1-score or mean squared error."
+        }
+      ]
+    },
+    {
+      "question_id": 219,
+      "concepts": [
+        {
+          "id": "219-C1",
+          "concept": "Requirements gathering and analysis",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains identifying stakeholder needs and defining functional and non-functional software requirements."
+        },
+        {
+          "id": "219-C2",
+          "concept": "Software system design",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains planning the software architecture, components, interfaces and data organization."
+        },
+        {
+          "id": "219-C3",
+          "concept": "Software implementation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains translating the design into working software through coding and development."
+        },
+        {
+          "id": "219-C4",
+          "concept": "Software testing",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains testing software to identify defects and verify that requirements are satisfied."
+        },
+        {
+          "id": "219-C5",
+          "concept": "Software deployment",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains releasing or installing the tested software into its intended production or operational environment."
+        },
+        {
+          "id": "219-C6",
+          "concept": "Software maintenance",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains maintaining deployed software through bug fixes, updates, adaptation and improvements."
+        }
+      ]
+    },
+    {
+      "question_id": 220,
+      "concepts": [
+        {
+          "id": "220-C1",
+          "concept": "Hash table structure",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a hash table stores key-value entries using an underlying array of buckets or slots."
+        },
+        {
+          "id": "220-C2",
+          "concept": "Hash function and index calculation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a hash function transforms a key into a hash value or table index that determines its storage location."
+        },
+        {
+          "id": "220-C3",
+          "concept": "Collision occurrence",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that a collision occurs when two or more different keys map to the same table index."
+        },
+        {
+          "id": "220-C4",
+          "concept": "Collision resolution techniques",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how collisions are handled using techniques such as separate chaining or open addressing."
+        },
+        {
+          "id": "220-C5",
+          "concept": "Key-value insertion and storage",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a key is hashed and its key-value entry is placed in the appropriate bucket or collision-resolved location."
+        },
+        {
+          "id": "220-C6",
+          "concept": "Key-based retrieval",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a key is hashed again and the corresponding bucket or collision-resolution sequence is searched to retrieve its value."
+        }
+      ]
+    },
+    {
+      "question_id": 221,
+      "concepts": [
+        {
+          "id": "221-C1",
+          "concept": "Page fault detection",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that accessing a page absent from physical memory causes a page fault, detected through page-table or hardware status information."
+        },
+        {
+          "id": "221-C2",
+          "concept": "Operating system page fault handling",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how control transfers to the operating system's page fault handler to process the missing page."
+        },
+        {
+          "id": "221-C3",
+          "concept": "Locating the required page in secondary storage",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the operating system determines where the required page is stored in backing storage."
+        },
+        {
+          "id": "221-C4",
+          "concept": "Free frame allocation or page replacement",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the operating system obtains a physical memory frame, either from available frames or by selecting a victim page for replacement."
+        },
+        {
+          "id": "221-C5",
+          "concept": "Loading the page into physical memory",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the required page is transferred from backing storage into the selected physical memory frame."
+        },
+        {
+          "id": "221-C6",
+          "concept": "Page table update and instruction restart",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the page table is updated after loading and the interrupted instruction is restarted."
+        }
+      ]
+    },
+    {
+      "question_id": 222,
+      "concepts": [
+        {
+          "id": "222-C1",
+          "concept": "DNS resolver receives a domain name query",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a client sends a domain-name lookup request to a DNS resolver."
+        },
+        {
+          "id": "222-C2",
+          "concept": "DNS cache lookup",
+          "importance": "SUPPORTING",
+          "coverage_criteria": "Explains how the resolver checks its cache for a valid existing mapping before performing additional DNS lookups."
+        },
+        {
+          "id": "222-C3",
+          "concept": "Root DNS server referral",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how a root DNS server directs the resolver toward the appropriate top-level domain server."
+        },
+        {
+          "id": "222-C4",
+          "concept": "Top-level domain server referral",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the TLD server directs the resolver toward the authoritative DNS server for the domain."
+        },
+        {
+          "id": "222-C5",
+          "concept": "Authoritative DNS response",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the authoritative DNS server provides the requested domain's IP address record."
+        },
+        {
+          "id": "222-C6",
+          "concept": "Returning and caching the resolved IP address",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the resolver returns the resolved IP address to the client and may cache the response according to its TTL."
+        }
+      ]
+    },
+    {
+      "question_id": 223,
+      "concepts": [
+        {
+          "id": "223-C1",
+          "concept": "Write-ahead logging principle",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that the relevant log record must be written to stable storage before the corresponding modified database page is written."
+        },
+        {
+          "id": "223-C2",
+          "concept": "Transaction log records",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the log records transaction operations and sufficient information, such as before or after values, to support recovery."
+        },
+        {
+          "id": "223-C3",
+          "concept": "Log durability and commit",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how required log records, including the commit record, are made durable so committed transactions can be recovered."
+        },
+        {
+          "id": "223-C4",
+          "concept": "Redo recovery",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how recovery reapplies logged changes when necessary to preserve the effects of committed transactions."
+        },
+        {
+          "id": "223-C5",
+          "concept": "Undo recovery",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how recovery reverses incomplete or uncommitted transaction changes when required."
+        },
+        {
+          "id": "223-C6",
+          "concept": "Database consistency after crash recovery",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Connects log-based redo and undo operations to restoring the database to a consistent recoverable state after a crash."
+        }
+      ]
+    },
+    {
+      "question_id": 224,
+      "concepts": [
+        {
+          "id": "224-C1",
+          "concept": "Loss function evaluation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how the loss function measures the difference between model predictions and target values."
+        },
+        {
+          "id": "224-C2",
+          "concept": "Gradient calculation",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how gradients or partial derivatives of the loss with respect to model parameters are calculated."
+        },
+        {
+          "id": "224-C3",
+          "concept": "Learning rate",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains the learning rate as the step-size parameter controlling how far model parameters are updated."
+        },
+        {
+          "id": "224-C4",
+          "concept": "Parameter update in the negative gradient direction",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how model parameters are adjusted in the direction opposite to the gradient to reduce the loss."
+        },
+        {
+          "id": "224-C5",
+          "concept": "Iterative optimization",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains that gradient descent repeatedly calculates gradients and updates parameters over iterations."
+        },
+        {
+          "id": "224-C6",
+          "concept": "Convergence toward a minimum",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how repeated updates aim to reach a minimum or lower-loss region, subject to the optimization problem and learning rate."
+        }
+      ]
+    },
+    {
+      "question_id": 225,
+      "concepts": [
+        {
+          "id": "225-C1",
+          "concept": "Instruction pipeline stages",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Identifies the sequential stages of instruction processing, such as fetch, decode, execute, memory access and write-back."
+        },
+        {
+          "id": "225-C2",
+          "concept": "Overlapping instruction execution",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how different instructions occupy different pipeline stages simultaneously."
+        },
+        {
+          "id": "225-C3",
+          "concept": "Improved instruction throughput",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how overlapping instruction execution increases the number of instructions completed per unit time after the pipeline is filled."
+        },
+        {
+          "id": "225-C4",
+          "concept": "Structural hazards",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how resource conflicts occur when multiple pipeline stages require the same hardware resource."
+        },
+        {
+          "id": "225-C5",
+          "concept": "Data hazards",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how dependencies between instructions can prevent an instruction from proceeding until required data is available."
+        },
+        {
+          "id": "225-C6",
+          "concept": "Control hazards",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how branches and changes in instruction flow can make the next instruction uncertain and disrupt the pipeline."
+        },
+        {
+          "id": "225-C7",
+          "concept": "Hazard handling and pipeline performance impact",
+          "importance": "ESSENTIAL",
+          "coverage_criteria": "Explains how stalls, forwarding, resource duplication or branch prediction handle hazards, and how unresolved hazards reduce throughput."
+        }
+      ]
+    }
+  ]
+}

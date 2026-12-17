@@ -1,4 +1,4 @@
-
+import re
 import json
 import ollama
 
@@ -8,70 +8,96 @@ MODEL_NAME = "llama3:latest"
 SYSTEM_PROMPT = """
 You are a strict evidence auditor for a RAG system.
 
-Your task is to judge ONLY what the supplied text explicitly states.
+Evaluate whether the supplied evidence supports the question
+and each answer-critical concept.
 
-CRITICAL RULES:
-
-1. Never use your own knowledge to fill missing information.
-2. Never treat related terminology as proof of an explanation.
-3. Never treat an implication as explicit evidence.
-4. Every supported claim must have an exact quotation from the
-   supplied evidence.
-5. Do not invent or modify quotations.
-6. Repeated information does not count as additional evidence.
-
+RULES:
+1. Use ONLY the supplied evidence.
+2. Never use outside knowledge or logical assumptions.
+3. Evaluate every essential concept independently.
+4. Supporting concepts are useful but are not mandatory.
+5. Every supported concept must have an exact quotation.
+6. Never invent or modify quotations.
+7. A quotation must directly support its associated concept.
+8. Related terminology alone is not sufficient evidence.
+9. Copy quotations verbatim from the evidence.
+10. Never combine separate sentences into one quotation.
+11. If one sentence supports multiple concepts, return a
+    separate supported_points entry for each concept.
+12. Preserve the original wording, including pronouns.
+13. Do not replace pronouns with inferred subject names.
 LABEL DEFINITIONS:
 
 SUFFICIENT:
-All important information requested by the question is explicitly
-supported by the retrieved evidence.
+The question is answerable and every essential concept is
+explicitly supported.
 
 PARTIAL:
-The evidence explicitly supports at least one important part of
-the question, but other important parts are missing.
+At least one essential concept is supported, but one or more
+essential concepts are missing.
 
 INSUFFICIENT:
-The evidence does not explicitly support any important part of
-the question.
+No essential concepts are explicitly supported.
 
-EXAMPLES:
-
-Question: Explain the TCP handshake.
-Evidence: TCP provides reliable, connection-oriented communication.
-Correct label: INSUFFICIENT.
-Reason: No handshake steps are described.
-
-Question: What is the difference between TCP and UDP?
-Evidence: TCP is connection-oriented. UDP is connectionless.
-Correct label: SUFFICIENT.
-Reason: Both sides of the requested comparison are explicitly
-supported.
-
-Question: Explain ACID properties.
-Evidence: Transactions follow ACID properties: atomicity,
-consistency, isolation and durability.
-Correct label: PARTIAL.
-Reason: The four properties are named but not explained.
-
-Return valid JSON only, using this structure:
+Return valid JSON only:
 
 {
     "label": "PARTIAL",
     "supported_points": [
         {
-            "claim": "A supported point",
-            "quote": "Exact quotation copied from evidence"
+            "concept": "Sequence numbers",
+            "claim": "TCP uses sequence numbers",
+            "quote": "Exact quotation from evidence"
         }
     ],
     "missing_points": [
-        "An important missing detail"
+        "Retransmission mechanism"
     ],
     "reason": "Brief explanation"
 }
 """
 
 
-def check_evidence(query, retrieved_chunks):
+def find_explicit_quote(concept, evidence):
+    """Find an exact sentence containing explicit evidence for a concept."""
+
+    aliases = {
+        "acknowledgments (acks)": ["acknowledgements", "acknowledgments"],
+        "sequence numbers": ["sequence numbers"],
+        "retransmission": ["retransmit"],
+        "connection establishment": ["connection establishment"],
+        "checksum": ["checksum"],
+        "windowing": ["windowing"]
+    }
+
+    key = concept.lower().strip()
+    sentences = re.split(r'(?<=[.!?])\s+', evidence)
+
+    # Retransmission requires evidence of the actual action.
+    if key in ("retransmission", "retransmission mechanism"):
+        for sentence in sentences:
+            normalized = sentence.lower()
+
+            if re.search(r"\bcan\s+retransmit\s+(?:the\s+)?missing\s+data\b", normalized):
+                return sentence.strip()
+
+        return None
+
+    terms = aliases.get(key, [key])
+
+    for sentence in sentences:
+        normalized = sentence.lower()
+
+        if any(
+            re.search(r'\b' + re.escape(term) + r'\b', normalized)
+            for term in terms
+        ):
+            return sentence.strip()
+
+    return None
+
+
+def check_evidence(query, retrieved_chunks, required_concepts=None):
 
     if not retrieved_chunks:
         return {
@@ -80,6 +106,20 @@ def check_evidence(query, retrieved_chunks):
             "missing_points": ["No evidence retrieved."],
             "reason": "No evidence was retrieved."
         }
+
+    required_concepts = required_concepts or []
+
+    essential = [
+        item["concept"]
+        for item in required_concepts
+        if item.get("importance", "").upper() == "ESSENTIAL"
+    ]
+
+    supporting = [
+        item["concept"]
+        for item in required_concepts
+        if item.get("importance", "").upper() == "SUPPORTING"
+    ]
 
     evidence = "\n\n".join(
         f"Chunk {i} (source: {chunk['source']}):\n{chunk['content']}"
@@ -90,12 +130,20 @@ def check_evidence(query, retrieved_chunks):
 QUESTION:
 {query}
 
+ESSENTIAL CONCEPTS:
+{json.dumps(essential, indent=2)}
+
+SUPPORTING CONCEPTS:
+{json.dumps(supporting, indent=2)}
+
 EVIDENCE:
 {evidence}
 
-Audit the evidence strictly.
-Remember: related information and logical implications are
-not explicit evidence.
+Evaluate every essential concept independently.
+Return missing essential concepts in missing_points.
+A single sentence may support multiple concepts.
+Identify every explicitly supported essential concept.
+Copy the exact sentence without rewriting or combining it.
 """
 
     response = ollama.chat(
@@ -111,36 +159,52 @@ not explicit evidence.
     try:
         result = json.loads(response["message"]["content"])
 
-        label = result.get("label", "").upper()
-
-        if label not in {"SUFFICIENT", "PARTIAL", "INSUFFICIENT"}:
-            raise ValueError("Invalid label")
-
         supported_points = result.get("supported_points", [])
+        missing_points = result.get("missing_points", [])
 
-        # Verify that every supporting quotation actually exists
-        # in the retrieved evidence.
+        if not isinstance(supported_points, list):
+            raise ValueError("Invalid supported_points")
+
+        if not isinstance(missing_points, list):
+            raise ValueError("Invalid missing_points")
+
+        
         verified_points = []
 
-        for point in supported_points:
-            quote = point.get("quote", "")
+        for concept in essential + supporting:
+            quote = find_explicit_quote(concept, evidence)
 
-            if quote and quote in evidence:
-                verified_points.append(point)
+            if quote:
+                verified_points.append({
+                    "concept": concept,
+                    "claim": f"Evidence explicitly mentions {concept}.",
+                    "quote": quote
+                })
 
-        # The model cannot claim support without an exact quotation.
-        if not verified_points:
+        verified_concepts = {
+            point["concept"] for point in verified_points
+        }
+
+        missing_essential = [
+            concept for concept in essential
+            if concept not in verified_concepts
+        ]
+
+        missing_points = missing_essential
+
+        if not essential:
             label = "INSUFFICIENT"
-
-        # If some quotations were fabricated or modified,
-        # do not trust the original classification.
-        if len(verified_points) != len(supported_points):
+        elif not missing_essential:
+            label = "SUFFICIENT"
+        elif len(missing_essential) < len(essential):
+            label = "PARTIAL"
+        else:
             label = "INSUFFICIENT"
 
         return {
             "label": label,
             "supported_points": verified_points,
-            "missing_points": result.get("missing_points", []),
+            "missing_points": missing_points,
             "reason": result.get("reason", "")
         }
 

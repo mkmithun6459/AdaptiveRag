@@ -116,7 +116,10 @@ def ingest_documents():
                 "source": file_path.name,
                 "chunk_index": index
             })
-
+        # Remove previous chunks from this source before re-ingestion
+        collection.delete(
+            where={"source": file_path.name}
+        )
         collection.upsert(
             ids=ids,
             documents=chunks,

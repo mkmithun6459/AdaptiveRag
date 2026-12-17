@@ -1,0 +1,218 @@
+{
+  "benchmark": "AdaptiveRAG Benchmark V1",
+  "version": "1.0",
+  "description": "A benchmark for evaluating answer-critical concept decomposition.",
+  "questions": [
+    {
+      "id": 120,
+      "split": "development",
+      "question_type": "mechanism",
+      "domain": "DBMS",
+      "query": "Explain how a B-tree index supports efficient database lookups."
+    },
+    {
+      "id": 121,
+      "split": "development",
+      "question_type": "mechanism",
+      "domain": "Computer Architecture",
+      "query": "Explain how CPU cache levels reduce average memory access latency."
+    },
+    {
+      "id": 122,
+      "split": "development",
+      "question_type": "mechanism",
+      "domain": "Cryptography",
+      "query": "Explain how public-key digital signatures provide authenticity and integrity."
+    },
+    {
+      "id": 128,
+      "split": "development",
+      "question_type": "mechanism",
+      "domain": "Operating Systems",
+      "query": "Explain how virtual memory address translation works."
+    },
+    {
+      "id": 116,
+      "split": "development",
+      "question_type": "process",
+      "domain": "Compiler Design",
+      "query": "Describe the steps a compiler follows to translate source code into an executable."
+    },
+    
+    {
+      "id": 201,
+      "split": "held_out",
+      "question_type": "definition",
+      "domain": "Data Structures",
+      "query": "Define a hash table and explain its purpose in data storage."
+    },
+    {
+    "id": 202,
+    "split": "held_out",
+    "question_type": "definition",
+    "domain": "Operating Systems",
+    "query": "What is a process in an operating system?"
+    },
+    {
+    "id": 203,
+    "split": "held_out",
+    "question_type": "definition",
+    "domain": "Computer Networks",
+    "query": "Define the Domain Name System (DNS) and state its purpose."
+    },
+    {
+    "id": 204,
+    "split": "held_out",
+    "question_type": "definition",
+    "domain": "Database Systems",
+    "query": "What is database normalization?"
+    },
+    {
+    "id": 205,
+    "split": "held_out",
+    "question_type": "definition",
+    "domain": "Machine Learning",
+    "query": "Define overfitting in machine learning."
+    },
+    {
+    "id": 206,
+    "split": "held_out",
+    "question_type": "explanation",
+    "domain": "Computer Architecture",
+    "query": "Explain why cache memory improves CPU performance."
+    },
+    {
+    "id": 207,
+    "split": "held_out",
+    "question_type": "explanation",
+    "domain": "Operating Systems",
+    "query": "Explain why context switching is necessary in a multitasking operating system."
+    },
+    {
+    "id": 208,
+    "split": "held_out",
+    "question_type": "explanation",
+    "domain": "Database Systems",
+    "query": "Explain why database transactions require ACID properties."
+    },
+    {
+    "id": 209,
+    "split": "held_out",
+    "question_type": "explanation",
+    "domain": "Computer Networks",
+    "query": "Explain why congestion control is important in computer networks."
+    },
+    {
+    "id": 210,
+    "split": "held_out",
+    "question_type": "explanation",
+    "domain": "Machine Learning",
+    "query": "Explain why feature scaling is important for certain machine learning algorithms."
+    },
+    {
+    "id": 211,
+    "split": "held_out",
+    "question_type": "comparison",
+    "domain": "Data Structures",
+    "query": "Compare arrays and linked lists in terms of memory organization, access time and insertion operations."
+    },
+    {
+    "id": 212,
+    "split": "held_out",
+    "question_type": "comparison",
+    "domain": "Operating Systems",
+    "query": "Compare processes and threads in terms of execution, memory sharing and resource management."
+    },
+    {
+    "id": 213,
+    "split": "held_out",
+    "question_type": "comparison",
+    "domain": "Computer Networks",
+    "query": "Compare TCP and UDP in terms of reliability, connection establishment and data delivery."
+    },
+    {
+    "id": 214,
+    "split": "held_out",
+    "question_type": "comparison",
+    "domain": "Database Systems",
+    "query": "Compare clustered and non-clustered database indexes in terms of data organization and lookup behavior."
+    },
+    {
+    "id": 215,
+    "split": "held_out",
+    "question_type": "comparison",
+    "domain": "Machine Learning",
+    "query": "Compare supervised and unsupervised learning in terms of training data, learning objectives and applications."
+    },
+    {
+    "id": 216,
+    "split": "held_out",
+    "question_type": "process",
+    "domain": "Database Systems",
+    "query": "Describe the steps involved in processing an SQL query in a relational database management system."
+    },
+    {
+    "id": 217,
+    "split": "held_out",
+    "question_type": "process",
+    "domain": "Computer Networks",
+    "query": "Describe the steps involved in establishing and terminating a TCP connection."
+    },
+    {
+    "id": 218,
+    "split": "held_out",
+    "question_type": "process",
+    "domain": "Machine Learning",
+    "query": "Describe the steps involved in training and evaluating a supervised machine learning model."
+    },
+    {
+    "id": 219,
+    "split": "held_out",
+    "question_type": "process",
+    "domain": "Software Engineering",
+    "query": "Describe the software development life cycle from requirements gathering to deployment and maintenance."
+    },
+    {
+    "id": 220,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Data Structures",
+    "query": "Explain how a hash table uses a hash function and collision resolution to store and retrieve data."
+    },
+    {
+    "id": 221,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Operating Systems",
+    "query": "Explain how demand paging works when a process accesses a page that is not currently in physical memory."
+    },
+    {
+    "id": 222,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Computer Networks",
+    "query": "Explain how the Domain Name System resolves a domain name into an IP address."
+    },
+    {
+    "id": 223,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Database Systems",
+    "query": "Explain how database write-ahead logging supports transaction recovery after a system crash."
+    },
+    {
+    "id": 224,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Machine Learning",
+    "query": "Explain how gradient descent updates model parameters to minimize a loss function."
+    },
+    {
+    "id": 225,
+    "split": "held_out",
+    "question_type": "mechanism",
+    "domain": "Computer Architecture",
+    "query": "Explain how a CPU pipeline improves instruction throughput and how pipeline hazards affect execution."
+    }
+  ]
+}

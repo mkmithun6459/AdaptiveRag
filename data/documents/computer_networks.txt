@@ -18,3 +18,27 @@ Routers forward packets between different networks.
 
 HTTP is an application-layer protocol used for web
 communication. HTTPS protects communication using TLS.
+
+TCP CONNECTION ESTABLISHMENT
+
+TCP establishes a connection using a three-way handshake.
+First, the client sends a SYN segment to request a connection.
+The server responds with a SYN-ACK segment to acknowledge
+the request and synchronize sequence numbers.
+Finally, the client sends an ACK segment, completing
+the connection establishment process.
+
+TCP CHECKSUM AND ERROR DETECTION
+
+TCP uses a checksum to detect errors in transmitted data.
+The receiver calculates and verifies the checksum to detect
+whether a TCP segment was corrupted during transmission.
+A checksum helps detect errors but does not itself correct them.
+
+TCP RETRANSMISSION
+
+TCP uses acknowledgements to confirm received data.
+If expected data is not acknowledged within the required
+time, TCP can retransmit the missing data.
+Sequence numbers help TCP identify and organize transmitted
+data segments.
