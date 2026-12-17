@@ -27,23 +27,52 @@ def merge_chunks(*chunk_groups):
     return merged
 
 
-def adaptive_rag(query, verbose=True):
+def adaptive_rag(query, verbose=True, progress_callback=None):
+    """
+    Execute the AdaptiveRAG pipeline.
+
+    progress_callback(stage, message) reports completed
+    or started pipeline stages to an external interface.
+    """
+
     start_time = time.perf_counter()
 
-    # 1. Question classification
+    def report_stage(stage, message):
+        if progress_callback:
+            progress_callback(stage, message)
+
+    # --------------------------------------------------
+    # 1. QUERY CLASSIFICATION
+    # --------------------------------------------------
+
     decision = classify_query(query)
+
+    report_stage(
+        "classification",
+        f"Query classified as: {decision['category']}"
+    )
 
     result = {
         "query": query,
         "category": decision["category"],
         "retrieved_chunks": [],
+        "retrieved_sources": [],
         "concepts": [],
         "evidence": None,
         "retry_performed": False
     }
 
-    # Handle conversational queries
+    # --------------------------------------------------
+    # 2. HANDLE CONVERSATIONAL QUERIES
+    # --------------------------------------------------
+
     if not decision["retrieve"]:
+
+        report_stage(
+            "generation",
+            "Generating conversational response"
+        )
+
         answer = generate_answer(
             query=query,
             retrieved_chunks=[],
@@ -55,15 +84,33 @@ def adaptive_rag(query, verbose=True):
             time.perf_counter() - start_time
         ) * 1000
 
+        report_stage(
+            "complete",
+            "Conversational response generated"
+        )
+
         if verbose:
             print("\nAnswer:", answer)
 
         return result
 
-    # 2. Identify question type
+    # --------------------------------------------------
+    # 3. QUESTION CLASSIFICATION
+    # --------------------------------------------------
+
     question_type = classify_question(query) or "other"
 
-    # 3. Concept decomposition
+    result["question_type"] = question_type
+
+    report_stage(
+        "question_type",
+        f"Question type identified: {question_type}"
+    )
+
+    # --------------------------------------------------
+    # 4. CONCEPT DECOMPOSITION
+    # --------------------------------------------------
+
     decomposition = decompose_answer_critical_concepts_v2(
         query,
         question_type=question_type
@@ -71,10 +118,17 @@ def adaptive_rag(query, verbose=True):
 
     concepts = decomposition["final_concepts"]
 
-    result["question_type"] = question_type
     result["concepts"] = concepts
 
-    # 4. Initial hybrid retrieval
+    report_stage(
+        "decomposition",
+        f"Identified {len(concepts)} answer-critical concepts"
+    )
+
+    # --------------------------------------------------
+    # 5. INITIAL HYBRID RETRIEVAL
+    # --------------------------------------------------
+
     retrieval_queries = [query] + [
         item["concept"] for item in concepts
     ]
@@ -82,24 +136,49 @@ def adaptive_rag(query, verbose=True):
     initial_groups = []
 
     for search_query in retrieval_queries:
+
         chunks = hybrid_retrieve(
             search_query,
             top_k=2
         )
+
         initial_groups.append(chunks)
 
     retrieved_chunks = merge_chunks(*initial_groups)
-    # 5. Evidence checking
+
+    report_stage(
+        "retrieval",
+        f"Initial retrieval completed: "
+        f"{len(retrieved_chunks)} unique chunks"
+    )
+
+    # --------------------------------------------------
+    # 6. INITIAL EVIDENCE CHECKING
+    # --------------------------------------------------
+
     evidence = check_evidence(
         query,
         retrieved_chunks,
         required_concepts=concepts
     )
 
-    # 6. One additional retrieval attempt if evidence is incomplete
+    report_stage(
+        "evidence",
+        f"Initial evidence assessment: {evidence['label']}"
+    )
+
+    # --------------------------------------------------
+    # 7. ONE ADDITIONAL RETRIEVAL ATTEMPT
+    # --------------------------------------------------
+
     retry_performed = False
 
     if evidence["label"] in {"PARTIAL", "INSUFFICIENT"}:
+
+        report_stage(
+            "retry_started",
+            "Initial evidence incomplete. Starting additional retrieval."
+        )
 
         missing_points = evidence.get("missing_points", [])
 
@@ -108,7 +187,6 @@ def adaptive_rag(query, verbose=True):
             if isinstance(point, str) and point.strip()
         ]
 
-        # Fallback to original concepts if no missing points returned
         if not retry_queries:
             retry_queries = [
                 item["concept"] for item in concepts
@@ -117,10 +195,12 @@ def adaptive_rag(query, verbose=True):
         retry_groups = []
 
         for search_query in retry_queries:
+
             chunks = hybrid_retrieve(
                 search_query,
                 top_k=3
             )
+
             retry_groups.append(chunks)
 
         additional_chunks = merge_chunks(*retry_groups)
@@ -132,21 +212,44 @@ def adaptive_rag(query, verbose=True):
 
         retry_performed = True
 
+        report_stage(
+            "retry",
+            f"Additional retrieval completed. "
+            f"{len(retrieved_chunks)} unique chunks available."
+        )
+
         # Recheck combined evidence
+
         evidence = check_evidence(
             query,
             retrieved_chunks,
             required_concepts=concepts
         )
 
-    # 7. Generate answer only when evidence is sufficient
+        report_stage(
+            "evidence",
+            f"Evidence reassessment: {evidence['label']}"
+        )
+
+    # --------------------------------------------------
+    # 8. ANSWER GENERATION OR ABSTENTION
+    # --------------------------------------------------
+
+    report_stage(
+        "generation",
+        "Preparing final response"
+    )
+
     if evidence["label"] == "SUFFICIENT":
+
         answer = generate_answer(
             query=query,
             retrieved_chunks=retrieved_chunks,
             retrieval_attempted=True
         )
+
     else:
+
         answer = (
             "I could not retrieve sufficient evidence to "
             "answer this question reliably. "
@@ -154,7 +257,10 @@ def adaptive_rag(query, verbose=True):
             + "; ".join(evidence.get("missing_points", []))
         )
 
-    # Results
+    # --------------------------------------------------
+    # 9. FINAL RESULTS
+    # --------------------------------------------------
+
     result.update({
         "retrieved_chunks": retrieved_chunks,
         "retrieved_sources": list(dict.fromkeys(
@@ -168,7 +274,17 @@ def adaptive_rag(query, verbose=True):
         ) * 1000
     })
 
+    report_stage(
+        "complete",
+        "AdaptiveRAG processing completed"
+    )
+
+    # --------------------------------------------------
+    # 10. TERMINAL OUTPUT
+    # --------------------------------------------------
+
     if verbose:
+
         print("\n" + "=" * 55)
         print("ADAPTIVERAG V0.2")
         print("=" * 55)
@@ -176,6 +292,7 @@ def adaptive_rag(query, verbose=True):
         print("Question type:", question_type)
 
         print("\nIdentified concepts:")
+
         for item in concepts:
             print(
                 f"- {item['concept']} "
@@ -187,13 +304,18 @@ def adaptive_rag(query, verbose=True):
         print("Retry performed:", retry_performed)
 
         print("\nEvidence reason:", evidence.get("reason", ""))
+
         print("\nSupported points:")
+
         for point in evidence.get("supported_points", []):
             print("-", point.get("concept"))
             print("  Claim:", point.get("claim"))
             print("  Quote:", point.get("quote"))
+
         if evidence.get("missing_points"):
+
             print("\nMissing points:")
+
             for point in evidence["missing_points"]:
                 print("-", point)
 
@@ -201,6 +323,7 @@ def adaptive_rag(query, verbose=True):
         print(answer)
 
         print("\nSources:")
+
         for source in result["retrieved_sources"]:
             print("-", source)
 
@@ -214,6 +337,10 @@ def adaptive_rag(query, verbose=True):
     return result
 
 
+# ==================================================
+# COMMAND LINE INTERFACE
+# ==================================================
+
 if __name__ == "__main__":
 
     print("=" * 45)
@@ -221,6 +348,7 @@ if __name__ == "__main__":
     print("=" * 45)
 
     while True:
+
         query = input("\nAsk a question (exit to quit): ")
 
         if query.lower().strip() == "exit":
@@ -232,6 +360,7 @@ if __name__ == "__main__":
 
         try:
             adaptive_rag(query)
+
         except Exception as error:
             print("\nError:", error)
             print("Please check the application configuration.")
